@@ -1,0 +1,189 @@
+jurisdiction: Japan
+code: jp
+g20: true
+regulators:
+  - {name: "Financial Services Agency", url: "https://www.fsa.go.jp/en/"}
+  - {name: "Securities and Exchange Surveillance Commission", url: "https://www.fsa.go.jp/sesc/english/"}
+  - {name: "Personal Information Protection Commission", url: "https://www.ppc.go.jp/en/"}
+  - {name: "Bank of Japan", url: "https://www.boj.or.jp/en/"}
+official_language: ja
+law_portal:
+  name: "e-Gov 法令検索 (Digital Agency)"
+  url: "https://laws.e-gov.go.jp/"
+  api: true
+  api_url: "https://laws.e-gov.go.jp/api/2/swagger-ui"
+  formats: [xml, json, html, pdf]
+text_licence:
+  summary: "Statutes, cabinet orders and ministerial ordinances are excluded from copyright (Copyright Act, Art. 13). e-Gov data is offered under the e-Gov terms of use (government standard terms; reuse incl. commercial with source attribution)."
+  url: "https://laws.e-gov.go.jp/terms/"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Art. 13 alone supports storage of statutory text. The e-Gov terms page is JavaScript-rendered and was not readable by
+    our fetcher; secondary sources describe it as the Government Standard Terms of Use (v2.0, CC BY 4.0-compatible) - open
+    in a browser and quote before relying on attribution wording. API v2 (JSON/XML) needs no key (opened 2026-12; all law
+    IDs below resolved via /api/2/laws). If e-Gov text differs from the Official Gazette (官報), the Gazette prevails.
+    FSA guidelines and discussion papers: fsa.go.jp terms (government standard terms) - likely reusable with attribution; confirm.
+official_english:
+  available: "partial"
+  authoritative: false
+  url: "https://www.japaneselawtranslation.go.jp/en/"
+  licence: "Japanese Law Translation terms of use (Ministry of Justice) - reproduction permitted per terms; not read in full"
+  note: "MOJ states translations are not official texts and only the Japanese originals have legal effect; many are tentative."
+instruments:
+  - id: jp-fiea
+    title: "金融商品取引法 Financial Instruments and Exchange Act (Act No. 25 of 1948)"
+    domain: [securities, consumer, crypto]
+    issuer: Diet / FSA
+    type: statute
+    binding: true
+    url: "https://laws.e-gov.go.jp/law/323AC0000000025"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Disclosure, private placement exemptions, advertising rules (Art. 37), conduct. A 2026 amending Act (promulgated July 2026) moves crypto-asset regulation from the PSA into the FIEA, in force within one year; e-Gov shows a revision effective 2026-11-30. Re-pin when crypto provisions commence."
+  - id: jp-fib-order
+    title: "金融商品取引業等に関する内閣府令 Cabinet Office Order on Financial Instruments Business, etc. (Cabinet Office Order No. 52 of 2007)"
+    domain: [consumer, securities, outsourcing]
+    issuer: Cabinet Office / FSA
+    type: regulation
+    binding: true
+    url: "https://laws.e-gov.go.jp/law/419M60000002052"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Detailed advertising content requirements, pre-contract documents, prohibited acts. Strong finprom fit."
+  - id: jp-disclosure-order
+    title: "企業内容等の開示に関する内閣府令 Cabinet Office Order on Disclosure of Corporate Affairs (Ministry of Finance Order No. 5 of 1973)"
+    domain: [securities]
+    issuer: Cabinet Office / FSA
+    type: regulation
+    binding: true
+    url: "https://laws.e-gov.go.jp/law/348M50000040005"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Securities registration statement contents and exemptions."
+  - id: jp-psa
+    title: "資金決済に関する法律 Payment Services Act (Act No. 59 of 2009)"
+    domain: [crypto, aml, consumer]
+    issuer: Diet / FSA
+    type: statute
+    binding: true
+    url: "https://laws.e-gov.go.jp/law/421AC0000000059"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Crypto-asset exchange service providers and electronic payment instruments (stablecoins). Crypto-asset provisions to move to FIEA under the 2026 amendment; stablecoins remain here."
+  - id: jp-crypto-order
+    title: "暗号資産交換業者に関する内閣府令 Cabinet Office Order on Crypto-Asset Exchange Service Providers (Cabinet Office Order No. 7 of 2017)"
+    domain: [crypto, consumer]
+    issuer: Cabinet Office / FSA
+    type: regulation
+    binding: true
+    url: "https://laws.e-gov.go.jp/law/429M60000002007"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Advertising and solicitation restrictions, segregation, cold wallet requirements. Will be restructured with the FIEA transfer."
+  - id: jp-banking-act
+    title: "銀行法 Banking Act (Act No. 59 of 1981)"
+    domain: [outsourcing, accountability, consumer]
+    issuer: Diet / FSA
+    type: statute
+    binding: true
+    url: "https://laws.e-gov.go.jp/law/356AC0000000059"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Outsourcing (Art. 12-2), electronic payment intermediaries, governance."
+  - id: jp-appi
+    title: "個人情報の保護に関する法律 Act on the Protection of Personal Information (Act No. 57 of 2003)"
+    domain: [data]
+    issuer: Diet / PPC
+    type: statute
+    binding: true
+    url: "https://laws.e-gov.go.jp/law/415AC0000000057"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "No explicit automated-decision right. Triennial review amendments under discussion; e-Gov shows revision effective 2026-11-02."
+  - id: jp-criminal-proceeds
+    title: "犯罪による収益の移転防止に関する法律 Act on Prevention of Transfer of Criminal Proceeds (Act No. 22 of 2007)"
+    domain: [aml, crypto]
+    issuer: Diet / National Police Agency / FSA
+    type: statute
+    binding: true
+    url: "https://laws.e-gov.go.jp/law/419AC0000000022"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Customer verification, suspicious transaction reports, crypto travel rule. Enumerated verification methods - high formalisation value."
+  - id: jp-fin-services-act
+    title: "金融サービスの提供及び利用環境の整備等に関する法律 Act on the Provision of Financial Services and Improvement of the Usage Environment (Act No. 101 of 2000)"
+    domain: [consumer]
+    issuer: Diet / FSA
+    type: statute
+    binding: true
+    url: "https://laws.e-gov.go.jp/law/412AC0000000101"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Formerly the Act on Sales, etc. of Financial Instruments; duty to explain important matters, customer-oriented duty (best interest) provisions."
+  - id: jp-ai-promotion-act
+    title: "人工知能関連技術の研究開発及び活用の推進に関する法律 Act on Promotion of Research, Development and Utilisation of AI-Related Technologies (Act No. 53 of 2025)"
+    domain: [ai]
+    issuer: Diet / Cabinet
+    type: statute
+    binding: true
+    url: "https://laws.e-gov.go.jp/law/507AC0000000053"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: low
+    verified: opened
+    notes: "Promotion statute; no conduct obligations on firms beyond cooperation duties. Context for FSA AI policy."
+  - id: jp-fsa-mrm-principles
+    title: "FSA Principles for Model Risk Management (モデル・リスク管理に関する原則, November 2021)"
+    domain: [ai]
+    issuer: FSA
+    type: guidance
+    binding: false
+    url: "https://www.fsa.go.jp/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Cited in the FSA AI Discussion Paper v1.1 as published November 2021. Direct page URL to pin. Eight principles; applies to G-SIBs/D-SIBs."
+  - id: jp-fsa-ai-dp
+    title: "FSA AI Discussion Paper v1.1 (AIディスカッションペーパー 第1.1版, March 2026)"
+    domain: [ai, consumer]
+    issuer: FSA
+    type: guidance
+    binding: false
+    url: "https://www.fsa.go.jp/news/r7/sonota/20260303/aidp.html"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: opened
+    notes: "Non-binding discussion paper; v1.0 March 2025. Adds customer-facing mitigations (source disclosure, handover to human). Relevant to AI-agents book."
+  - id: jp-fsa-cyber-gl
+    title: "FSA Guidelines for Cybersecurity in the Financial Sector (金融分野におけるサイバーセキュリティに関するガイドライン)"
+    domain: [resilience, outsourcing]
+    issuer: FSA
+    type: guidance
+    binding: false
+    url: "https://www.fsa.go.jp/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Reported as issued October 2024; publication page and date not confirmed by us. Incident reporting obligations themselves sit in the supervisory guidelines and the Banking Act ordinances."
+priority: 2

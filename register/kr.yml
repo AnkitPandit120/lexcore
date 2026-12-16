@@ -1,0 +1,177 @@
+jurisdiction: South Korea
+code: kr
+g20: true
+regulators:
+  - {name: "Financial Services Commission", url: "https://www.fsc.go.kr/eng/"}
+  - {name: "Financial Supervisory Service", url: "https://www.fss.or.kr/eng/"}
+  - {name: "Korea Financial Intelligence Unit", url: "https://www.kofiu.go.kr/eng/"}
+  - {name: "Personal Information Protection Commission", url: "https://www.pipc.go.kr/eng/"}
+  - {name: "Ministry of Science and ICT (AI Basic Act)", url: "https://www.msit.go.kr/eng/"}
+official_language: ko
+law_portal:
+  name: "국가법령정보센터 Korea Law Information Center (Ministry of Government Legislation)"
+  url: "https://www.law.go.kr/"
+  api: true
+  api_url: "https://open.law.go.kr/LSO/main.do"
+  formats: [xml, json, html, pdf]
+text_licence:
+  summary: "Statutes, decrees and similar official texts are non-protected works under Copyright Act Art. 7; MOLEG states such information and MOLEG-owned works may be used freely without separate permission, including for commercial purposes."
+  url: "https://www.law.go.kr/LSW/legalCopyright.do"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Opened 2026-12. The same page states that law.go.kr information has no legal effect (reference only; legal effect rests
+    with the Official Gazette 관보) and that Korean text prevails over translations. Open API (DRF endpoints) requires
+    registration of the calling server's IP/domain - an unregistered call returned a user-verification error (tested
+    2026-12). FSC/FSS supervisory regulations (행정규칙) are also on law.go.kr and covered by the same Art. 7 position.
+official_english:
+  available: "partial"
+  authoritative: false
+  url: "https://elaw.klri.re.kr/eng_service/main.do"
+  licence: "KLRI translation service terms - not read"
+  note: "MOLEG: foreign-language translations are not official, for reference only; Korean prevails. Translations often lag amendments."
+instruments:
+  - id: kr-fscma
+    title: "자본시장과 금융투자업에 관한 법률 Financial Investment Services and Capital Markets Act"
+    domain: [securities, consumer, outsourcing]
+    issuer: National Assembly / FSC
+    type: statute
+    binding: true
+    url: "https://www.law.go.kr/법령/자본시장과금융투자업에관한법률"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Securities registration, private placement (fewer than 50 offerees rule), investment advertising (Art. 57), outsourcing (Art. 42). Act number of the 2007 enactment to be pinned from the API record, not from the page header (which shows the latest amending law)."
+  - id: kr-securities-issuance-reg
+    title: "증권의 발행 및 공시 등에 관한 규정 Regulation on Securities Issuance and Disclosure (FSC)"
+    domain: [securities]
+    issuer: FSC
+    type: regulation
+    binding: true
+    url: "https://www.law.go.kr/행정규칙/증권의발행및공시등에관한규정"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Detailed counting rules for offerees, resale restrictions (전매제한) - strong resale formalisation target."
+  - id: kr-fcpa
+    title: "금융소비자 보호에 관한 법률 Financial Consumer Protection Act (2020)"
+    domain: [consumer]
+    issuer: National Assembly / FSC
+    type: statute
+    binding: true
+    url: "https://www.law.go.kr/법령/금융소비자보호에관한법률"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Six sales principles incl. suitability, appropriateness, duty to explain, advertising regulation (Art. 22). Clear enumerations; strong finprom fit."
+  - id: kr-vaupa
+    title: "가상자산 이용자 보호 등에 관한 법률 Virtual Asset User Protection Act"
+    domain: [crypto, consumer]
+    issuer: National Assembly / FSC
+    type: statute
+    binding: true
+    url: "https://www.law.go.kr/법령/가상자산이용자보호등에관한법률"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "User deposit and asset protection, unfair trading prohibitions. Phase-2 legislation (issuance/disclosure, stablecoins) under discussion - check."
+  - id: kr-ftra
+    title: "특정 금융거래정보의 보고 및 이용 등에 관한 법률 Act on Reporting and Using Specified Financial Transaction Information"
+    domain: [aml, crypto]
+    issuer: National Assembly / KoFIU
+    type: statute
+    binding: true
+    url: "https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "CDD, STR/CTR, VASP reporting and real-name account requirements."
+  - id: kr-pipa
+    title: "개인정보 보호법 Personal Information Protection Act"
+    domain: [data, ai]
+    issuer: National Assembly / PIPC
+    type: statute
+    binding: true
+    url: "https://www.law.go.kr/법령/개인정보보호법"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Art. 37-2 rights regarding fully automated decisions (refusal, explanation), added by the 2023 amendment."
+  - id: kr-credit-info-act
+    title: "신용정보의 이용 및 보호에 관한 법률 Credit Information Use and Protection Act"
+    domain: [data, ai, consumer]
+    issuer: National Assembly / FSC
+    type: statute
+    binding: true
+    url: "https://www.law.go.kr/법령/신용정보의이용및보호에관한법률"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Rights in respect of automated evaluation (Art. 36-2) for credit scoring - core for model-risk tooling."
+  - id: kr-ai-basic-act
+    title: "인공지능 발전과 신뢰 기반 조성 등에 관한 기본법 Framework Act on the Development of AI and Establishment of a Foundation of Trust (AI Basic Act)"
+    domain: [ai]
+    issuer: National Assembly / MSIT
+    type: statute
+    binding: true
+    url: "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "High-impact AI (includes loan screening) obligations and generative AI labelling. In force January 2026; enforcement decree and grace period on fines - check."
+  - id: kr-governance-act
+    title: "금융회사의 지배구조에 관한 법률 Act on Corporate Governance of Financial Companies"
+    domain: [accountability]
+    issuer: National Assembly / FSC
+    type: statute
+    binding: true
+    url: "https://www.law.go.kr/법령/금융회사의지배구조에관한법률"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Responsibility map (책무구조도) regime introduced by 2024 amendment with phased application - Korea's SM&CR analogue."
+  - id: kr-efta
+    title: "전자금융거래법 Electronic Financial Transactions Act"
+    domain: [resilience, outsourcing]
+    issuer: National Assembly / FSC
+    type: statute
+    binding: true
+    url: "https://www.law.go.kr/법령/전자금융거래법"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Security of e-financial transactions, incident reporting, liability allocation."
+  - id: kr-ef-supervisory-reg
+    title: "전자금융감독규정 Regulation on Supervision of Electronic Financial Transactions (FSC)"
+    domain: [resilience, outsourcing]
+    issuer: FSC
+    type: regulation
+    binding: true
+    url: "https://www.law.go.kr/행정규칙/전자금융감독규정"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Detailed IT controls and network separation rules (relaxed for cloud/AI use under recent reforms - check)."
+  - id: kr-it-outsourcing-reg
+    title: "금융회사의 정보처리 업무 위탁에 관한 규정 Regulation on Outsourcing of Information Processing by Financial Companies (FSC)"
+    domain: [outsourcing, data]
+    issuer: FSC
+    type: regulation
+    binding: true
+    url: "https://www.law.go.kr/행정규칙/금융회사의정보처리업무위탁에관한규정"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Cloud and offshore processing conditions; reporting requirements."
+priority: 2
