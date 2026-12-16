@@ -1,0 +1,123 @@
+name: Lean toolchain bump
+
+# Daily: if a new *stable* Lean release is out (never an -rc), move lean-toolchain and the
+# doc-gen4 pin to it, build and audit, and propose the change. lean-update is not used because it
+# also proposes release candidates. CONTRIBUTING.md ("Bumping the Lean toolchain") is the
+# checklist; the version bump and CHANGELOG entry are left to the reviewer.
+#
+# With a GitHub App configured (variable LEAN_BUMP_APP_CLIENT_ID, secret LEAN_BUMP_APP_KEY; the App
+# needs contents and pull-requests write), the bump is pushed to bump/lean-<tag> and opened as a
+# pull request, on which CI runs. Without one (pull requests opened with GITHUB_TOKEN do not
+# trigger CI), it opens an issue instead.
+
+on:
+  schedule:
+    - cron: "41 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: lean-bump
+  cancel-in-progress: false
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ELAN_VERSION: v4.5.0
+      # sha256 of elan-x86_64-unknown-linux-gnu.tar.gz for ELAN_VERSION (verified before use)
+      ELAN_SHA256: 797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4
+      UV_PYTHON: "3.13"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Latest stable Lean release
+        id: latest
+        run: |
+          tag="$(gh api repos/leanprover/lean4/releases/latest --jq .tag_name)"
+          echo "$tag" | grep -Eq '^v[0-9]+\.[0-9]+\.[0-9]+$' || { echo "not a stable tag: $tag"; exit 1; }
+          cur="$(tr -d '[:space:]' < lean-toolchain)"; cur="${cur#leanprover/lean4:}"
+          echo "current $cur, latest stable $tag"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"; echo "current=$cur" >> "$GITHUB_OUTPUT"
+          if [ "$tag" = "$cur" ]; then echo "up to date"; echo "bump=false" >> "$GITHUB_OUTPUT";
+          else echo "bump=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Install elan (pinned release, checksum verified)
+        if: steps.latest.outputs.bump == 'true'
+        run: |
+          curl -sSfL -o /tmp/elan.tar.gz \
+            "https://github.com/leanprover/elan/releases/download/${ELAN_VERSION}/elan-x86_64-unknown-linux-gnu.tar.gz"
+          echo "${ELAN_SHA256}  /tmp/elan.tar.gz" | sha256sum -c -
+          tar xzf /tmp/elan.tar.gz -C /tmp
+          /tmp/elan-init -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - uses: astral-sh/setup-uv@v6
+        if: steps.latest.outputs.bump == 'true'
+        with:
+          enable-cache: true
+      - name: Bump lean-toolchain, doc-gen4 and the README table
+        if: steps.latest.outputs.bump == 'true'
+        env:
+          TAG: ${{ steps.latest.outputs.tag }}
+          CUR: ${{ steps.latest.outputs.current }}
+        run: |
+          echo "leanprover/lean4:$TAG" > lean-toolchain
+          sed -i "s/^rev = \"$CUR\"$/rev = \"$TAG\"/" docbuild/lakefile.toml
+          (cd docbuild && lake update doc-gen4)
+          sed -i "s|\`leanprover/lean4:$CUR\`|\`leanprover/lean4:$TAG\`|" README.md
+          git diff --stat
+      - name: Build, audit and check the registry
+        if: steps.latest.outputs.bump == 'true'
+        id: build
+        run: |
+          uv sync --locked
+          lake build && lake build Lexcore.Audit
+          lake env lean scripts/AuditAxioms.lean
+          uv run lexcore registry --export
+          git diff --exit-code -- index/registry.json
+      - uses: actions/create-github-app-token@v3
+        id: app
+        if: steps.latest.outputs.bump == 'true' && success() && vars.LEAN_BUMP_APP_CLIENT_ID != ''
+        with:
+          client-id: ${{ vars.LEAN_BUMP_APP_CLIENT_ID }}
+          private-key: ${{ secrets.LEAN_BUMP_APP_KEY }}
+      - name: Open the bump pull request (GitHub App)
+        if: steps.app.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          TAG: ${{ steps.latest.outputs.tag }}
+        run: |
+          branch="bump/lean-$TAG"
+          if gh pr list --head "$branch" --state open --json number --jq '.[0].number' | grep -q .; then
+            echo "a pull request for $branch is already open"; exit 0
+          fi
+          git config user.name "lean-bump[bot]"
+          git config user.email "lean-bump[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git commit -am "Bump Lean to $TAG"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$branch"
+          gh pr create --head "$branch" --title "Bump Lean to $TAG" --body "Automated by .github/workflows/lean-bump.yml: lean-toolchain, the doc-gen4 rev and the README table move to $TAG, and the library builds, passes the axiom audit and exports an unchanged registry. Before merging, follow CONTRIBUTING.md (Bumping the Lean toolchain): minor version bump in the four version files and a CHANGELOG entry."
+      - name: Open an issue instead (no GitHub App, or the build failed)
+        if: always() && steps.latest.outputs.bump == 'true' && steps.app.outcome != 'success'
+        env:
+          TAG: ${{ steps.latest.outputs.tag }}
+          OUTCOME: ${{ steps.build.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Lean $TAG is out: bump the toolchain"
+          if gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number' | grep -q .; then
+            echo "issue already open"; exit 0
+          fi
+          if [ "$OUTCOME" = "success" ]; then
+            state="lexcore builds on $TAG, passes the axiom audit and exports an unchanged registry."
+          else
+            state="The trial bump to $TAG did not pass (build step: $OUTCOME). See the run log."
+          fi
+          gh issue create --title "$title" --body "$state
+
+          Follow CONTRIBUTING.md, \"Bumping the Lean toolchain\". Run: $RUN_URL
+
+          Opened by .github/workflows/lean-bump.yml. It opens a pull request instead once a GitHub App is configured (LEAN_BUMP_APP_CLIENT_ID / LEAN_BUMP_APP_KEY)."

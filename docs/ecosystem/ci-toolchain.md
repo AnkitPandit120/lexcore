@@ -69,6 +69,7 @@ Dependabot has no Lean ecosystem ([wvlet/uni PR #1055](https://github.com/wvlet/
 - An optional, CI-only `rc` job that tries the latest `-rcN` each week and posts a non-blocking status. Breakage then shows up about four weeks early. (Mathlib's equivalent is `bump/v4.X.0` branches, which is too heavy here.)
 - **Bump in one PR:** `lean-toolchain`, `docbuild/` doc-gen4 `rev`, the `blueprint/` and `site/` Verso revs, the tooling-package Batteries rev, the Python package's pinned toolchain, and the README compatibility table. Cut a minor release, as described in [Lake and Reservoir](lake-reservoir.md).
 - Target: on the new stable within **7 days** of its release.
+- Implemented as option 2 in `.github/workflows/lean-bump.yml` (stable only: lean-update would also propose `-rc` releases). It opens a pull request through a GitHub App token once `LEAN_BUMP_APP_CLIENT_ID` and `LEAN_BUMP_APP_KEY` are configured, and an issue until then.
 - Tracked in [#12](https://github.com/esploro-group/lexcore/issues/12) (CI reads `lean-toolchain`), [#66](https://github.com/esploro-group/lexcore/issues/66) (lean-update) and [#81](https://github.com/esploro-group/lexcore/issues/81) (weekly `rc` job).
 
 ## Being a downstream canary (later)
