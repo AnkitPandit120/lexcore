@@ -1,0 +1,130 @@
+jurisdiction: France
+code: fr
+g20: true
+eu_member: true
+eu_layer: "EU regulations (DORA, MiCA, AI Act, GDPR, AMLR, Prospectus Regulation) apply directly - see eu.yml. This file covers the national layer: Code monétaire et financier, AMF General Regulation and ACPR/AMF doctrine."
+regulators:
+  - {name: "Autorité des marchés financiers (AMF)", url: "https://www.amf-france.org/"}
+  - {name: "Autorité de contrôle prudentiel et de résolution (ACPR)", url: "https://acpr.banque-france.fr/"}
+  - {name: "Commission nationale de l'informatique et des libertés (CNIL)", url: "https://www.cnil.fr/"}
+  - {name: "Tracfin", url: "https://www.economie.gouv.fr/tracfin"}
+official_language: fr
+law_portal:
+  name: "Légifrance (DILA)"
+  url: "https://www.legifrance.gouv.fr/"
+  api: true
+  api_url: "https://piste.gouv.fr/"
+  formats: [xml, html, pdf]
+text_licence:
+  summary: "Légifrance data (LEGI, JORF, etc.) is published as open data under the Licence Ouverte / Etalab (data.gouv.fr licence id 'fr-lo'); the Légifrance API is available through PISTE after registration."
+  url: "https://www.data.gouv.fr/fr/datasets/legi-codes-lois-et-reglements-consolides/"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Opened 2026-12 via the data.gouv.fr API: dataset 'LEGI: Codes, lois et règlements consolidés', organisation Premier
+    ministre, licence 'fr-lo' (Licence Ouverte). Attribution required. legifrance.gouv.fr itself returns HTTP 403 to
+    scripted clients - use the LEGI bulk dumps or the PISTE API (OAuth registration). AMF General Regulation and ACPR
+    doctrine are on regulator sites under their own terms - hash-only until checked.
+official_english:
+  available: "partial"
+  authoritative: false
+  url: "https://www.legifrance.gouv.fr/"
+  licence: "unclear"
+  note: "Légifrance hosts a small set of English translations (not maintained in step with amendments); the AMF publishes non-binding English versions of its General Regulation. Only French is authoritative."
+instruments:
+  - id: fr-cmf
+    title: "Code monétaire et financier (CMF) - incl. L.533-12 (marketing communications), L.54-10-1 ff. (digital assets), L.561-1 ff. (AML/CFT), L.511-55 ff. (governance)"
+    domain: [securities, consumer, crypto, aml, accountability]
+    issuer: Parlement / Gouvernement
+    type: statute
+    binding: true
+    url: "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072026/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: unverified
+    notes: "Core French financial code (legislative and regulatory parts). Pin article-level LEGIARTI IDs from the LEGI dump. PSAN regime ended 1 July 2026 with the MiCA transitional period."
+  - id: fr-arrete-controle-interne
+    title: "Arrêté du 3 novembre 2014 relatif au contrôle interne des entreprises du secteur de la banque, des services de paiement et des services d'investissement soumises au contrôle de l'ACPR"
+    domain: [outsourcing, accountability, ai, resilience]
+    issuer: Ministre des finances
+    type: regulation
+    binding: true
+    url: "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000029700770"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: seen
+    notes: "JORF n°0256 du 5 novembre 2014. Three lines of control (art. 12), outsourcing of essential services, model risk within risk management. Amended several times (incl. for DORA); an article version in force from 2 August 2026 appears on Légifrance."
+  - id: fr-loi-78-17
+    title: "Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés"
+    domain: [data, ai]
+    issuer: Parlement / CNIL
+    type: statute
+    binding: true
+    url: "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000886460"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: unverified
+    notes: "National GDPR complement; art. 47 on automated decisions (to confirm numbering). CNIL overview page opened."
+  - id: fr-code-conso
+    title: "Code de la consommation - consumer credit advertising (L.312-5 ff.) and misleading commercial practices (L.121-2 ff.)"
+    domain: [consumer]
+    issuer: Parlement / Gouvernement
+    type: statute
+    binding: true
+    url: "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: unverified
+    notes: "Mandatory credit-advertising mentions (representative example, 'Un crédit vous engage...' warning) - very rule-like, strong finprom fit. CCD2 transposition due to apply from November 2026; check."
+  - id: fr-rg-amf
+    title: "Règlement général de l'AMF (RGAMF), incl. Book VII (digital asset service providers) and conduct rules"
+    domain: [securities, consumer, crypto]
+    issuer: AMF (homologated by arrêté)
+    type: regulation
+    binding: true
+    url: "https://www.amf-france.org/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Binding once homologated and published in the JO. Direct URL to pin (guessed paths returned 404)."
+  - id: fr-amf-doc-2019-24
+    title: "AMF Instruction DOC-2019-24 - cybersecurity requirements for digital asset service providers"
+    domain: [crypto, resilience]
+    issuer: AMF
+    type: guidance
+    binding: false
+    url: "https://www.amf-france.org/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Reported in force 1 January 2024 with amended RGAMF Book VII; status after the end of the PSAN regime (1 July 2026) to check."
+  - id: fr-amf-psan-mica-transition
+    title: "AMF news - end of the MiCA transitional period for PSANs on 1 July 2026"
+    domain: [crypto]
+    issuer: AMF
+    type: guidance
+    binding: false
+    url: "https://www.amf-france.org/en/news-publications/news/amf-reminds-digital-asset-service-providers-transitional-period-allowing-them-continue-providing"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: seen
+    notes: "Context record: only MiCA-authorised CASPs may serve French clients from 2 July 2026."
+  - id: fr-acpr-ai-governance
+    title: "ACPR publications on governance of artificial intelligence in finance"
+    domain: [ai]
+    issuer: ACPR
+    type: guidance
+    binding: false
+    url: "https://acpr.banque-france.fr/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: unverified
+    notes: "ACPR discussion papers on AI governance and explainability (2020 onward). ACPR is a designated market surveillance authority candidate under the AI Act for financial use cases - confirm. Direct URL to pin."
+priority: 2

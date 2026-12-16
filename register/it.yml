@@ -1,0 +1,158 @@
+jurisdiction: Italy
+code: it
+g20: true
+eu_member: true
+eu_layer: "EU regulations (DORA, MiCA, AI Act, GDPR, AMLR, Prospectus Regulation) apply directly - see eu.yml. This file covers the national layer: TUF, TUB, Banca d'Italia and CONSOB rules, and the national AI law."
+regulators:
+  - {name: "Banca d'Italia", url: "https://www.bancaditalia.it/"}
+  - {name: "CONSOB", url: "https://www.consob.it/"}
+  - {name: "IVASS", url: "https://www.ivass.it/"}
+  - {name: "Garante per la protezione dei dati personali", url: "https://www.garanteprivacy.it/"}
+  - {name: "Unità di Informazione Finanziaria (UIF)", url: "https://uif.bancaditalia.it/"}
+  - {name: "Agenzia per l'Italia Digitale (AgID) / Agenzia per la Cybersicurezza Nazionale (ACN)", url: "https://www.agid.gov.it/"}
+official_language: it
+law_portal:
+  name: "Normattiva (Istituto Poligrafico e Zecca dello Stato / Presidenza del Consiglio)"
+  url: "https://www.normattiva.it/"
+  api: false   # dati.normattiva.it open-data API not yet confirmed (JavaScript app); URN resolver works
+  api_url: "https://dati.normattiva.it/"
+  formats: [html, xml, pdf]
+text_licence:
+  summary: "Official acts of the State are excluded from copyright (Legge 633/1941, art. 5). Normattiva's legal notice permits reproduction of the electronic texts provided the source and their non-authentic and free character are mentioned."
+  url: "https://www.normattiva.it/staticPage/note_legali"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Opened 2026-12: Normattiva note legali - "La riproduzione dei testi forniti nel formato elettronico è consentita purchè
+    venga menzionata la fonte, il carattere non autentico e gratuito." Legge 633/1941 opened on Normattiva (art. 5 text to
+    quote when pinning). Normattiva URN resolution (uri-res/N2Ls?urn:nir:...) works for scripted clients. dati.normattiva.it
+    (open data, reportedly Akoma Ntoso) is a JavaScript app - API and its licence not yet confirmed. Banca d'Italia
+    circulars and CONSOB regulations: regulator-site terms not found (Banca d'Italia legal-notes URL 404; CONSOB behind a
+    captcha) - hash-only until checked. The Gazzetta Ufficiale is authoritative.
+official_english:
+  available: "partial"
+  authoritative: false
+  url: "https://www.consob.it/"
+  licence: "unclear"
+  note: "No official English translations on Normattiva. CONSOB and Banca d'Italia publish courtesy English versions of some rules (e.g. TUF, Issuers' Regulation); not authoritative."
+instruments:
+  - id: it-tuf
+    title: "Decreto legislativo 24 febbraio 1998, n. 58 - Testo unico della finanza (TUF)"
+    domain: [securities, consumer, outsourcing]
+    issuer: Governo / CONSOB
+    type: statute
+    binding: true
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Investment services conduct (art. 21), public offers (art. 94 ff.), advertising (art. 101). A 2026 reform of the TUF (capital markets law) may have restructured parts - check consolidated version."
+  - id: it-tub
+    title: "Decreto legislativo 1 settembre 1993, n. 385 - Testo unico bancario (TUB)"
+    domain: [consumer, accountability, outsourcing]
+    issuer: Governo / Banca d'Italia
+    type: statute
+    binding: true
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Title VI transparency and consumer credit (art. 115 ff., incl. creditworthiness art. 124-bis); fit and proper (art. 26)."
+  - id: it-bdi-circ-285
+    title: "Banca d'Italia Circolare n. 285 del 17 dicembre 2013 - Disposizioni di vigilanza per le banche"
+    domain: [outsourcing, resilience, accountability, ai]
+    issuer: Banca d'Italia
+    type: circular
+    binding: true
+    url: "https://www.bancaditalia.it/compiti/vigilanza/normativa/archivio-norme/circolari/c285/index.html"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Part I Title IV: corporate governance, internal controls, ICT system and business continuity, outsourcing. Repeatedly updated (incl. for DORA); pin the aggiornamento number."
+  - id: it-consob-emittenti
+    title: "Regolamento CONSOB n. 11971 del 14 maggio 1999 - Regolamento Emittenti"
+    domain: [securities]
+    issuer: CONSOB
+    type: regulation
+    binding: true
+    url: "https://www.consob.it/web/area-pubblica/regolamento-emittenti"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: seen
+    notes: "National prospectus exemptions and offer rules. CONSOB site behind a captcha for scripts."
+  - id: it-consob-intermediari
+    title: "Regolamento CONSOB n. 20307 del 15 febbraio 2018 - Regolamento Intermediari"
+    domain: [consumer, securities]
+    issuer: CONSOB
+    type: regulation
+    binding: true
+    url: "https://www.consob.it/web/area-pubblica/regolamento-intermediari"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "MiFID II conduct rules incl. marketing communications and product governance."
+  - id: it-dlgs-129-2024
+    title: "Decreto legislativo 5 settembre 2024, n. 129 - adeguamento al Regolamento (UE) 2023/1114 (MiCA)"
+    domain: [crypto]
+    issuer: Governo
+    type: statute
+    binding: true
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-05;129"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Designates CONSOB and Banca d'Italia as MiCA competent authorities; transitional regime for VASPs registered with OAM."
+  - id: it-dlgs-231-2007
+    title: "Decreto legislativo 21 novembre 2007, n. 231 - antiriciclaggio"
+    domain: [aml, crypto]
+    issuer: Governo / UIF / Banca d'Italia
+    type: statute
+    binding: true
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-11-21;231"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Adeguata verifica (CDD), simplified/enhanced triggers, SOS reporting."
+  - id: it-codice-privacy
+    title: "Decreto legislativo 30 giugno 2003, n. 196 - Codice in materia di protezione dei dati personali"
+    domain: [data]
+    issuer: Governo / Garante
+    type: statute
+    binding: true
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "National GDPR complement as amended by D.Lgs. 101/2018."
+  - id: it-codice-consumo
+    title: "Decreto legislativo 6 settembre 2005, n. 206 - Codice del consumo"
+    domain: [consumer]
+    issuer: Governo
+    type: statute
+    binding: true
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Unfair commercial practices; distance marketing of financial services (art. 67-bis ff.)."
+  - id: it-legge-132-2025
+    title: "Legge 23 settembre 2025, n. 132 - disposizioni e deleghe in materia di intelligenza artificiale"
+    domain: [ai]
+    issuer: Parlamento
+    type: statute
+    binding: true
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: low
+    verified: opened
+    notes: "National AI framework complementing the EU AI Act; designates national authorities (AgID, ACN) and keeps sectoral supervisors' powers (Banca d'Italia, CONSOB, IVASS) for financial use cases. Delegated decrees to follow."
+priority: 3
