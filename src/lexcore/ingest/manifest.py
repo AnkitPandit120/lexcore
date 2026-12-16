@@ -72,6 +72,14 @@ ATTRIBUTION = {
         "DATA.GOV.HK Terms and Conditions of Use; not a verified copy (Legislation Publication "
         "Ordinance, Cap. 614)."
     ),
+    # PDL1.0 asks for the source and the licence; e-Gov's terms give "出典：..." examples.
+    "egov": (
+        "出典：e-Gov法令検索（https://laws.e-gov.go.jp/）、PDL1.0"
+        "（https://www.digital.go.jp/resources/open_data/public_data_license_v1.0）。"
+        "Source: e-Gov Law Search (Digital Agency), used on {date}, under the Public Data "
+        "License 1.0. Japanese laws are not protected by copyright (Copyright Act, Art. 13). "
+        "Not the Official Gazette text, which prevails."
+    ),
 }
 
 

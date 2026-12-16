@@ -45,6 +45,7 @@ SOURCE_DIRS = {
     "justice-ca": "justice-ca",
     "legislation-au": "legislation-au",
     "hkel": "hkel",
+    "egov": "egov",
 }
 
 
@@ -230,6 +231,7 @@ _REGISTRY: dict[str, str] = {
     "justice-ca": "lexcore.ingest.sources.justice_ca",
     "legislation-au": "lexcore.ingest.sources.legislation_au",
     "hkel": "lexcore.ingest.sources.hkel",
+    "egov": "lexcore.ingest.sources.egov",
 }
 SOURCES = tuple(_REGISTRY)
 _LAST_META: dict[tuple[str, str], DocMeta] = {}

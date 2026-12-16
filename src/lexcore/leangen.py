@@ -33,6 +33,7 @@ SOURCE_NAMESPACES = {
     "justice-ca": "JusticeCA",
     "legislation-au": "LegislationAU",
     "hkel": "Hkel",
+    "egov": "Egov",
 }
 ABBREV = {"section": "s", "article": "art", "regulation": "reg", "schedule": "sch"}
 _TOKEN = re.compile(r"[A-Za-z0-9]+")
@@ -45,6 +46,10 @@ def _camel(s: str) -> str:
 
 def source_namespace(source: str) -> str:
     return SOURCE_NAMESPACES.get(source) or _camel(source)
+
+
+# e-Gov law ids with a short Lean name
+EGOV_LAWS = {"323AC0000000025": "Fiea"}
 
 
 def doc_name(source: str, doc: str) -> str:
@@ -69,6 +74,10 @@ def doc_name(source: str, doc: str) -> str:
         # "en/cap571/section/114" -> Cap571_s114_en; "zh-Hant/..." -> Cap571_s114_zh
         lang, cap, _, num = doc.split("/")
         name = f"{cap.capitalize()}_s{num}_{'en' if lang == 'en' else 'zh'}"
+    elif source == "egov" and doc.count("/") == 2:
+        # "323AC0000000025/article/33_2" -> Fiea_art33_2 (known laws), else Law<id>_art33_2
+        law_id, _, num = doc.split("/")
+        name = f"{EGOV_LAWS.get(law_id, 'Law' + law_id)}_art{num}"
     elif source == "eurlex" and len(toks) == 1 and toks[0][:1].isdigit():
         name = "Celex" + toks[0]
     else:
