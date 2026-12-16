@@ -198,6 +198,91 @@ def test_eurlex_oj_layout_parses_without_consolidation():
     assert provs["eurlex:32023R1114:art4(1)"]["as_of"] == "2023-06-09"
 
 
+_CONS_ANNEX = b"""<html><body><div id="anx_III">
+<p class="title-annex-1">ANNEX III</p>
+<p class="title-annex-2">High-risk AI systems referred to in Article 6(2)</p>
+<p class="norm">High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of
+the following areas:</p>
+<div class="grid-container grid-list"><div class="list grid-list-column-1"><span>5. </span></div>
+<div class="grid-list-column-2"><p class="norm">Access to and enjoyment of essential private
+services:</p>
+<div class="grid-container grid-list"><div class="list grid-list-column-1"><span>(b) </span></div>
+<div class="grid-list-column-2"><p class="norm">AI systems intended to be used to evaluate the
+creditworthiness of natural persons;</p></div></div></div></div>
+</div></body></html>"""
+
+_OJ_ANNEX = b"""<html><head><meta charset="utf-8"/></head><body>
+<div class="eli-container" id="anx_\xc2\xa0I">
+<p class="oj-doc-ti">ANNEX I</p><p class="oj-doc-ti">Indicative list of risk variables</p>
+<p class="oj-normal">The following is a non-exhaustive list of risk variables:</p>
+<table><tbody><tr><td><p class="oj-normal">(a)</p></td>
+<td><p class="oj-normal">Customer risk variables:</p></td></tr></tbody></table>
+</div></body></html>"""
+
+
+def test_eurlex_annexes_consolidated_layout():
+    drafts = {d.id: d for d in eurlex.parse_annexes(_CONS_ANNEX, "32024R1689", "u", True)}
+    assert list(drafts) == [
+        "eurlex:32024R1689:anxIII",
+        "eurlex:32024R1689:anxIII(5)",
+        "eurlex:32024R1689:anxIII(5)(b)",
+    ]
+    assert drafts["eurlex:32024R1689:anxIII"].heading.startswith("High-risk AI systems")
+    assert drafts["eurlex:32024R1689:anxIII"].text.startswith("High-risk AI systems pursuant")
+    assert drafts["eurlex:32024R1689:anxIII(5)(b)"].path == ["anxIII", "(5)", "(b)"]
+
+
+def test_eurlex_annexes_oj_layout():
+    drafts = {d.id: d for d in eurlex.parse_annexes(_OJ_ANNEX, "32024R1624", "u", False)}
+    assert list(drafts) == ["eurlex:32024R1624:anxI", "eurlex:32024R1624:anxI(a)"]
+    assert drafts["eurlex:32024R1624:anxI"].heading == "Indicative list of risk variables"
+    assert drafts["eurlex:32024R1624:anxI(a)"].text == "Customer risk variables:"
+
+
+def test_eurlex_articles_do_not_take_annex_labels():
+    # "5." is a label only inside an annex: an article's numbered paragraphs use no-parag.
+    assert not eurlex._is_label("5.", annex=False)
+    assert eurlex._is_label("5.", annex=True)
+
+
+class _Resp:
+    def __init__(self, content, url):
+        self.content, self.final_url, self.retrieved_at = content, url, "2026-12-16T00:00:00Z"
+
+
+class _Fetcher:
+    """Serves the OJ original and a SPARQL list; 404s every consolidated version in ``missing``."""
+
+    def __init__(self, versions, missing):
+        self.versions, self.missing = versions, missing
+
+    def get(self, url, accept=None, headers=None):
+        import json
+
+        if "sparql" in url:
+            rows = [{"celex": {"value": v}} for v in self.versions]
+            return _Resp(json.dumps({"results": {"bindings": rows}}).encode(), url)
+        celex = url.rsplit("/", 1)[1]
+        if celex in self.missing:
+            raise eurlex.FetchError(f"HTTP 404 from {url}")
+        return _Resp((RAW / "eurlex-32023R1114-oj-excerpt.html").read_bytes(), url)
+
+
+def test_eurlex_unserved_consolidation_falls_back_to_oj():
+    provs, meta = eurlex.ingest(
+        "32023R1114", fetcher=_Fetcher(["02023R1114-20230609"], {"02023R1114-20230609"})
+    )
+    assert meta.as_of == "2023-06-09"
+    assert any("not served" in n for n in meta.notes)
+    assert any(p["id"] == "eurlex:32023R1114:art4(1)(g)" for p in provs)
+
+
+def test_eurlex_only_older_consolidation_served_is_refused():
+    vs = ["02023R1114-20230609", "02023R1114-20240109"]
+    with pytest.raises(eurlex.FetchBlocked):
+        eurlex.ingest("32023R1114", fetcher=_Fetcher(vs, {"02023R1114-20240109"}))
+
+
 @pytest.mark.parametrize(
     "kind,a,b,no,celex",
     [
