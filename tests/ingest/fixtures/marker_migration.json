@@ -4,7 +4,7 @@
  "totals": {
   "added": 0,
   "removed": 0,
-  "unchanged": 2892,
+  "unchanged": 3013,
   "reclassified": 0
  },
  "docs": [
@@ -42,6 +42,30 @@
     "provided_that": 8,
     "subject_to": 4,
     "unless": 2
+   }
+  },
+  {
+   "path": "ecfr/17-CFR-230.500.jsonl",
+   "doc": "17 CFR 230.500",
+   "provisions": 8,
+   "provisions_without_context": 0,
+   "markers_before": 14,
+   "markers_after": 14,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 14,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "does_not_apply": 7,
+    "except": 3,
+    "exemption": 4
+   },
+   "after_by_kind": {
+    "does_not_apply": 7,
+    "except": 3,
+    "exemption": 4
    }
   },
   {
@@ -137,6 +161,36 @@
    }
   },
   {
+   "path": "ecfr/17-CFR-230.504.jsonl",
+   "doc": "17 CFR 230.504",
+   "provisions": 14,
+   "provisions_without_context": 0,
+   "markers_before": 16,
+   "markers_after": 16,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 16,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "does_not_apply": 3,
+    "except": 2,
+    "exemption": 5,
+    "provided_that": 2,
+    "transitional": 3,
+    "without_prejudice": 1
+   },
+   "after_by_kind": {
+    "does_not_apply": 3,
+    "except": 2,
+    "exemption": 5,
+    "provided_that": 2,
+    "transitional": 3,
+    "without_prejudice": 1
+   }
+  },
+  {
    "path": "ecfr/17-CFR-230.506.jsonl",
    "doc": "17 CFR 230.506",
    "provisions": 62,
@@ -166,6 +220,186 @@
     "transitional": 3,
     "unless": 2,
     "without_prejudice": 1
+   }
+  },
+  {
+   "path": "ecfr/17-CFR-230.507.jsonl",
+   "doc": "17 CFR 230.507",
+   "provisions": 3,
+   "provisions_without_context": 0,
+   "markers_before": 5,
+   "markers_after": 5,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 5,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "does_not_apply": 2,
+    "exemption": 3
+   },
+   "after_by_kind": {
+    "does_not_apply": 2,
+    "exemption": 3
+   }
+  },
+  {
+   "path": "ecfr/17-CFR-230.508.jsonl",
+   "doc": "17 CFR 230.508",
+   "provisions": 6,
+   "provisions_without_context": 0,
+   "markers_before": 5,
+   "markers_after": 5,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 5,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "exemption": 4,
+    "provided_that": 1
+   },
+   "after_by_kind": {
+    "exemption": 4,
+    "provided_that": 1
+   }
+  },
+  {
+   "path": "ecfr/17-CFR-230.901.jsonl",
+   "doc": "17 CFR 230.901",
+   "provisions": 1,
+   "provisions_without_context": 0,
+   "markers_before": 1,
+   "markers_after": 1,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 1,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "exemption": 1
+   },
+   "after_by_kind": {
+    "exemption": 1
+   }
+  },
+  {
+   "path": "ecfr/17-CFR-230.902.jsonl",
+   "doc": "17 CFR 230.902",
+   "provisions": 108,
+   "provisions_without_context": 0,
+   "markers_before": 39,
+   "markers_after": 39,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 39,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "does_not_apply": 2,
+    "except": 5,
+    "exemption": 11,
+    "notwithstanding": 4,
+    "other_than": 11,
+    "provided_that": 1,
+    "reasonable_belief": 1,
+    "unless": 4
+   },
+   "after_by_kind": {
+    "does_not_apply": 2,
+    "except": 5,
+    "exemption": 11,
+    "notwithstanding": 4,
+    "other_than": 11,
+    "provided_that": 1,
+    "reasonable_belief": 1,
+    "unless": 4
+   }
+  },
+  {
+   "path": "ecfr/17-CFR-230.903.jsonl",
+   "doc": "17 CFR 230.903",
+   "provisions": 45,
+   "provisions_without_context": 0,
+   "markers_before": 35,
+   "markers_after": 35,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 35,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "cross_ref_exception": 2,
+    "does_not_apply": 4,
+    "except": 1,
+    "exemption": 5,
+    "notwithstanding": 1,
+    "other_than": 13,
+    "provided_that": 3,
+    "reasonable_belief": 1,
+    "unless": 5
+   },
+   "after_by_kind": {
+    "cross_ref_exception": 2,
+    "does_not_apply": 4,
+    "except": 1,
+    "exemption": 5,
+    "notwithstanding": 1,
+    "other_than": 13,
+    "provided_that": 3,
+    "reasonable_belief": 1,
+    "unless": 5
+   }
+  },
+  {
+   "path": "ecfr/17-CFR-230.904.jsonl",
+   "doc": "17 CFR 230.904",
+   "provisions": 10,
+   "provisions_without_context": 0,
+   "markers_before": 4,
+   "markers_after": 4,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 4,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "except": 1,
+    "exemption": 1,
+    "other_than": 2
+   },
+   "after_by_kind": {
+    "except": 1,
+    "exemption": 1,
+    "other_than": 2
+   }
+  },
+  {
+   "path": "ecfr/17-CFR-230.905.jsonl",
+   "doc": "17 CFR 230.905",
+   "provisions": 1,
+   "provisions_without_context": 0,
+   "markers_before": 2,
+   "markers_after": 2,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 2,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "notwithstanding": 1,
+    "subject_to": 1
+   },
+   "after_by_kind": {
+    "notwithstanding": 1,
+    "subject_to": 1
    }
   },
   {

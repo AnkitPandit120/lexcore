@@ -1,8 +1,17 @@
 import Lexcore.Corpus.Ecfr.CFR17_230_144
+import Lexcore.Corpus.Ecfr.CFR17_230_500
 import Lexcore.Corpus.Ecfr.CFR17_230_501
 import Lexcore.Corpus.Ecfr.CFR17_230_502
 import Lexcore.Corpus.Ecfr.CFR17_230_503
+import Lexcore.Corpus.Ecfr.CFR17_230_504
 import Lexcore.Corpus.Ecfr.CFR17_230_506
+import Lexcore.Corpus.Ecfr.CFR17_230_507
+import Lexcore.Corpus.Ecfr.CFR17_230_508
+import Lexcore.Corpus.Ecfr.CFR17_230_901
+import Lexcore.Corpus.Ecfr.CFR17_230_902
+import Lexcore.Corpus.Ecfr.CFR17_230_903
+import Lexcore.Corpus.Ecfr.CFR17_230_904
+import Lexcore.Corpus.Ecfr.CFR17_230_905
 import Lexcore.Corpus.Ecfr.CFR17_240_15c3_5
 import Lexcore.Corpus.Ecfr.CFR17_240_15l_1
 import Lexcore.Corpus.Ecfr.CFR17_240_17a_14
@@ -35,10 +44,19 @@ open Lexcore
 /-- Every pinned provision, document by document (manifest order). -/
 def all : List Provision :=
   Lexcore.Corpus.Ecfr.CFR17_230_144.all ++
+  Lexcore.Corpus.Ecfr.CFR17_230_500.all ++
   Lexcore.Corpus.Ecfr.CFR17_230_501.all ++
   Lexcore.Corpus.Ecfr.CFR17_230_502.all ++
   Lexcore.Corpus.Ecfr.CFR17_230_503.all ++
+  Lexcore.Corpus.Ecfr.CFR17_230_504.all ++
   Lexcore.Corpus.Ecfr.CFR17_230_506.all ++
+  Lexcore.Corpus.Ecfr.CFR17_230_507.all ++
+  Lexcore.Corpus.Ecfr.CFR17_230_508.all ++
+  Lexcore.Corpus.Ecfr.CFR17_230_901.all ++
+  Lexcore.Corpus.Ecfr.CFR17_230_902.all ++
+  Lexcore.Corpus.Ecfr.CFR17_230_903.all ++
+  Lexcore.Corpus.Ecfr.CFR17_230_904.all ++
+  Lexcore.Corpus.Ecfr.CFR17_230_905.all ++
   Lexcore.Corpus.Ecfr.CFR17_240_15c3_5.all ++
   Lexcore.Corpus.Ecfr.CFR17_240_15l_1.all ++
   Lexcore.Corpus.Ecfr.CFR17_240_17a_14.all ++

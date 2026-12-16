@@ -50,7 +50,7 @@ instruments:
     machine_readable: true
     formalisation_value: high
     verified: opened
-    notes: "Accredited investor definition (230.501), Rule 506(b)/(c), bad actor disqualification (506(d)), general solicitation conditions. Enumerated conditions; very high formalisation value."
+    notes: "Accredited investor definition (230.501), Rule 506(b)/(c), bad actor disqualification (506(d)), general solicitation conditions. Enumerated conditions; very high formalisation value. In the corpus: every section of Regulation D, 17 CFR 230.500-230.508 (230.505 is reserved and has no text), from the eCFR connector."
   - id: us-rule144
     title: "Rule 144 - Persons deemed not to be engaged in a distribution (17 CFR 230.144)"
     domain: [securities]
@@ -62,7 +62,7 @@ instruments:
     machine_readable: true
     formalisation_value: high
     verified: opened
-    notes: "Holding periods, volume limits, manner of sale - resale safe harbour. Companion: Rule 144A (230.144A) and Regulation S (230.901-905)."
+    notes: "Holding periods, volume limits, manner of sale - resale safe harbour. Companion: Rule 144A (230.144A) and Regulation S (230.901-905). In the corpus: 17 CFR 230.144, complete ((a)-(i) and the Preliminary Note; the current text has no (j) or (k)). Formalised in Lexcore/US/CFR17/Rule144.lean and Rule144Conditions.lean."
   - id: us-regs
     title: "Regulation S - Offshore offers and sales (17 CFR 230.901-230.905)"
     domain: [securities]
@@ -74,7 +74,7 @@ instruments:
     machine_readable: true
     formalisation_value: high
     verified: opened
-    notes: "Category 1/2/3 issuer conditions and distribution compliance periods; market-access relevance for non-US issuers."
+    notes: "Category 1/2/3 issuer conditions and distribution compliance periods; market-access relevance for non-US issuers. In the corpus: 17 CFR 230.901-230.905 (eCFR). Not yet pinned: the Regulation S Preliminary Notes, which sit outside any section in the eCFR XML (the eCFR connector reads sections only)."
   - id: us-regbi
     title: "Regulation Best Interest (17 CFR 240.15l-1)"
     domain: [consumer, securities]
