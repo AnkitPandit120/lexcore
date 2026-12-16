@@ -1,0 +1,168 @@
+jurisdiction: Germany
+code: de
+g20: true
+eu_member: true
+eu_layer: "EU regulations (DORA, MiCA, AI Act, GDPR, AMLR, Prospectus Regulation) apply directly - see eu.yml. This file covers the national layer: transposing statutes and BaFin administrative practice."
+regulators:
+  - {name: "Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)", url: "https://www.bafin.de/"}
+  - {name: "Deutsche Bundesbank", url: "https://www.bundesbank.de/"}
+  - {name: "Der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (BfDI)", url: "https://www.bfdi.bund.de/"}
+  - {name: "Financial Intelligence Unit (Zoll)", url: "https://www.zoll.de/"}
+official_language: de
+law_portal:
+  name: "Gesetze im Internet (Bundesministerium der Justiz / juris)"
+  url: "https://www.gesetze-im-internet.de/"
+  api: true
+  api_url: "https://www.gesetze-im-internet.de/gii-toc.xml"
+  formats: [xml, html, pdf, epub]
+text_licence:
+  summary: "Statutes, ordinances, official decrees and announcements enjoy no copyright protection (UrhG § 5 Abs. 1, 'Amtliche Werke')."
+  url: "https://www.gesetze-im-internet.de/urhg/__5.html"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Opened 2026-12: the hinweise page states texts are available for display, printing and download, and deep links are
+    expressly permitted; it carries no restrictive copyright notice. Per-law XML (xml.zip, DTD-documented) and a daily
+    XML table of contents (gii-toc.xml) are available - no key needed. Texts are non-official consolidations
+    ('nichtamtliches Inhaltsverzeichnis'); the authentic text is the Bundesgesetzblatt (electronic since 1 January 2023).
+    BaFin circulars (MaRisk etc.) are administrative guidance; whether they fall under § 5(1) or § 5(2) UrhG is unclear and
+    BaFin pages blocked scripted access (HTTP 403) - hash-only for BaFin material until its terms are checked.
+official_english:
+  available: "partial"
+  authoritative: false
+  url: "https://www.gesetze-im-internet.de/Teilliste_translations.html"
+  licence: "unclear"
+  note: "Official-portal translations exist for e.g. BDSG, BGB, UrhG but not KWG/WpHG/GwG; BaFin publishes non-binding English versions of KWG, WpHG and MaRisk. Only German is authoritative."
+instruments:
+  - id: de-kwg
+    title: "Kreditwesengesetz (KWG) - §§ 25a-25c Geschäftsorganisation, Auslagerung, Geschäftsleiter"
+    domain: [outsourcing, accountability, resilience]
+    issuer: Bundestag / BaFin
+    type: statute
+    binding: true
+    url: "https://www.gesetze-im-internet.de/kredwg/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "§ 25a proper business organisation (basis for MaRisk), § 25b outsourcing, § 25c management requirements; § 1a scope of DORA application. No SM&CR-style individual regime; management accountability via § 25c and § 54a criminal liability."
+  - id: de-wphg
+    title: "Wertpapierhandelsgesetz (WpHG)"
+    domain: [consumer, securities]
+    issuer: Bundestag / BaFin
+    type: statute
+    binding: true
+    url: "https://www.gesetze-im-internet.de/wphg/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "MiFID II transposition: § 63 conduct incl. marketing communications, § 64 advice, § 80 organisation/outsourcing."
+  - id: de-wppg
+    title: "Wertpapierprospektgesetz (WpPG)"
+    domain: [securities]
+    issuer: Bundestag / BaFin
+    type: statute
+    binding: true
+    url: "https://www.gesetze-im-internet.de/wppg/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "National supplement to the EU Prospectus Regulation: national exemption thresholds, securities information sheet (WIB)."
+  - id: de-vermanlg
+    title: "Vermögensanlagengesetz (VermAnlG)"
+    domain: [securities, consumer]
+    issuer: Bundestag / BaFin
+    type: statute
+    binding: true
+    url: "https://www.gesetze-im-internet.de/vermanlg/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Prospectus duty for non-securities investments, exemptions (crowdfunding thresholds), advertising requirements (§ 12) - high finprom value."
+  - id: de-kmag
+    title: "Kryptomärkteaufsichtsgesetz (KMAG)"
+    domain: [crypto]
+    issuer: Bundestag / BaFin
+    type: statute
+    binding: true
+    url: "https://www.gesetze-im-internet.de/kmag/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "National implementation of MiCA (competent authority, sanctions, transitional rules), enacted via the FinmadiG package. Companion ordinances (e.g. KMAnzV) on the portal."
+  - id: de-gwg
+    title: "Geldwäschegesetz (GwG)"
+    domain: [aml, crypto]
+    issuer: Bundestag / BaFin / FIU
+    type: statute
+    binding: true
+    url: "https://www.gesetze-im-internet.de/gwg_2017/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Obliged entities, CDD (§§ 10-17), suspicious transaction reports (§ 43). To be largely displaced by the EU AMLR from 10 July 2027."
+  - id: de-bdsg
+    title: "Bundesdatenschutzgesetz (BDSG)"
+    domain: [data, ai]
+    issuer: Bundestag / BfDI
+    type: statute
+    binding: true
+    url: "https://www.gesetze-im-internet.de/bdsg_2018/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "§ 31 scoring/credit information (its compatibility with GDPR Art. 22 was questioned by CJEU C-634/21 SCHUFA; check any reform). Official English translation exists (englisch_bdsg)."
+  - id: de-marisk
+    title: "BaFin Rundschreiben - Mindestanforderungen an das Risikomanagement (MaRisk)"
+    domain: [outsourcing, ai, accountability, resilience]
+    issuer: BaFin
+    type: circular
+    binding: false
+    url: "https://www.bafin.de/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Interprets KWG § 25a; AT 9 outsourcing, AT 4.3.5 models (to confirm), BTO credit processes. Current circular number and URL to pin from BaFin (site returns 403 to scripts). DORA displaces the ICT parts."
+  - id: de-bait
+    title: "BaFin Bankaufsichtliche Anforderungen an die IT (BAIT) - repealed with effect from end of 2026"
+    domain: [resilience, outsourcing]
+    issuer: BaFin
+    type: circular
+    binding: false
+    url: "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_12_02_vollstaendiges_aus_fuer_bait_zum_jahresende.html"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "BaFin notice of 2 December 2026: BAIT fully repealed at year-end 2026 as further institutions fall under DORA from 1 January 2027 (KWG § 1a). VAIT, KAIT, ZAIT repealed 17 January 2025. Pin as historical only."
+  - id: de-bafin-dora-hinweise
+    title: "BaFin Aufsichtsmitteilung - Umsetzungshinweise DORA (July 2024)"
+    domain: [resilience, outsourcing]
+    issuer: BaFin
+    type: guidance
+    binding: false
+    url: "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2024/Aufsichtsmitteilung_Umsetzungshinweise_DORA.html"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Maps BAIT/VAIT to DORA Arts 5-15; English version published by BaFin. A second notice (August 2025) covers the simplified framework (DORA Art. 16)."
+  - id: de-bafin-ki-ikt
+    title: "BaFin Orientierungshilfe zu IKT-Risiken beim Einsatz von KI (18 December 2025)"
+    domain: [ai, resilience]
+    issuer: BaFin
+    type: guidance
+    binding: false
+    url: "https://www.bafin.de/SharedDocs/Downloads/DE/Anlage/dl_Anlage_orientierungshilfe_IKT_Risiken_bei_KI.pdf?__blob=publicationFile"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: seen
+    notes: "ICT risks of AI under DORA; BaFin states it is not a binding DORA interpretation. Directly relevant to the AI-agents book."
+priority: 2

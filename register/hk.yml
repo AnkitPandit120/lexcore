@@ -1,0 +1,160 @@
+jurisdiction: Hong Kong SAR, China
+code: hk
+g20: false
+regulators:
+  - {name: "Hong Kong Monetary Authority", url: "https://www.hkma.gov.hk/eng/"}
+  - {name: "Securities and Futures Commission", url: "https://www.sfc.hk/en/"}
+  - {name: "Office of the Privacy Commissioner for Personal Data", url: "https://www.pcpd.org.hk/"}
+official_language: "zh-Hant, en"
+law_portal:
+  name: "Hong Kong e-Legislation (Department of Justice)"
+  url: "https://www.elegislation.gov.hk/"
+  api: true
+  api_url: "https://data.gov.hk/en-data/dataset/hk-doj-hkel-legislation-current"
+  formats: [xml, pdf, html]
+text_licence:
+  summary: "Legislation text is HKSAR Government copyright. The DATA.GOV.HK terms allow browsing, downloading, distributing and reproducing the data for commercial and non-commercial purposes free of charge, subject to conditions (source acknowledgement, indemnity)."
+  url: "https://data.gov.hk/en/terms-and-conditions"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Opened 2026-12: DATA.GOV.HK terms state "You are allowed to browse, download, distribute, reproduce, hyperlink to, and print
+    the Data for both commercial and non-commercial purposes on a free-of-charge basis on condition that..." (conditions
+    include an indemnity). The permission attaches to the open-data XML (HKLM schema) bulk ZIPs, so lexcore should source
+    text from those ZIPs rather than scraping elegislation.gov.hk (a JavaScript app). Only verified copies on HKeL have legal
+    status (Legislation Publication Ordinance, Cap. 614, s.5). HKMA and SFC guidance are under their own website terms -
+    hash-only until checked.
+official_english: {available: "yes", authoritative: true, url: "https://www.elegislation.gov.hk/", licence: "DATA.GOV.HK terms", note: "English and Chinese texts are equally authentic (Official Languages Ordinance, Cap. 5)."}
+instruments:
+  - id: hk-sfo
+    title: "Securities and Futures Ordinance (Cap. 571)"
+    domain: [securities, consumer, crypto, accountability]
+    issuer: Legislative Council / SFC
+    type: statute
+    binding: true
+    url: "https://www.elegislation.gov.hk/hk/cap571"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Opened via DATA.GOV.HK XML (cap_571, version 2026-11-16). s.103 offers of investments (issue of advertisements), Part XVB VA service providers (VATP licensing). Subsidiary legislation incl. Cap. 571V/571W present in the same dataset."
+  - id: hk-cwumpo
+    title: "Companies (Winding Up and Miscellaneous Provisions) Ordinance (Cap. 32) - prospectus regime"
+    domain: [securities]
+    issuer: Legislative Council / SFC
+    type: statute
+    binding: true
+    url: "https://www.elegislation.gov.hk/hk/cap32"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Opened via DATA.GOV.HK XML. Seventeenth Schedule safe harbours (professional investors, fewer than 50 persons, HK$5m minimum). Very rule-like."
+  - id: hk-stablecoins
+    title: "Stablecoins Ordinance (Cap. 656)"
+    domain: [crypto, aml, consumer]
+    issuer: Legislative Council / HKMA
+    type: statute
+    binding: true
+    url: "https://www.elegislation.gov.hk/hk/cap656"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Opened via DATA.GOV.HK XML (cap_656, version 2026-09-10). Licensing of fiat-referenced stablecoin issuers; offering restrictions to permitted offerors. In force 1 August 2025 (per secondary sources; confirm commencement notice)."
+  - id: hk-amlo
+    title: "Anti-Money Laundering and Counter-Terrorist Financing Ordinance (Cap. 615)"
+    domain: [aml, crypto]
+    issuer: Legislative Council / HKMA / SFC
+    type: statute
+    binding: true
+    url: "https://www.elegislation.gov.hk/hk/cap615"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Opened via DATA.GOV.HK XML. Schedule 2 CDD requirements; VASP licensing (Part 5B)."
+  - id: hk-pdpo
+    title: "Personal Data (Privacy) Ordinance (Cap. 486)"
+    domain: [data]
+    issuer: Legislative Council / PCPD
+    type: statute
+    binding: true
+    url: "https://www.elegislation.gov.hk/hk/cap486"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Opened via DATA.GOV.HK XML. Six data protection principles; no automated-decision right. PCPD AI model framework (2024) is guidance."
+  - id: hk-banking-ord
+    title: "Banking Ordinance (Cap. 155)"
+    domain: [outsourcing, accountability, resilience]
+    issuer: Legislative Council / HKMA
+    type: statute
+    binding: true
+    url: "https://www.elegislation.gov.hk/hk/cap155"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Opened via DATA.GOV.HK XML. Authorisation criteria (Seventh Schedule), fit and proper managers (s.71/72B)."
+  - id: hk-hkma-or2
+    title: "HKMA Supervisory Policy Manual OR-2 Operational Resilience (V.1, 31 May 2022)"
+    domain: [resilience, outsourcing]
+    issuer: HKMA
+    type: guidance
+    binding: false
+    url: "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20220531-2-EN/OR-2.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Non-statutory guideline; AIs to be operationally resilient by 31 May 2026 (HKMA reports all met it). Read with SA-2 (Outsourcing), TM-G-1 and the January 2026 cloud practice guide."
+  - id: hk-hkma-sa2
+    title: "HKMA Supervisory Policy Manual SA-2 Outsourcing"
+    domain: [outsourcing]
+    issuer: HKMA
+    type: guidance
+    binding: false
+    url: "https://www.hkma.gov.hk/eng/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Direct BRDR URL to pin."
+  - id: hk-hkma-genai
+    title: "HKMA circular - Consumer Protection in respect of Use of Generative Artificial Intelligence (2024) and BDAI guiding principles (2019)"
+    domain: [ai, consumer]
+    issuer: HKMA
+    type: circular
+    binding: false
+    url: "https://brdr.hkma.gov.hk/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: unverified
+    notes: "Reported date around August 2024 - not confirmed. Governance, fairness, transparency, human-in-the-loop. Relevant to AI-agents book."
+  - id: hk-sfc-code-of-conduct
+    title: "SFC Code of Conduct for Persons Licensed by or Registered with the SFC"
+    domain: [consumer, securities, crypto]
+    issuer: SFC
+    type: guidance
+    binding: false
+    url: "https://www.sfc.hk/en/Rules-and-standards/Codes-and-guidelines/Codes"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Suitability, complex products, virtual asset distribution requirements. Listing page opened; direct code PDF to pin."
+  - id: hk-sfc-mic
+    title: "SFC Manager-In-Charge regime (circular of December 2016)"
+    domain: [accountability]
+    issuer: SFC
+    type: circular
+    binding: false
+    url: "https://www.sfc.hk/en/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Eight core functions with designated managers-in-charge. HKMA has a parallel Management Accountability expectation for registered institutions. Direct URL to pin."
+priority: 2
