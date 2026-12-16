@@ -10,7 +10,7 @@ def test_committed_registry_checks_against_corpus():
     assert registry.check(REPO) == []
     reg = registry.load(REPO)
     mods = {m["module"] for m in reg["modules"]}
-    assert "Lexcore.UK.FSMA.S21" in mods
+    assert {"Lexcore.UK.FSMA.S21", "Lexcore.US.CFR17.Rule144"} <= mods
 
 
 def test_every_observation_kind_and_field():

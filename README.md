@@ -18,8 +18,14 @@ It has two halves:
 
 The corpus covers the UK (FSMA 2000 s21 and the Financial Promotion Order 2005), the EU (MiCA,
 Regulation (EU) 2023/1114) and the US (17 CFR: Rule 144, Regulation D, Rule 15c3-5, Regulation
-Best Interest and others). The aim is to cover as many G20 economies as possible. The worked
-formalisation is [`Lexcore/UK/FSMA/S21.lean`](Lexcore/UK/FSMA/S21.lean).
+Best Interest and others). The aim is to cover as many G20 economies as possible.
+
+Formalisations so far:
+
+- [`Lexcore/UK/FSMA/S21.lean`](Lexcore/UK/FSMA/S21.lean): the UK restriction on financial
+  promotion and its exemption routes. This is the worked example that sets the pattern.
+- [`Lexcore/US/CFR17/Rule144.lean`](Lexcore/US/CFR17/Rule144.lean): the Rule 144(b)(1) safe
+  harbour for resales by non-affiliates (holding period and current public information).
 
 > **Not legal advice.** A formalisation is a reading of legal text. Its observations record the
 > choices behind that reading. No module has had legal review unless it says so.
@@ -153,7 +159,8 @@ Lexcore/Core.lean ...       semantics: Core, Theorems, Lits, Audit (generic proo
 Lexcore/Provision.lean      provisions as Lean data; pins
 Lexcore/Observation.lean    observations, @[observation], @[citations], #observations
 Lexcore/Corpus/             GENERATED from the manifest (lexcore gen-lean)
-Lexcore/UK/FSMA/S21.lean    worked formalisation
+Lexcore/UK/FSMA/S21.lean    worked formalisation (FSMA 2000 s21)
+Lexcore/US/CFR17/Rule144.lean  Rule 144(b)(1) safe harbour
 index/registry.json         GENERATED citations and observations per module (lexcore registry --export)
 scripts/                    registry export, axiom audit, drift issue script
 SEMANTICS.md                corpus format and rule semantics (the contract)

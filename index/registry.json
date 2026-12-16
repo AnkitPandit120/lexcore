@@ -301,6 +301,230 @@
           "sha256": "e94e8f5768009d6c402094fc56277c0ec9eb2c10f213134444cceb6efc2a46c3"
         }
       ]
+    },
+    {
+      "citations": [
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(a)(1)",
+          "provision_sha256": "bd8c41dfb15929c7e94ff4e958d56edc2ede22e9aec5c54b35d030e3b77cd750",
+          "sha256": "bd8c41dfb15929c7e94ff4e958d56edc2ede22e9aec5c54b35d030e3b77cd750"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(a)(3)",
+          "provision_sha256": "eba592240424d679a3404c79581c6258622f60fb3cf8f87f84f14d3a2d1f9c5e",
+          "sha256": "eba592240424d679a3404c79581c6258622f60fb3cf8f87f84f14d3a2d1f9c5e"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(b)",
+          "provision_sha256": "d054d0a89ddba52c7a815792fcf0c4b6029a0b5414b43f27da98bf7d0206fcbb",
+          "sha256": "d054d0a89ddba52c7a815792fcf0c4b6029a0b5414b43f27da98bf7d0206fcbb"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(b)(1)(i)",
+          "provision_sha256": "fa57ef620ce2c2dafbd4d6f496d94a3bc5f6c7f853a434f94977c6cc0b814358",
+          "sha256": "fa57ef620ce2c2dafbd4d6f496d94a3bc5f6c7f853a434f94977c6cc0b814358"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(b)(1)(ii)",
+          "provision_sha256": "e365764e82e47f6cb8428153b603253e80f54f4177c8908e33455d45f8ec3cc0",
+          "sha256": "e365764e82e47f6cb8428153b603253e80f54f4177c8908e33455d45f8ec3cc0"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(b)(2)",
+          "provision_sha256": "bd2138d5ecb2037cf06eee2487f35d5c9223a4511fd31dd5255c292094cb8f9b",
+          "sha256": "bd2138d5ecb2037cf06eee2487f35d5c9223a4511fd31dd5255c292094cb8f9b"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(c)(1)",
+          "provision_sha256": "bb1561430660a58f8a17130ef33dcaa479aba566cf712e72d76d5150231f4bdf",
+          "sha256": "bb1561430660a58f8a17130ef33dcaa479aba566cf712e72d76d5150231f4bdf"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(d)(1)(i)",
+          "provision_sha256": "3ff0c7a3b99d12d06ed92dae46ff569415fa777614bfa6bd72314ad8a760acae",
+          "sha256": "3ff0c7a3b99d12d06ed92dae46ff569415fa777614bfa6bd72314ad8a760acae"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(d)(1)(ii)",
+          "provision_sha256": "33c4230fe968093feef0bbfbaf787b88766b51e09d82829ff6e1b88d33b781cc",
+          "sha256": "33c4230fe968093feef0bbfbaf787b88766b51e09d82829ff6e1b88d33b781cc"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(d)(1)(iii)",
+          "provision_sha256": "0589671c0afb9cdbbf2c232d1ee7c8aaad49563dc1340af497cf5cea1f1ac833",
+          "sha256": "0589671c0afb9cdbbf2c232d1ee7c8aaad49563dc1340af497cf5cea1f1ac833"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(i)(1)",
+          "provision_sha256": "44af6fab96036a8828cefd61b6d0ed5eed28acc06f972000ae48338992aeb015",
+          "sha256": "44af6fab96036a8828cefd61b6d0ed5eed28acc06f972000ae48338992aeb015"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule144.citations",
+          "id": "ecfr:17-CFR-230.144(i)(2)",
+          "provision_sha256": "74af5002ff43ab1931dce697787ec8ac741892fb02cc6a17ab50072b0be24da2",
+          "sha256": "74af5002ff43ab1931dce697787ec8ac741892fb02cc6a17ab50072b0be24da2"
+        }
+      ],
+      "module": "Lexcore.US.CFR17.Rule144",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144.scope"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat affiliates like non-affiliates.",
+              "rejected_because": "144(b)(2) requires all the conditions of the section, not only (c) and (d)."
+            }
+          ],
+          "decl": "Lexcore.US.CFR17.Rule144.obsAffiliatesOutOfScope",
+          "effect": "`scope` requires `nonAffiliate`; an affiliate makes the verdict `notApplicable`.",
+          "id": "us.cfr17.rule144.affiliates-out-of-scope",
+          "interpretation": "Sales by or for affiliates (144(b)(2)) need all the conditions of the rule (volume, manner of sale, notice), which this module does not formalise. For them the model is `notApplicable`, never `compliant`.",
+          "kind": "scope",
+          "provision": "ecfr:17-CFR-230.144(b)(2)",
+          "provision_sha256": "bd2138d5ecb2037cf06eee2487f35d5c9223a4511fd31dd5255c292094cb8f9b",
+          "quote": "shall be deemed not to be an underwriter of those securities within the meaning of section 2(a)(11) of the Act if all of the conditions of this section are met.",
+          "sha256": "bd2138d5ecb2037cf06eee2487f35d5c9223a4511fd31dd5255c292094cb8f9b"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144.monthsHeld",
+            "Lexcore.US.CFR17.Rule144.heldAtLeast",
+            "Lexcore.US.CFR17.Rule144.harbour"
+          ],
+          "alternatives": [
+            {
+              "reading": "Count days (for example 182 or 183 days for six months).",
+              "rejected_because": "The rule speaks of months and a year, not days; a day count would fix a boundary the text does not state. Whether a partial month counts is left to whoever supplies `monthsHeld`."
+            }
+          ],
+          "decl": "Lexcore.US.CFR17.Rule144.obsHoldingMonths",
+          "effect": "Integer fact `monthsHeld` (int index 0), compared with 6 and 12.",
+          "id": "us.cfr17.rule144.holding-period-months",
+          "interpretation": "The holding period is an input in whole months elapsed, counted from the later of the acquisition from the issuer and from an affiliate. \"Six months\" is `monthsHeld ≥ 6` and \"one year\" (144(d)(1)(ii)) is `monthsHeld ≥ 12`.",
+          "kind": "temporal",
+          "provision": "ecfr:17-CFR-230.144(d)(1)(i)",
+          "provision_sha256": "3ff0c7a3b99d12d06ed92dae46ff569415fa777614bfa6bd72314ad8a760acae",
+          "quote": "a minimum of six months must elapse between the later of the date of the acquisition of the securities from the issuer, or from an affiliate of the issuer, and any resale",
+          "sha256": "3ff0c7a3b99d12d06ed92dae46ff569415fa777614bfa6bd72314ad8a760acae"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144.monthsHeld"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule144.obsHoldingStart",
+          "effect": "`monthsHeld` must already reflect 144(d)(1)(iii) and 144(d)(3).",
+          "id": "us.cfr17.rule144.holding-period-start",
+          "interpretation": "When the holding period starts (144(d)(1)(iii), and the tacking rules of 144(d)(3)) is folded into the input `monthsHeld`; the model does not compute it from dates.",
+          "kind": "definition-dependency",
+          "provision": "ecfr:17-CFR-230.144(d)(1)(iii)",
+          "provision_sha256": "0589671c0afb9cdbbf2c232d1ee7c8aaad49563dc1340af497cf5cea1f1ac833",
+          "quote": "the holding period shall not begin until the full purchase price or other consideration is paid or given",
+          "sha256": "0589671c0afb9cdbbf2c232d1ee7c8aaad49563dc1340af497cf5cea1f1ac833"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144.harbour"
+          ],
+          "alternatives": [
+            {
+              "reading": "Write the two branches of 144(b)(1)(i) and (ii) separately: (reporting and its conditions) or (not reporting and one year).",
+              "rejected_because": "Equivalent in two-valued logic, but under three-valued logic an unknown reporting status would make both branches unknown, so a seller who has held for a year would be escalated although the text makes the reporting status irrelevant."
+            }
+          ],
+          "decl": "Lexcore.US.CFR17.Rule144.obsKleeneForm",
+          "effect": "`harbour` = any [held at least 12 months, all [reporting issuer, held at least 6 months, current public information]].",
+          "id": "us.cfr17.rule144.one-year-either-way",
+          "interpretation": "After one year, (c)(1) no longer applies to a reporting issuer's securities, and one year is the non-reporting holding period too. So the harbour is: one year held, or (reporting issuer, six months held, current public information). Written that way, one year suffices even when the reporting status is unknown.",
+          "kind": "carve-out",
+          "provision": "ecfr:17-CFR-230.144(b)(1)(i)",
+          "provision_sha256": "fa57ef620ce2c2dafbd4d6f496d94a3bc5f6c7f853a434f94977c6cc0b814358",
+          "quote": "The requirements of paragraph (c)(1) of this section shall not apply to restricted securities sold for the account of a person who is not an affiliate of the issuer at the time of the sale and has not been an affiliate during the preceding three months, provided a period of one year has elapsed",
+          "sha256": "fa57ef620ce2c2dafbd4d6f496d94a3bc5f6c7f853a434f94977c6cc0b814358"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144.nonAffiliate",
+            "Lexcore.US.CFR17.Rule144.scope"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule144.obsNonAffiliate",
+          "effect": "Fact `nonAffiliate` (scope).",
+          "id": "us.cfr17.rule144.non-affiliate",
+          "interpretation": "Control is a question of fact outside the model. `nonAffiliate` is true only if the seller is not an affiliate at the time of the sale and was not one during the preceding three months, as 144(b)(1) requires.",
+          "kind": "definition-dependency",
+          "provision": "ecfr:17-CFR-230.144(a)(1)",
+          "provision_sha256": "bd8c41dfb15929c7e94ff4e958d56edc2ede22e9aec5c54b35d030e3b77cd750",
+          "quote": "An affiliate of an issuer is a person that directly, or indirectly through one or more intermediaries, controls, or is controlled by, or is under common control with, such issuer.",
+          "sha256": "bd8c41dfb15929c7e94ff4e958d56edc2ede22e9aec5c54b35d030e3b77cd750"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144.shellIssuerExcluded",
+            "Lexcore.US.CFR17.Rule144.scope"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule144.obsParagraphI",
+          "effect": "`scope` requires `shellIssuerExcluded` to be false.",
+          "id": "us.cfr17.rule144.shell-issuers",
+          "interpretation": "Paragraph (i) (with the (i)(2) exception that restores the rule after a former shell issuer files Form 10 information) is one input fact. If it excludes the securities, the model is `notApplicable`: 144(b) is \"subject to paragraph (i)\".",
+          "kind": "carve-out",
+          "provision": "ecfr:17-CFR-230.144(i)(1)",
+          "provision_sha256": "44af6fab96036a8828cefd61b6d0ed5eed28acc06f972000ae48338992aeb015",
+          "quote": "This section is not available for the resale of securities initially issued by an issuer defined below:",
+          "sha256": "44af6fab96036a8828cefd61b6d0ed5eed28acc06f972000ae48338992aeb015"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144.reportingIssuer",
+            "Lexcore.US.CFR17.Rule144.currentPublicInfo"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule144.obsReporting",
+          "effect": "Facts `reportingIssuer` and `currentPublicInfo`.",
+          "id": "us.cfr17.rule144.reporting-issuer",
+          "interpretation": "Reporting status (section 13 or 15(d) of the Exchange Act, for at least 90 days) and whether the issuer has filed what 144(c)(1) lists are input facts; the Exchange Act is not in the corpus.",
+          "kind": "cross-reference",
+          "provision": "ecfr:17-CFR-230.144(c)(1)",
+          "provision_sha256": "bb1561430660a58f8a17130ef33dcaa479aba566cf712e72d76d5150231f4bdf",
+          "quote": "subject to the reporting requirements of section 13 or 15(d) of the Exchange Act and has:",
+          "sha256": "bb1561430660a58f8a17130ef33dcaa479aba566cf712e72d76d5150231f4bdf"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144.unavailable"
+          ],
+          "alternatives": [
+            {
+              "reading": "Read `violation` as an unlawful resale.",
+              "rejected_because": "The text only says when a person is deemed not to be an underwriter; it does not prohibit anything."
+            }
+          ],
+          "decl": "Lexcore.US.CFR17.Rule144.obsVerdictMeaning",
+          "effect": "The rule is phrased as `unavailable` (the harbour is not available).",
+          "id": "us.cfr17.rule144.meaning-of-verdicts",
+          "interpretation": "Rule 144 is a safe harbour: it deems a person not to be an underwriter. `compliant` means the harbour is available; `violation` means it is not, which does not make the resale unlawful (another exemption may apply).",
+          "kind": "scope",
+          "provision": "ecfr:17-CFR-230.144(b)(1)(ii)",
+          "provision_sha256": "e365764e82e47f6cb8428153b603253e80f54f4177c8908e33455d45f8ec3cc0",
+          "quote": "shall be deemed not to be an underwriter of those securities within the meaning of section 2(a)(11) of the Act if the condition of paragraph (d) of this section is met.",
+          "sha256": "e365764e82e47f6cb8428153b603253e80f54f4177c8908e33455d45f8ec3cc0"
+        }
+      ]
     }
   ],
   "schema": "lexcore-registry/1"
