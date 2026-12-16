@@ -594,6 +594,267 @@
     {
       "citations": [
         {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:art3(1)",
+          "provision_sha256": "c10c2da20e20ca9e48d566f676f466519241d24f6657f33bf647753a76fc005d",
+          "sha256": "c10c2da20e20ca9e48d566f676f466519241d24f6657f33bf647753a76fc005d"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:art6(2)",
+          "provision_sha256": "17f500c4676631b568780fc06be89fbdff5a927b58c7333b74274f9c36609cc8",
+          "sha256": "17f500c4676631b568780fc06be89fbdff5a927b58c7333b74274f9c36609cc8"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:art6(3)",
+          "provision_sha256": "9a1bfe2a7d09a7b0424ea8ec6c109053ceaecf70c6985376d0f560c5cdb5afad",
+          "sha256": "9a1bfe2a7d09a7b0424ea8ec6c109053ceaecf70c6985376d0f560c5cdb5afad"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:art6(3)(a)",
+          "provision_sha256": "62a9dcdfb8518508765fb7c2f92ac0f76c02b6da8074248a7dbc5e5ee285decc",
+          "sha256": "62a9dcdfb8518508765fb7c2f92ac0f76c02b6da8074248a7dbc5e5ee285decc"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:art6(3)(b)",
+          "provision_sha256": "229c4c7bf0486f41e55ea5a7888ae74cdb4f8a0637022189d4008763714bcd88",
+          "sha256": "229c4c7bf0486f41e55ea5a7888ae74cdb4f8a0637022189d4008763714bcd88"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:art6(3)(c)",
+          "provision_sha256": "7d5986b4a88fc8a7d4d61c54b18c83c3c259f3998800846a88d8a836738b7625",
+          "sha256": "7d5986b4a88fc8a7d4d61c54b18c83c3c259f3998800846a88d8a836738b7625"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:art6(3)(d)",
+          "provision_sha256": "662819335952e3d2f45dc194f7c7197a5cbd0da1974b5686051a154405b7a8e8",
+          "sha256": "662819335952e3d2f45dc194f7c7197a5cbd0da1974b5686051a154405b7a8e8"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:art6(4)",
+          "provision_sha256": "96425693b48c2de1bc37212b0d18a9a945fcd23f0a6e83b849771a9094eeb74d",
+          "sha256": "96425693b48c2de1bc37212b0d18a9a945fcd23f0a6e83b849771a9094eeb74d"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:art113(c)",
+          "provision_sha256": "f4df3a331ff3cfedeee8a028ffcfe929ea2b50dd93acce7fbb11dbda5ef21eaf",
+          "sha256": "f4df3a331ff3cfedeee8a028ffcfe929ea2b50dd93acce7fbb11dbda5ef21eaf"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:art113(c)(i)",
+          "provision_sha256": "2d54280e9ba1096cf4d3f30634c29fd049b81962349b412d66fc5b448d2a8f38",
+          "sha256": "2d54280e9ba1096cf4d3f30634c29fd049b81962349b412d66fc5b448d2a8f38"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:anxIII",
+          "provision_sha256": "5240ae49a099ee7bd347efe4cfab1a163ef7ff24fb8ec3b254568eff4ef90c1a",
+          "sha256": "5240ae49a099ee7bd347efe4cfab1a163ef7ff24fb8ec3b254568eff4ef90c1a"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:anxIII(5)(b)",
+          "provision_sha256": "dd63c3122d92d0ac6d19fbe4ce24105b58ab89a5bac9c670a8f8aac705b92f2d",
+          "sha256": "dd63c3122d92d0ac6d19fbe4ce24105b58ab89a5bac9c670a8f8aac705b92f2d"
+        },
+        {
+          "decl": "Lexcore.EU.AIAct.Art6.citations",
+          "id": "eurlex:32024R1689:anxIII(5)(c)",
+          "provision_sha256": "0b0d0711c963f6eaed622b5dc9e277ee9c74d45af1f2594f08dadafe20473dc0",
+          "sha256": "0b0d0711c963f6eaed622b5dc9e277ee9c74d45af1f2594f08dadafe20473dc0"
+        }
+      ],
+      "module": "Lexcore.EU.AIAct.Art6",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.EU.AIAct.Art6.creditworthiness",
+            "Lexcore.EU.AIAct.Art6.fraudDetection",
+            "Lexcore.EU.AIAct.Art6.listed"
+          ],
+          "alternatives": [
+            {
+              "reading": "The fraud exception applies only when fraud detection is the system's sole purpose.",
+              "rejected_because": "The text says \"used for the purpose of\", not \"solely\". A dual-purpose system that also scores creditworthiness is a hard case; the model treats `fraudDetection` true as taking it out of 5(b), and flags this for legal review."
+            },
+            {
+              "reading": "Encode the exception as a rule-level exception.",
+              "rejected_because": "That would also disapply point 5(c), which the exception does not qualify."
+            }
+          ],
+          "decl": "Lexcore.EU.AIAct.Art6.obs5b",
+          "effect": "`listed` = any [all [creditworthiness, not fraudDetection], lifeHealthPricing].",
+          "id": "eu.aiact.art6.annex-iii-5b",
+          "interpretation": "Point 5(b) lists systems intended to evaluate the creditworthiness of natural persons or establish their credit score, except systems used to detect financial fraud. The exception belongs to point 5(b) only, so it is part of the listing condition, not an exception to the whole rule: a fraud-detection system can still be listed under 5(c).",
+          "kind": "carve-out",
+          "provision": "eurlex:32024R1689:anxIII(5)(b)",
+          "provision_sha256": "dd63c3122d92d0ac6d19fbe4ce24105b58ab89a5bac9c670a8f8aac705b92f2d",
+          "quote": "with the exception of AI systems used for the purpose of detecting financial fraud",
+          "sha256": "dd63c3122d92d0ac6d19fbe4ce24105b58ab89a5bac9c670a8f8aac705b92f2d"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.AIAct.Art6.lifeHealthPricing",
+            "Lexcore.EU.AIAct.Art6.listed"
+          ],
+          "alternatives": [
+            {
+              "reading": "Both risk assessment and pricing are required (a system that only prices is not listed).",
+              "rejected_because": "The conjunction names the activities covered rather than requiring one system to do both; the narrower reading would let a pricing engine fed by another system's risk assessment escape. Flagged for legal review."
+            }
+          ],
+          "decl": "Lexcore.EU.AIAct.Art6.obs5c",
+          "effect": "Fact `lifeHealthPricing` (index 3).",
+          "id": "eu.aiact.art6.annex-iii-5c",
+          "interpretation": "Point 5(c) is one input fact. \"Risk assessment and pricing\" is read as either risk assessment or pricing for life or health insurance of natural persons.",
+          "kind": "scope",
+          "provision": "eurlex:32024R1689:anxIII(5)(c)",
+          "provision_sha256": "0b0d0711c963f6eaed622b5dc9e277ee9c74d45af1f2594f08dadafe20473dc0",
+          "quote": "AI systems intended to be used for risk assessment and pricing in relation to natural persons in the case of life and health insurance;",
+          "sha256": "0b0d0711c963f6eaed622b5dc9e277ee9c74d45af1f2594f08dadafe20473dc0"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.AIAct.Art6.isAiSystem",
+            "Lexcore.EU.AIAct.Art6.applies"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat every credit-scoring model as an AI system.",
+              "rejected_because": "Art 3(1) requires a machine-based system that infers how to generate outputs; rules fixed entirely by humans may not meet it."
+            }
+          ],
+          "decl": "Lexcore.EU.AIAct.Art6.obsAiSystem",
+          "effect": "Fact `isAiSystem` (index 0), part of `applies`.",
+          "id": "eu.aiact.art6.ai-system",
+          "interpretation": "Whether the system is an AI system under Art 3(1) is an input fact. A conventional scorecard that does not infer from its input how to generate outputs is not one, but that question is decided outside the model (the Commission's guidelines on the definition are not in the corpus).",
+          "kind": "definition-dependency",
+          "provision": "eurlex:32024R1689:art3(1)",
+          "provision_sha256": "c10c2da20e20ca9e48d566f676f466519241d24f6657f33bf647753a76fc005d",
+          "quote": "infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions",
+          "sha256": "c10c2da20e20ca9e48d566f676f466519241d24f6657f33bf647753a76fc005d"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.AIAct.Art6.dateYmd",
+            "Lexcore.EU.AIAct.Art6.applicationDate",
+            "Lexcore.EU.AIAct.Art6.applies"
+          ],
+          "alternatives": [
+            {
+              "reading": "Classify from the Act's general date of application (2 August 2026) and apply only the obligations later.",
+              "rejected_because": "Art 113(c) defers Chapter III Sections 1 to 3 as a whole, and Article 6 is in Section 1."
+            }
+          ],
+          "decl": "Lexcore.EU.AIAct.Art6.obsApplication",
+          "effect": "`applies` requires `dateYmd` ≥ 20271202.",
+          "id": "eu.aiact.art6.application-date",
+          "interpretation": "In the pinned consolidated text, Chapter III Sections 1 to 3, which include Article 6, apply to Annex III systems from 2 December 2027. Before that date the rule does not apply. The date is the one in the consolidation of 27 July 2026; the OJ amending act is not separately pinned.",
+          "kind": "temporal",
+          "provision": "eurlex:32024R1689:art113(c)(i)",
+          "provision_sha256": "2d54280e9ba1096cf4d3f30634c29fd049b81962349b412d66fc5b448d2a8f38",
+          "quote": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III; and",
+          "sha256": "2d54280e9ba1096cf4d3f30634c29fd049b81962349b412d66fc5b448d2a8f38"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.AIAct.Art6.derogation",
+            "Lexcore.EU.AIAct.Art6.narrowProcedural",
+            "Lexcore.EU.AIAct.Art6.improvesHumanResult",
+            "Lexcore.EU.AIAct.Art6.detectsPatterns",
+            "Lexcore.EU.AIAct.Art6.preparatoryTask"
+          ],
+          "alternatives": [
+            {
+              "reading": "The derogation needs both a condition in (a)-(d) and a separate finding that the system poses no significant risk of harm.",
+              "rejected_because": "The second subparagraph says when the first \"shall apply\"; reading in a second, cumulative test would make the listed conditions necessary but not sufficient, which the words do not say. This is the main reading to confirm with a lawyer: the stricter reading would make more systems high-risk."
+            }
+          ],
+          "decl": "Lexcore.EU.AIAct.Art6.obsDerogation",
+          "effect": "Exception `derogation`: any [(a), (b), (c), (d)] and not profiling.",
+          "id": "eu.aiact.art6.derogation-conditions",
+          "interpretation": "The derogation applies when any of conditions (a)-(d) is fulfilled: the conditions are read as the cases in which the system \"does not pose a significant risk of harm\" for the first subparagraph. There is no separate significant-risk fact.",
+          "kind": "ambiguity",
+          "provision": "eurlex:32024R1689:art6(3)",
+          "provision_sha256": "9a1bfe2a7d09a7b0424ea8ec6c109053ceaecf70c6985376d0f560c5cdb5afad",
+          "quote": "The first subparagraph shall apply where any of the following conditions is fulfilled:",
+          "sha256": "9a1bfe2a7d09a7b0424ea8ec6c109053ceaecf70c6985376d0f560c5cdb5afad"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.AIAct.Art6.derogation"
+          ],
+          "alternatives": [
+            {
+              "reading": "No documented assessment, no derogation.",
+              "rejected_because": "Art 6(4) attaches the duty to a provider \"who considers\" the system not high-risk; the classification in Art 6(3) does not refer to the documentation."
+            }
+          ],
+          "decl": "Lexcore.EU.AIAct.Art6.obsDocumentation",
+          "effect": "None on `derogation`.",
+          "id": "eu.aiact.art6.derogation-documentation",
+          "interpretation": "The provider's duty to document a derogation, and to register under Art 49(2), is a separate obligation. It is not a condition of the derogation and is not encoded.",
+          "kind": "scope",
+          "provision": "eurlex:32024R1689:art6(4)",
+          "provision_sha256": "96425693b48c2de1bc37212b0d18a9a945fcd23f0a6e83b849771a9094eeb74d",
+          "quote": "A provider who considers that an AI system referred to in Annex III is not high-risk shall document its assessment before that system is placed on the market or put into service.",
+          "sha256": "96425693b48c2de1bc37212b0d18a9a945fcd23f0a6e83b849771a9094eeb74d"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.AIAct.Art6.highRisk",
+            "Lexcore.EU.AIAct.Art6.listed"
+          ],
+          "alternatives": [
+            {
+              "reading": "Model a duty (for example the Article 9 risk-management system) and fire when it is missing.",
+              "rejected_because": "Those duties are in Articles 8 to 49; this module formalises the classification they depend on."
+            }
+          ],
+          "decl": "Lexcore.EU.AIAct.Art6.obsMeaning",
+          "effect": "Rule `highRisk`; its verdicts are read as a classification.",
+          "id": "eu.aiact.art6.classification-not-breach",
+          "interpretation": "Art 6(2) classifies; it imposes no duty itself. The rule fires when the system is high-risk, so `violation` means \"high-risk\" and `compliant` means \"not high-risk under Annex III points 5(b)-(c)\". Only those two points are modelled.",
+          "kind": "scope",
+          "provision": "eurlex:32024R1689:art6(2)",
+          "provision_sha256": "17f500c4676631b568780fc06be89fbdff5a927b58c7333b74274f9c36609cc8",
+          "quote": "AI systems referred to in Annex III shall be considered to be high-risk.",
+          "sha256": "17f500c4676631b568780fc06be89fbdff5a927b58c7333b74274f9c36609cc8"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.AIAct.Art6.profiling",
+            "Lexcore.EU.AIAct.Art6.derogation"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat every creditworthiness system as profiling, so 5(b) can never use the derogation.",
+              "rejected_because": "Likely in practice, but the text makes it a question of fact (\"where the AI system performs profiling\"); the model keeps it as an input."
+            }
+          ],
+          "decl": "Lexcore.EU.AIAct.Art6.obsProfiling",
+          "effect": "The derogation requires `profiling` to be known false (`profiling_defeats_derogation`).",
+          "id": "eu.aiact.art6.profiling-override",
+          "interpretation": "Profiling of natural persons defeats the derogation. \"Profiling\" has the GDPR meaning (Art 3(52) refers to Article 4(4) of Regulation (EU) 2016/679); whether the system profiles is an input fact. Credit scoring of natural persons will usually involve profiling.",
+          "kind": "carve-out",
+          "provision": "eurlex:32024R1689:art6(3)",
+          "provision_sha256": "9a1bfe2a7d09a7b0424ea8ec6c109053ceaecf70c6985376d0f560c5cdb5afad",
+          "quote": "Notwithstanding the first subparagraph, an AI system referred to in Annex III shall always be considered to be high-risk where the AI system performs profiling of natural persons.",
+          "sha256": "9a1bfe2a7d09a7b0424ea8ec6c109053ceaecf70c6985376d0f560c5cdb5afad"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
           "decl": "Lexcore.EU.MiCA.Art16.citations",
           "id": "eurlex:32023R1114:art3(1)(6)",
           "provision_sha256": "c342a543c57c6ecf9e481e8f3a82524cc4329341955ef9fa3974245d6cb8d58a",
