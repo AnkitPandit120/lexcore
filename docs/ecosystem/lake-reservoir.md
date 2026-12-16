@@ -56,7 +56,7 @@ Keep the package name lower-case (`lexcore`) and the library and namespace `Lexc
 
 ## Current state
 
-`lakefile.toml` has the metadata above, a root `lake-manifest.json` is committed and the toolchain is `v4.36.0` (the bump to v4.37.0 is [#12](https://github.com/esploro-group/lexcore/issues/12)). The Lake `version` equals the Python package's `version = "0.1.0"`, and [#55](https://github.com/esploro-group/lexcore/issues/55) adds a check that they match.
+`lakefile.toml` has the metadata above, a root `lake-manifest.json` is committed and the toolchain is `v4.37.0`. The Lake `version` equals the Python package's `version = "0.1.0"`, and [#55](https://github.com/esploro-group/lexcore/issues/55) adds a check that they match.
 
 ## Library layout for downstream users
 

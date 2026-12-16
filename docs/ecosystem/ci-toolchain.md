@@ -5,12 +5,12 @@ _Checked 2026-12-16._
 ## Where Lean is now
 
 - Lean ships a stable release **every month**, usually mid-month, and it is typically identical to the last release candidate. The next `-rc1` follows straight away ([tags and branches](https://leanprover-community.github.io/contribute/tags_and_branches.html)).
-- **v4.37.0 became stable on 14 Dec 2026**. v4.36.0 came out on 16 Nov 2026, and v4.37.0-rc1 on 18 Nov ([lean4 releases](https://github.com/leanprover/lean4/releases)). lexcore is on **v4.36.0, one release behind**, so the first bump is due now.
+- **v4.37.0 became stable on 14 Dec 2026**. v4.36.0 came out on 16 Nov 2026, and v4.37.0-rc1 on 18 Nov ([lean4 releases](https://github.com/leanprover/lean4/releases)). lexcore is on **v4.37.0** ([#12](https://github.com/esploro-group/lexcore/issues/12)).
 - Per-version release notes: `https://lean-lang.org/doc/reference/latest/releases/v4.XX.0/` ([index](https://lean-lang.org/doc/reference/latest/releases/)).
 
 ## Current CI
 
-`.github/workflows/ci.yml` already installs a **pinned elan with a checksum**, checks that `lean-toolchain` equals a hard-coded `LEAN_TOOLCHAIN`, greps for `sorry`/`admit`/`native_decide`/`axiom`, runs `scripts/AuditAxioms.lean`, and tests provenance by re-pinning s21(3) and expecting the build to fail. `drift.yml` runs a weekly source-drift check. This is stricter than lean-action's defaults, so keep it. The gaps are an **independent kernel replay** and **automatic bumps**. Note that the hard-coded `LEAN_TOOLCHAIN` means any bump bot PR must also edit `ci.yml`. Read it from `lean-toolchain` instead.
+`.github/workflows/ci.yml` already installs a **pinned elan with a checksum**, checks that `lean-toolchain` equals a hard-coded `LEAN_TOOLCHAIN`, greps for `sorry`/`admit`/`native_decide`/`axiom`, runs `scripts/AuditAxioms.lean`, and tests provenance by re-pinning s21(3) and expecting the build to fail. `drift.yml` runs a weekly source-drift check. This is stricter than lean-action's defaults, so keep it. The gaps are an **independent kernel replay** and **automatic bumps**. CI reads the toolchain from `lean-toolchain`, so a bump touches only that file (and the nested-package revs).
 
 ## lean-action
 

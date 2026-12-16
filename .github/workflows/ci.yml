@@ -46,19 +46,23 @@ jobs:
       ELAN_VERSION: v4.5.0
       # sha256 of elan-x86_64-unknown-linux-gnu.tar.gz for ELAN_VERSION (verified before use)
       ELAN_SHA256: 797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4
-      LEAN_TOOLCHAIN: leanprover/lean4:v4.36.0
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
         with:
           python-version: "3.13"
           enable-cache: true
-      - name: Toolchain file matches the pin
-        run: test "$(cat lean-toolchain)" = "$LEAN_TOOLCHAIN"
+      - name: Read the Lean toolchain from lean-toolchain (the single source of truth)
+        run: |
+          tc="$(tr -d '[:space:]' < lean-toolchain)"
+          echo "$tc" | grep -Eq '^leanprover/lean4:v[0-9]+\.[0-9]+\.[0-9]+$' || {
+            echo "lean-toolchain must name a stable leanprover/lean4 release, got '$tc'"; exit 1
+          }
+          echo "LEAN_TOOLCHAIN=$tc" >> "$GITHUB_ENV"
       - uses: actions/cache@v4
         with:
           path: ~/.elan
-          key: elan-${{ env.ELAN_VERSION }}-${{ env.LEAN_TOOLCHAIN }}
+          key: elan-${{ env.ELAN_VERSION }}-${{ hashFiles('lean-toolchain') }}
       - name: Install elan (pinned release, checksum verified) and the Lean toolchain
         run: |
           if [ ! -x "$HOME/.elan/bin/lake" ]; then
