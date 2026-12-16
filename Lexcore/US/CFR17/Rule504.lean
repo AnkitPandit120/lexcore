@@ -347,9 +347,40 @@ def pack : Pack where
   effect := "None on the rules; it limits what `compliant` means."
   affects := [``deviation508]
 
+@[observation] def obs502Except : Observation where
+  id := "us.cfr17.rule504.502c-d-except"
+  kind := .crossReference
+  provision := CFR17_230_502.s230_502_c
+  sha256 := "935e26bc059c74f83ecd8271554d9ee5db3d8ca85e7049174f160ec059494a52"
+  quote := "Except as provided in § 230.504(b)(1) or § 230.506(c)"
+  interpretation := "The exceptions in 502(c) and 502(d) for 504(b)(1) are the state-registration routes of 504(b)(1)(i)-(iii), encoded once as `stateRouteExc` on `solicitation` and `resale`. The 506(c) exception in 502(c) concerns Rule 506, which this module does not formalise."
+  effect := "Exception `stateRouteExc` on `solicitation` and `resale`."
+  affects := [``stateRouteExc, ``solicitation, ``resale]
+
+@[observation] def obs502dExcept : Observation where
+  id := "us.cfr17.rule504.502d-except"
+  kind := .crossReference
+  provision := CFR17_230_502.s230_502_d
+  sha256 := "6b2cf76cc7e41acb71a7ed11cedc376c1885ce025bd9b4339997217be0d5405d"
+  quote := "Except as provided in § 230.504(b)(1), securities acquired in a transaction under Regulation D"
+  interpretation := "The resale limitation of 502(d) gives way to 504(b)(1) in the same way as 502(c): an offering under a 504(b)(1) state route is outside it. Encoded by `stateRouteExc` on `resale` (see `us.cfr17.rule504.502c-d-except`)."
+  effect := "Exception `stateRouteExc` on `resale`."
+  affects := [``stateRouteExc, ``resale]
+
+@[observation] def obs508Conditions : Observation where
+  id := "us.cfr17.rule504.508-conditions"
+  kind := .carveOut
+  provision := CFR17_230_508.s230_508_a
+  sha256 := "166edfe647aebf7eb2e6ec5c8638fd57e8f8c99d3e60c6ff2a6fbf65e47fd3ce"
+  quote := "if the person relying on the exemption shows:"
+  interpretation := "508(a)(1)-(3) are the three conditions the relying person must show: the failure did not concern a requirement meant to protect that purchaser, it was insignificant to the offering as a whole, and a good faith and reasonable attempt was made to comply. Each is a fact; `deviation508` needs all three."
+  effect := "Exception `deviation508` = all [notProtective, insignificant, goodFaith]."
+  affects := [``deviation508, ``notProtective, ``insignificant, ``goodFaith]
+
 def observations : List Observation := [
   obsMeaning, obsOperativeWords, obsIneligible, obsLimit, obsLimitPerTransaction, obsBadActor,
-  obs502, obsAccredited, obs508, obs508Significant, obs508Actionable]
+  obs502, obsAccredited, obs508, obs508Significant, obs508Actionable,
+  obs502Except, obs502dExcept, obs508Conditions]
 
 /-! ## Provenance theorems -/
 

@@ -246,9 +246,20 @@ def pack : Pack where
   effect := "`applies` requires `dateYmd` ≥ 20271202."
   affects := [``dateYmd, ``applicationDate, ``applies]
 
+@[observation] def obsGuidelinesExcepted : Observation where
+  id := "eu.aiact.art6.art6-5-excepted"
+  kind := .scope
+  provision := Celex32024R1689.art113_c
+  sha256 := "f4df3a331ff3cfedeee8a028ffcfe929ea2b50dd93acce7fbb11dbda5ef21eaf"
+  quote := "with the exception of Article 6(5)"
+  interpretation := "Art 113(c) excepts Article 6(5) (the Commission's guidelines) from the deferred date. Article 6(5) is a duty of the Commission, not part of the classification rule, and is not formalised; the exception does not change when Article 6(2)-(3) apply."
+  effect := "None on the rule."
+  affects := [``applies]
+
 def observations : List Observation := [
   obsMeaning, obsAiSystem, obs5b, obs5c, obsDerogation, obsProfiling, obsDocumentation,
-  obsApplication]
+  obsApplication,
+  obsGuidelinesExcepted]
 
 /-! ## Provenance theorems -/
 

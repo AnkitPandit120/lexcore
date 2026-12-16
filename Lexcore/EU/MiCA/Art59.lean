@@ -342,10 +342,21 @@ def exempt (ρ : Env) : Prop :=
   effect := "Rule `nameRestriction`: applies = not isCasp; violated = suggestsCasp."
   affects := [``isCasp, ``suggestsCasp, ``nameRestriction]
 
+@[observation] def obsTransitionalCarve : Observation where
+  id := "eu.mica.art59.art143-3-carve-out"
+  kind := .carveOut
+  provision := Celex32023R1114.art143_3
+  sha256 := "7ce1b4adb6400efdc2f6b034efdeca5a82eed320bd5f508fd0a8f22a483462db"
+  quote := "may continue to do so until 1 July 2026 or until they are granted or refused an authorisation pursuant to Article 63, whichever is sooner."
+  interpretation := "Art 143(3) is an exception to Art 59(1), encoded as `transitional`. The reference date of 30 December 2024 is `providedBefore2025`, the end date and the Article 63 decision are its other conjuncts, and the Member State option (\"is less strict than this Regulation\" is that State's assessment) is `memberStateRegimeRunning`. The dates and the option are recorded in `eu.mica.art59.transitional-art143-3` and `eu.mica.art59.transitional-member-state-option`."
+  effect := "Exception `transitional`."
+  affects := [``transitional]
+
 def observations : List Observation := [
   obsService, obsProfessional, obsRestriction, obsAuthorised, obsLegalForm, obsArt60,
   obsReverseSolicitation, obsNewTypes, obsEsmaGuidelines, obsTransitional, obsMemberStateOption,
-  obsName]
+  obsName,
+  obsTransitionalCarve]
 
 /-! ## Provenance theorems -/
 

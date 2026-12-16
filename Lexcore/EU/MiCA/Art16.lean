@@ -393,11 +393,42 @@ def exempt (ρ : Env) : Prop :=
   effect := "Exception `transitionalCreditInstitution` = all [transitional143_5, not art17Decided]."
   affects := [``transitional143_5, ``art17Decided, ``transitionalCreditInstitution]
 
+@[observation] def obsArt17_4Carve : Observation where
+  id := "eu.mica.art16.art17-4-carve-out"
+  kind := .carveOut
+  provision := Celex32023R1114.art17_4
+  sha256 := "69e424eb519c5dbc082ff9f5e2800f273d9ee6ee17825c83752e5a54778150cb"
+  quote := "shall not be subject to Articles 16, 18, 20, 21, 24, 35, 41 and 42."
+  interpretation := "The Art 17(4) carve-out from Article 16 is handled by exception `creditInstitution` (Art 16(1)(b) with Art 17); `eu.mica.art16.credit-institutions-not-subject-to-art16` records why it is not a separate scope exclusion. The other articles it lists are outside this module."
+  effect := "Exception `creditInstitution`."
+  affects := [``creditInstitution]
+
+@[observation] def obsTransitionalCarve : Observation where
+  id := "eu.mica.art16.art143-4-carve-out"
+  kind := .carveOut
+  provision := Celex32023R1114.art143_4
+  sha256 := "011767bc3792012e39ba52ece49ac127d7bd4b4871cc61d074a04be923bd3b52"
+  quote := "provided that they apply for authorisation before 30 July 2024."
+  interpretation := "Art 143(4) is an exception to Art 16(1). Its limits are each part of the encoding: \"other than credit institutions\", issuance before 30 June 2024 and the proviso (application before 30 July 2024) are folded into `transitional143_4`; the end of the regime is `art21Decided`."
+  effect := "Exception `transitionalIssuer`."
+  affects := [``transitionalIssuer, ``transitional143_4]
+
+@[observation] def obsTransitionalCICarve : Observation where
+  id := "eu.mica.art16.art143-5-carve-out"
+  kind := .carveOut
+  provision := Celex32023R1114.art143_5
+  sha256 := "0e56099856cd8ac444097f84d68da34ae30d174d26f2b6576fd5870d5a0bf036"
+  quote := "provided that they notify their competent authority pursuant to paragraph 1 of that Article before 30 July 2024."
+  interpretation := "Art 143(5) is an exception to Art 16(1) for credit institutions. Issuance before 30 June 2024 and the proviso (notification under Art 17(1) before 30 July 2024) are folded into `transitional143_5`; the end of the regime is `art17Decided`."
+  effect := "Exception `transitionalCreditInstitution`."
+  affects := [``transitionalCreditInstitution, ``transitional143_5]
+
 /-- All observations of this module, in reading order. -/
 def observations : List Observation := [
   obsArtDefinition, obsRestriction, obsAuthorised, obsLegalForm, obsCreditInstitution, obsArt17_4,
   obsConsent, obsSmallIssuer, obsNetwork, obsQualifiedInvestors, obsWhitePaperDuty,
-  obsTransitional, obsTransitionalCI]
+  obsTransitional, obsTransitionalCI,
+  obsArt17_4Carve, obsTransitionalCarve, obsTransitionalCICarve]
 
 /-! ## Provenance theorems -/
 
