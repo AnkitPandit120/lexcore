@@ -1,0 +1,141 @@
+jurisdiction: China
+code: cn
+g20: true
+regulators:
+  - {name: "People's Bank of China", url: "http://www.pbc.gov.cn/"}
+  - {name: "National Financial Regulatory Administration (NFRA)", url: "https://www.nfra.gov.cn/"}
+  - {name: "China Securities Regulatory Commission", url: "https://www.csrc.gov.cn/"}
+  - {name: "Cyberspace Administration of China", url: "https://www.cac.gov.cn/"}
+official_language: zh-Hans
+law_portal:
+  name: "国家法律法规数据库 National Database of Laws and Regulations (NPC Standing Committee)"
+  url: "https://flk.npc.gov.cn/"
+  api: false
+  api_url: null
+  formats: [html, docx, pdf]
+text_licence:
+  summary: "Laws, regulations, resolutions, decisions and orders of State organs, other legislative, administrative and judicial documents, and their official translations are not protected by the Copyright Law (Copyright Law of the PRC, Art. 5)."
+  url: "http://www.npc.gov.cn/"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Statutory exclusion (Art. 5 of the Copyright Law as amended 2020) - article text not yet opened by us; pin the NPC page
+    when ingesting. Covers laws, State Council regulations and departmental rules (部门规章) and normative documents of
+    regulators. flk.npc.gov.cn is a JavaScript app with no documented public API (our query to its internal endpoint returned
+    the app shell); npc.gov.cn and regulator sites publish static HTML. Accessibility from outside mainland China and
+    rate limits vary.
+official_english:
+  available: "partial"
+  authoritative: false
+  url: "http://www.npc.gov.cn/englishnpc/"
+  licence: "Copyright Law Art. 5 covers official translations"
+  note: "NPC publishes English versions of major laws (e.g. Securities Law); only the Chinese text is authoritative. Regulator English versions are sporadic."
+instruments:
+  - id: cn-securities-law
+    title: "中华人民共和国证券法 Securities Law of the PRC (revised 28 December 2019, effective 1 March 2020)"
+    domain: [securities, consumer]
+    issuer: NPC Standing Committee
+    type: statute
+    binding: true
+    url: "http://www.npc.gov.cn/npc///c2/c30834/201912/t20191231_304436.html"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Registration-based IPO system, public offering definition (Art. 9, incl. 200-person threshold), investor suitability (Art. 88). English: npc.gov.cn/englishnpc/c2759/c23934/202109/t20210914_384349.html."
+  - id: cn-pipl
+    title: "中华人民共和国个人信息保护法 Personal Information Protection Law (2021)"
+    domain: [data, ai]
+    issuer: NPC Standing Committee
+    type: statute
+    binding: true
+    url: "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Effective 1 November 2021. Art. 24 automated decision-making (transparency, right to refuse, explanation); Art. 28-29 sensitive data incl. financial accounts (separate consent)."
+  - id: cn-aml-law
+    title: "中华人民共和国反洗钱法 Anti-Money Laundering Law (revised 8 November 2024, effective 1 January 2025)"
+    domain: [aml]
+    issuer: NPC Standing Committee / PBOC
+    type: statute
+    binding: true
+    url: "http://www.npc.gov.cn/npc/c2/c30834/202411/t20241108_440887.html"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "7 chapters, 65 articles; CDD, 10-year record retention (Art. 34), beneficial ownership."
+  - id: cn-pbc-237
+    title: "关于进一步防范和处置虚拟货币交易炒作风险的通知 Notice on Further Preventing and Handling Risks of Virtual Currency Trading Speculation (银发〔2021〕237号, 15 September 2021)"
+    domain: [crypto]
+    issuer: PBOC and nine other authorities
+    type: circular
+    binding: true
+    url: "https://www.pbc.gov.cn/tiaofasi/144941/3581332/4348658/index.html"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Virtual-currency business activities are illegal financial activities; offshore exchanges serving mainland residents prohibited; financial institutions barred from related services. Prohibition-style text, simple to formalise. Hong Kong has a separate regime (hk.yml)."
+  - id: cn-genai-measures
+    title: "生成式人工智能服务管理暂行办法 Interim Measures for the Management of Generative AI Services (CAC Order No. 15, effective 15 August 2023)"
+    domain: [ai, consumer, data]
+    issuer: CAC and six other departments
+    type: regulation
+    binding: true
+    url: "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Public-facing GenAI services: content labelling, security assessment and algorithm filing for services with public-opinion attributes. Companion: Algorithmic Recommendation Provisions (2022) and AI-generated content labelling measures (2025)."
+  - id: cn-nfra-oprisk
+    title: "银行保险机构操作风险管理办法 Measures for Operational Risk Management of Banking and Insurance Institutions (NFRA Order 2023 No. 5)"
+    domain: [resilience, outsourcing]
+    issuer: NFRA
+    type: regulation
+    binding: true
+    url: "https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1144382"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: seen
+    notes: "Published 27 December 2023, effective 1 July 2024. Major operational risk event reporting within 5 working days with quantitative thresholds - good formalisation target."
+  - id: cn-it-outsourcing
+    title: "银行保险机构信息科技外包风险监管办法 Measures on Supervision of IT Outsourcing Risks of Banking and Insurance Institutions (2021)"
+    domain: [outsourcing]
+    issuer: CBIRC (now NFRA)
+    type: regulation
+    binding: true
+    url: "https://www.nfra.gov.cn/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Normative document; reference number and direct URL to pin."
+  - id: cn-dsl
+    title: "中华人民共和国数据安全法 Data Security Law (2021)"
+    domain: [data, resilience]
+    issuer: NPC Standing Committee
+    type: statute
+    binding: true
+    url: "http://www.npc.gov.cn/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: unverified
+    notes: "Data classification, important data, cross-border transfer. Direct URL to pin. Read with Cybersecurity Law (amended 2025 - check) and cross-border data transfer rules."
+  - id: cn-cdd-measures
+    title: "金融机构客户尽职调查和客户身份资料及交易记录保存管理办法 Measures on CDD and Record-Keeping of Financial Institutions"
+    domain: [aml]
+    issuer: PBOC / NFRA / CSRC
+    type: regulation
+    binding: true
+    url: "http://www.pbc.gov.cn/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Issued 2022 (effective date postponed at the time); may be revised after the 2024 AML Law. Direct URL and current status to pin."
+priority: 3

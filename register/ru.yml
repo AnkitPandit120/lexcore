@@ -1,0 +1,109 @@
+jurisdiction: Russia
+code: ru
+g20: true
+record_only: true   # listed for completeness; no fetch tooling, no ingestion and no further work planned
+regulators:
+  - {name: "Bank of Russia (Central Bank of the Russian Federation)", url: "https://www.cbr.ru/"}
+  - {name: "Rosfinmonitoring (Federal Financial Monitoring Service)", url: "https://www.fedsfm.ru/"}
+  - {name: "Roskomnadzor (personal data)", url: "https://rkn.gov.ru/"}
+official_language: ru
+law_portal:
+  name: "Официальный интернет-портал правовой информации (pravo.gov.ru)"
+  url: "http://pravo.gov.ru/"
+  api: false
+  api_url: null
+  formats: [html, pdf]
+text_licence:
+  summary: "Official documents of State bodies (laws, other normative acts, court decisions) and their official translations are not objects of copyright (Civil Code of the Russian Federation, Art. 1259(6))."
+  url: "http://pravo.gov.ru/"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Statutory exclusion; not re-read by us. pravo.gov.ru did not answer our reachability check (2026-12); cbr.ru did.
+    No fetch tooling will be built for this jurisdiction - entries are a neutral record only.
+official_english: {available: "no", authoritative: false, url: null, licence: null, note: "No official English translations of federal laws; Bank of Russia publishes some English summaries."}
+instruments:
+  - id: ru-39-fz
+    title: "Federal Law No. 39-FZ of 22 April 1996 'On the Securities Market'"
+    domain: [securities, consumer]
+    issuer: Federal Assembly
+    type: statute
+    binding: true
+    url: "http://pravo.gov.ru/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Public offering and qualified-investor restrictions; investor testing for complex instruments."
+  - id: ru-115-fz
+    title: "Federal Law No. 115-FZ of 7 August 2001 'On Countering the Legalisation (Laundering) of Proceeds of Crime and the Financing of Terrorism'"
+    domain: [aml]
+    issuer: Federal Assembly
+    type: statute
+    binding: true
+    url: "http://pravo.gov.ru/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Customer identification, mandatory control thresholds."
+  - id: ru-152-fz
+    title: "Federal Law No. 152-FZ of 27 July 2006 'On Personal Data'"
+    domain: [data, ai]
+    issuer: Federal Assembly
+    type: statute
+    binding: true
+    url: "http://pravo.gov.ru/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Art. 16 decisions based solely on automated processing; data localisation."
+  - id: ru-259-fz
+    title: "Federal Law No. 259-FZ of 31 July 2020 'On Digital Financial Assets, Digital Currency and Amendments to Certain Legislative Acts'"
+    domain: [crypto]
+    issuer: Federal Assembly
+    type: statute
+    binding: true
+    url: "http://pravo.gov.ru/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "DFA issuance via registered information-system operators; digital currency may not be used as payment for goods and services by residents. Later amendments (cross-border use, mining) to check."
+  - id: ru-38-fz-art28
+    title: "Federal Law No. 38-FZ of 13 March 2006 'On Advertising', Art. 28 (advertising of financial services)"
+    domain: [consumer]
+    issuer: Federal Assembly
+    type: statute
+    binding: true
+    url: "http://pravo.gov.ru/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Mandatory disclosures in financial advertising; enumerated conditions."
+  - id: ru-cbr-716-p
+    title: "Bank of Russia Regulation No. 716-P 'On Requirements for the Operational Risk Management System in a Credit Institution and Banking Group' (2020)"
+    domain: [resilience, outsourcing]
+    issuer: Bank of Russia
+    type: regulation
+    binding: true
+    url: "https://www.cbr.ru/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Operational risk events database, key indicators, outsourcing risk."
+  - id: ru-decree-490
+    title: "Presidential Decree No. 490 of 10 October 2019 'On the Development of Artificial Intelligence' (National AI Strategy, as amended)"
+    domain: [ai]
+    issuer: President
+    type: guidance
+    binding: false
+    url: "http://pravo.gov.ru/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: unverified
+    notes: "Strategy document; no AI conduct obligations on financial firms."
+priority: 3
