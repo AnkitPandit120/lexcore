@@ -8,6 +8,7 @@ import Lexcore.Observation
 import Lexcore.Corpus
 -- Formalisations.
 import Lexcore.UK.FSMA.S21
+import Lexcore.UK.FPO.Investors
 import Lexcore.US.CFR17.Rule144
 import Lexcore.US.CFR17.Rule144Conditions
 import Lexcore.CA.BankAct.S413

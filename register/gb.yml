@@ -47,7 +47,7 @@ instruments:
     machine_readable: true
     formalisation_value: high
     verified: opened
-    notes: "Exemptions to s.21 (investment professionals, high net worth, sophisticated investors). Enumerated conditions; strong fit for Esploro's finprom rule pack. Cryptoasset promotions brought in scope by 2023 amendment."
+    notes: "Exemptions to s.21 (investment professionals, high net worth, sophisticated investors). Enumerated conditions; strong fit for Esploro's finprom rule pack. Cryptoasset promotions brought in scope by 2023 amendment. Pinned whole (corpus/legislation-uk/uksi-2005-1529.jsonl, as of 2026-07-15); arts 48, 50 and 50A formalised in Lexcore/UK/FPO/Investors.lean as exceptions to the s.21 rule. The Schedule 5 statement forms (thresholds) are not segmented by the connector, so they are not pinned as provisions."
   - id: gb-fsma2023
     title: "Financial Services and Markets Act 2023 (2023 c. 29)"
     domain: [crypto, resilience, outsourcing]

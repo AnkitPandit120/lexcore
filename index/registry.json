@@ -830,6 +830,21 @@
         },
         {
           "affects": [
+            "Lexcore.EU.AIAct.Art6.applies"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.EU.AIAct.Art6.obsGuidelinesExcepted",
+          "effect": "None on the rule.",
+          "id": "eu.aiact.art6.art6-5-excepted",
+          "interpretation": "Art 113(c) excepts Article 6(5) (the Commission's guidelines) from the deferred date. Article 6(5) is a duty of the Commission, not part of the classification rule, and is not formalised; the exception does not change when Article 6(2)-(3) apply.",
+          "kind": "scope",
+          "provision": "eurlex:32024R1689:art113(c)",
+          "provision_sha256": "f4df3a331ff3cfedeee8a028ffcfe929ea2b50dd93acce7fbb11dbda5ef21eaf",
+          "quote": "with the exception of Article 6(5)",
+          "sha256": "f4df3a331ff3cfedeee8a028ffcfe929ea2b50dd93acce7fbb11dbda5ef21eaf"
+        },
+        {
+          "affects": [
             "Lexcore.EU.AIAct.Art6.highRisk",
             "Lexcore.EU.AIAct.Art6.listed"
           ],
@@ -961,6 +976,21 @@
           "provision": "eurlex:32023R1114:art17(4)",
           "provision_sha256": "69e424eb519c5dbc082ff9f5e2800f273d9ee6ee17825c83752e5a54778150cb",
           "quote": "A credit institution that issues asset-referenced tokens, including significant asset-referenced tokens, shall not be subject to Articles 16, 18, 20, 21, 24, 35, 41 and 42.",
+          "sha256": "69e424eb519c5dbc082ff9f5e2800f273d9ee6ee17825c83752e5a54778150cb"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.creditInstitution"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.EU.MiCA.Art16.obsArt17_4Carve",
+          "effect": "Exception `creditInstitution`.",
+          "id": "eu.mica.art16.art17-4-carve-out",
+          "interpretation": "The Art 17(4) carve-out from Article 16 is handled by exception `creditInstitution` (Art 16(1)(b) with Art 17); `eu.mica.art16.credit-institutions-not-subject-to-art16` records why it is not a separate scope exclusion. The other articles it lists are outside this module.",
+          "kind": "carve-out",
+          "provision": "eurlex:32023R1114:art17(4)",
+          "provision_sha256": "69e424eb519c5dbc082ff9f5e2800f273d9ee6ee17825c83752e5a54778150cb",
+          "quote": "shall not be subject to Articles 16, 18, 20, 21, 24, 35, 41 and 42.",
           "sha256": "69e424eb519c5dbc082ff9f5e2800f273d9ee6ee17825c83752e5a54778150cb"
         },
         {
@@ -1204,6 +1234,38 @@
           "provision_sha256": "0e56099856cd8ac444097f84d68da34ae30d174d26f2b6576fd5870d5a0bf036",
           "quote": "may continue to do so until the crypto-asset white paper has been approved or has failed to be approved pursuant to Article 17",
           "sha256": "0e56099856cd8ac444097f84d68da34ae30d174d26f2b6576fd5870d5a0bf036"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.transitionalCreditInstitution",
+            "Lexcore.EU.MiCA.Art16.transitional143_5"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.EU.MiCA.Art16.obsTransitionalCICarve",
+          "effect": "Exception `transitionalCreditInstitution`.",
+          "id": "eu.mica.art16.art143-5-carve-out",
+          "interpretation": "Art 143(5) is an exception to Art 16(1) for credit institutions. Issuance before 30 June 2024 and the proviso (notification under Art 17(1) before 30 July 2024) are folded into `transitional143_5`; the end of the regime is `art17Decided`.",
+          "kind": "carve-out",
+          "provision": "eurlex:32023R1114:art143(5)",
+          "provision_sha256": "0e56099856cd8ac444097f84d68da34ae30d174d26f2b6576fd5870d5a0bf036",
+          "quote": "provided that they notify their competent authority pursuant to paragraph 1 of that Article before 30 July 2024.",
+          "sha256": "0e56099856cd8ac444097f84d68da34ae30d174d26f2b6576fd5870d5a0bf036"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.transitionalIssuer",
+            "Lexcore.EU.MiCA.Art16.transitional143_4"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.EU.MiCA.Art16.obsTransitionalCarve",
+          "effect": "Exception `transitionalIssuer`.",
+          "id": "eu.mica.art16.art143-4-carve-out",
+          "interpretation": "Art 143(4) is an exception to Art 16(1). Its limits are each part of the encoding: \"other than credit institutions\", issuance before 30 June 2024 and the proviso (application before 30 July 2024) are folded into `transitional143_4`; the end of the regime is `art21Decided`.",
+          "kind": "carve-out",
+          "provision": "eurlex:32023R1114:art143(4)",
+          "provision_sha256": "011767bc3792012e39ba52ece49ac127d7bd4b4871cc61d074a04be923bd3b52",
+          "quote": "provided that they apply for authorisation before 30 July 2024.",
+          "sha256": "011767bc3792012e39ba52ece49ac127d7bd4b4871cc61d074a04be923bd3b52"
         },
         {
           "affects": [
@@ -1549,6 +1611,21 @@
           "id": "eu.mica.art59.transitional-art143-3",
           "interpretation": "A firm that provided its services under applicable law before 30 December 2024 is outside Art 59(1) for a service dated before 1 July 2026, while its Member State's regime runs and before its authorisation is granted or refused. \"Until 1 July 2026\" is read as excluding 1 July 2026 itself. The Member State option to disapply or shorten the regime is the input `memberStateRegimeRunning`. As of the corpus date (2026-12) the regime has ended everywhere.",
           "kind": "temporal",
+          "provision": "eurlex:32023R1114:art143(3)",
+          "provision_sha256": "7ce1b4adb6400efdc2f6b034efdeca5a82eed320bd5f508fd0a8f22a483462db",
+          "quote": "may continue to do so until 1 July 2026 or until they are granted or refused an authorisation pursuant to Article 63, whichever is sooner.",
+          "sha256": "7ce1b4adb6400efdc2f6b034efdeca5a82eed320bd5f508fd0a8f22a483462db"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.transitional"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.EU.MiCA.Art59.obsTransitionalCarve",
+          "effect": "Exception `transitional`.",
+          "id": "eu.mica.art59.art143-3-carve-out",
+          "interpretation": "Art 143(3) is an exception to Art 59(1), encoded as `transitional`. The reference date of 30 December 2024 is `providedBefore2025`, the end date and the Article 63 decision are its other conjuncts, and the Member State option (\"is less strict than this Regulation\" is that State's assessment) is `memberStateRegimeRunning`. The dates and the option are recorded in `eu.mica.art59.transitional-art143-3` and `eu.mica.art59.transitional-member-state-option`.",
+          "kind": "carve-out",
           "provision": "eurlex:32023R1114:art143(3)",
           "provision_sha256": "7ce1b4adb6400efdc2f6b034efdeca5a82eed320bd5f508fd0a8f22a483462db",
           "quote": "may continue to do so until 1 July 2026 or until they are granted or refused an authorisation pursuant to Article 63, whichever is sooner.",
@@ -2266,6 +2343,659 @@
     {
       "citations": [
         {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(1)",
+          "provision_sha256": "aa14d823d25b4a8d8d66999fde95b89b321dc507e7a160f147a945b671aa5b53",
+          "sha256": "aa14d823d25b4a8d8d66999fde95b89b321dc507e7a160f147a945b671aa5b53"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(1)(a)",
+          "provision_sha256": "70e9317dd6dc4a8b26215147b8e2f6dc70017b1f8a9d1a428e5dc6c7791dc98b",
+          "sha256": "70e9317dd6dc4a8b26215147b8e2f6dc70017b1f8a9d1a428e5dc6c7791dc98b"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(1)(b)",
+          "provision_sha256": "65ac5c33a50a1294417e3233aa08c280aebe765850f94cf8de0c230e830f5edd",
+          "sha256": "65ac5c33a50a1294417e3233aa08c280aebe765850f94cf8de0c230e830f5edd"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(1)(c)",
+          "provision_sha256": "285a5eeacb6b0ce7f7b272574f12697dbb0fcb82da6eb6de7d807ca068e932d3",
+          "sha256": "285a5eeacb6b0ce7f7b272574f12697dbb0fcb82da6eb6de7d807ca068e932d3"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(2)",
+          "provision_sha256": "ee09218f44f83dd8e50ce7bc79714f1b56b66a26bbf2a07fed1433cd4102e84b",
+          "sha256": "ee09218f44f83dd8e50ce7bc79714f1b56b66a26bbf2a07fed1433cd4102e84b"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(2)(a)",
+          "provision_sha256": "9886f68cf4df2861f1360deeea413ebd4a43cc73567efae73d3839a1c8f5f8b6",
+          "sha256": "9886f68cf4df2861f1360deeea413ebd4a43cc73567efae73d3839a1c8f5f8b6"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(2)(b)",
+          "provision_sha256": "ab77e23a43d199e01f93ed2473cb9df89c76064ca66c5334a09cc64fa59ef1ab",
+          "sha256": "ab77e23a43d199e01f93ed2473cb9df89c76064ca66c5334a09cc64fa59ef1ab"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(3)",
+          "provision_sha256": "29450a583af62cd234eb2c6a67a9c72434d7d6ae6701a9715d2df35ce6df3f44",
+          "sha256": "29450a583af62cd234eb2c6a67a9c72434d7d6ae6701a9715d2df35ce6df3f44"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(4)",
+          "provision_sha256": "b9663c302beb87b6207b215d03680e78f7342e9cddf23d000d766aab379c8102",
+          "sha256": "b9663c302beb87b6207b215d03680e78f7342e9cddf23d000d766aab379c8102"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(4)(a)",
+          "provision_sha256": "c3cd66520971be3a63a6d795652da025d2cae50c86714204489082ed346f3f93",
+          "sha256": "c3cd66520971be3a63a6d795652da025d2cae50c86714204489082ed346f3f93"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(4)(b)",
+          "provision_sha256": "ba56bf30e07314bec167a9a68e20c0816a15a8656e0f3d04f8ee5bcc2cc65f40",
+          "sha256": "ba56bf30e07314bec167a9a68e20c0816a15a8656e0f3d04f8ee5bcc2cc65f40"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(5)",
+          "provision_sha256": "0b889bfb34f2025870779760aa1b1e01ef59745a965c02cf1bab5e2ea9d57e15",
+          "sha256": "0b889bfb34f2025870779760aa1b1e01ef59745a965c02cf1bab5e2ea9d57e15"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(5A)",
+          "provision_sha256": "6e5e9d6f2a37161093e1e90c4165d9ac56c43122695395f95533fadaea02916c",
+          "sha256": "6e5e9d6f2a37161093e1e90c4165d9ac56c43122695395f95533fadaea02916c"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(6)",
+          "provision_sha256": "e324b10d7f2fd941790eb6c5f39a3ed1c8569d7b7cf97fd5181e52bd402546b2",
+          "sha256": "e324b10d7f2fd941790eb6c5f39a3ed1c8569d7b7cf97fd5181e52bd402546b2"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(7)",
+          "provision_sha256": "fd58eb4f7bbb22c8c063b80c07ae3278b8a8d918caecb8875302b283b16243b2",
+          "sha256": "fd58eb4f7bbb22c8c063b80c07ae3278b8a8d918caecb8875302b283b16243b2"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(7)(a)",
+          "provision_sha256": "a7be9cc65921984a889b084a802516758cc0d444ed04ae93ddc175660317b8da",
+          "sha256": "a7be9cc65921984a889b084a802516758cc0d444ed04ae93ddc175660317b8da"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(8)",
+          "provision_sha256": "afb030d20435120e901321ba1148968780b055aed53ad2266ba916500d9a74af",
+          "sha256": "afb030d20435120e901321ba1148968780b055aed53ad2266ba916500d9a74af"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/48(9)",
+          "provision_sha256": "f75b61680bdecd6388cb8231c32d676e5c8e562100e9f060fb8544b09975742f",
+          "sha256": "f75b61680bdecd6388cb8231c32d676e5c8e562100e9f060fb8544b09975742f"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50",
+          "provision_sha256": "05500b2ba408753a3cf728cf639e638f5bfa9af3d0f0a87c929c0c729eefb74b",
+          "sha256": "05500b2ba408753a3cf728cf639e638f5bfa9af3d0f0a87c929c0c729eefb74b"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50(1)",
+          "provision_sha256": "4536ae90519d4e51e52c73e9507cc63f1003cebd0984d9019846715ff6d93143",
+          "sha256": "4536ae90519d4e51e52c73e9507cc63f1003cebd0984d9019846715ff6d93143"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50(1)(a)",
+          "provision_sha256": "e6f97395dfd690d09d2cd2c5bc48adfaf3f02505f98b0792207c40e1c9ed3a5a",
+          "sha256": "e6f97395dfd690d09d2cd2c5bc48adfaf3f02505f98b0792207c40e1c9ed3a5a"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50(1)(b)",
+          "provision_sha256": "928b8de1877e491079065033ce3f50d961194460dbbf785d972d2eb17470a90b",
+          "sha256": "928b8de1877e491079065033ce3f50d961194460dbbf785d972d2eb17470a90b"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50(1A)",
+          "provision_sha256": "5872c9ed4dd839fc69902d53ac9f3d220e1714bd79be55859277c0bb5c3bb622",
+          "sha256": "5872c9ed4dd839fc69902d53ac9f3d220e1714bd79be55859277c0bb5c3bb622"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50(2)",
+          "provision_sha256": "c1ef6b7bd8d42798ba20b38e92f65c584e5fe7aaf66f2de67d64e4753d1f87aa",
+          "sha256": "c1ef6b7bd8d42798ba20b38e92f65c584e5fe7aaf66f2de67d64e4753d1f87aa"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50(2)(a)",
+          "provision_sha256": "e30c50d2c3b35ed4f6e12c5b19bcc2972d71f07044c865606a1ba238a2822886",
+          "sha256": "e30c50d2c3b35ed4f6e12c5b19bcc2972d71f07044c865606a1ba238a2822886"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50(2)(b)",
+          "provision_sha256": "4021295701aace29b39011dedbe8b381dd287c04415ba6852b7c18a2a331f125",
+          "sha256": "4021295701aace29b39011dedbe8b381dd287c04415ba6852b7c18a2a331f125"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50(2)(c)",
+          "provision_sha256": "a20d67145232827f20d434bb5ceb1961a0ce5cba555a23de082df4499ded24b8",
+          "sha256": "a20d67145232827f20d434bb5ceb1961a0ce5cba555a23de082df4499ded24b8"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50(3)",
+          "provision_sha256": "fd58eb4f7bbb22c8c063b80c07ae3278b8a8d918caecb8875302b283b16243b2",
+          "sha256": "fd58eb4f7bbb22c8c063b80c07ae3278b8a8d918caecb8875302b283b16243b2"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50(3)(c)",
+          "provision_sha256": "46c3927085b14ea10b938cbbdc9001b532461464c18321c9f79a52540d3e4972",
+          "sha256": "46c3927085b14ea10b938cbbdc9001b532461464c18321c9f79a52540d3e4972"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50(4)",
+          "provision_sha256": "6f5039fbecac2c0fad8f19d2bad811590232c4f5baeef8a0cd9d0ab1c0030d5e",
+          "sha256": "6f5039fbecac2c0fad8f19d2bad811590232c4f5baeef8a0cd9d0ab1c0030d5e"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50A(1)",
+          "provision_sha256": "752b7cbd04b163c2adb1e1decb952145f4e6d950ef4a90faa1410acabce01d62",
+          "sha256": "752b7cbd04b163c2adb1e1decb952145f4e6d950ef4a90faa1410acabce01d62"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50A(3)",
+          "provision_sha256": "aa14d823d25b4a8d8d66999fde95b89b321dc507e7a160f147a945b671aa5b53",
+          "sha256": "aa14d823d25b4a8d8d66999fde95b89b321dc507e7a160f147a945b671aa5b53"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50A(3)(a)",
+          "provision_sha256": "c0bb1225f5695a8e43e3520d79c6ad99b0bf42e6237d73645278555fd17bd838",
+          "sha256": "c0bb1225f5695a8e43e3520d79c6ad99b0bf42e6237d73645278555fd17bd838"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50A(3)(b)",
+          "provision_sha256": "285a5eeacb6b0ce7f7b272574f12697dbb0fcb82da6eb6de7d807ca068e932d3",
+          "sha256": "285a5eeacb6b0ce7f7b272574f12697dbb0fcb82da6eb6de7d807ca068e932d3"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50A(4)",
+          "provision_sha256": "936cba176202592b28f2862baab9086e0a46b2bb47f9eef9a790ef96c84651a8",
+          "sha256": "936cba176202592b28f2862baab9086e0a46b2bb47f9eef9a790ef96c84651a8"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50A(5)",
+          "provision_sha256": "0b889bfb34f2025870779760aa1b1e01ef59745a965c02cf1bab5e2ea9d57e15",
+          "sha256": "0b889bfb34f2025870779760aa1b1e01ef59745a965c02cf1bab5e2ea9d57e15"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50A(5A)",
+          "provision_sha256": "84d9528b0aede5e4c705cd7d82399f6e06f6b6ea748d0a0e9c1147e69a49bc92",
+          "sha256": "84d9528b0aede5e4c705cd7d82399f6e06f6b6ea748d0a0e9c1147e69a49bc92"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50A(6)",
+          "provision_sha256": "e324b10d7f2fd941790eb6c5f39a3ed1c8569d7b7cf97fd5181e52bd402546b2",
+          "sha256": "e324b10d7f2fd941790eb6c5f39a3ed1c8569d7b7cf97fd5181e52bd402546b2"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50A(7)",
+          "provision_sha256": "fd58eb4f7bbb22c8c063b80c07ae3278b8a8d918caecb8875302b283b16243b2",
+          "sha256": "fd58eb4f7bbb22c8c063b80c07ae3278b8a8d918caecb8875302b283b16243b2"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50A(8)",
+          "provision_sha256": "afb030d20435120e901321ba1148968780b055aed53ad2266ba916500d9a74af",
+          "sha256": "afb030d20435120e901321ba1148968780b055aed53ad2266ba916500d9a74af"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/article/50A(8)(b)",
+          "provision_sha256": "d60bc7382bcc2777f0a313b5dce74f745addb87839e5760503aa52eb95b4c99b",
+          "sha256": "d60bc7382bcc2777f0a313b5dce74f745addb87839e5760503aa52eb95b4c99b"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/schedule/5/paragraph/1",
+          "provision_sha256": "64cedeb625140911b28ccd02638fe6cf06744a224513aa5ffd0d3d05321a9b80",
+          "sha256": "64cedeb625140911b28ccd02638fe6cf06744a224513aa5ffd0d3d05321a9b80"
+        },
+        {
+          "decl": "Lexcore.UK.FPO.Investors.citations",
+          "id": "legislation-uk:uksi/2005/1529/schedule/5/paragraph/2",
+          "provision_sha256": "3a6a4d84638ec50bca3e0d0860037dd7a1af9fdf4271262319f363bf7e978b91",
+          "sha256": "3a6a4d84638ec50bca3e0d0860037dd7a1af9fdf4271262319f363bf7e978b91"
+        }
+      ],
+      "module": "Lexcore.UK.FPO.Investors",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.believesHighNetWorth"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FPO.Investors.obsArt48Defects",
+          "effect": "No separate defect fact.",
+          "id": "uk.fpo.art48.statement-defects",
+          "interpretation": "A high net worth statement with a defect of form or wording still counts if the defect does not alter its meaning and the bold words are shown in bold (48(3); 50A(2) is the same for Part II). The tolerance and its proviso are folded into the belief fact, which already rests on the statement.",
+          "kind": "carve-out",
+          "provision": "legislation-uk:uksi/2005/1529/article/48(3)",
+          "provision_sha256": "29450a583af62cd234eb2c6a67a9c72434d7d6ae6701a9715d2df35ce6df3f44",
+          "quote": "provided that the defect does not alter the statement's meaning and that the words shown in bold type in Part I of Schedule 5 are so shown in the statement",
+          "sha256": "29450a583af62cd234eb2c6a67a9c72434d7d6ae6701a9715d2df35ce6df3f44"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.art50A",
+            "Lexcore.UK.FPO.Investors.selfCertifiedSophisticated",
+            "Lexcore.UK.FPO.Investors.believesSelfCertified"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FPO.Investors.obsArt50AChapeau",
+          "effect": "Exception `selfCertifiedSophisticated` = `art50A`.",
+          "id": "uk.fpo.art50A.exemption",
+          "interpretation": "Art 50A(3) is an exemption from s21(1) whose limbs (a) (reasonable belief that the recipient is a self-certified sophisticated investor) and (b) (only investments within 50A(8)) are cumulative, on condition of the warning of 50A(4) and the indication of 50A(7). Each is a conjunct of `art50A`; the belief is read as in `uk.fpo.art48.reasonable-belief`.",
+          "kind": "carve-out",
+          "provision": "legislation-uk:uksi/2005/1529/article/50A(3)",
+          "provision_sha256": "aa14d823d25b4a8d8d66999fde95b89b321dc507e7a160f147a945b671aa5b53",
+          "quote": "If the requirements of paragraphs (4) and (7) are met, the financial promotion restriction does not apply to any communication which—",
+          "sha256": "aa14d823d25b4a8d8d66999fde95b89b321dc507e7a160f147a945b671aa5b53"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.onlyListedInvestments",
+            "Lexcore.UK.FPO.Investors.art50A"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FPO.Investors.obsArt50AProviso",
+          "effect": "Fact 12.",
+          "id": "uk.fpo.art50A.qualifying-investments",
+          "interpretation": "The proviso to 50A(8), identical to that of 48(8), limits the qualifying investments to those where the investor's liability is limited to the amount committed. It is folded into the shared fact `onlyListedInvestments` (see `uk.fpo.art48.qualifying-investments`).",
+          "kind": "carve-out",
+          "provision": "legislation-uk:uksi/2005/1529/article/50A(8)",
+          "provision_sha256": "afb030d20435120e901321ba1148968780b055aed53ad2266ba916500d9a74af",
+          "quote": "provided in each case that it is an investment under the terms of which the investor cannot incur a liability or obligation to pay or contribute more than he commits by way of investment.",
+          "sha256": "afb030d20435120e901321ba1148968780b055aed53ad2266ba916500d9a74af"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.art50",
+            "Lexcore.UK.FPO.Investors.certifiedSophisticated",
+            "Lexcore.UK.FPO.Investors.onlyCertifiedDescription"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FPO.Investors.obsArt50Chapeau",
+          "effect": "Exception `certifiedSophisticated` = `art50`.",
+          "id": "uk.fpo.art50.exemption",
+          "interpretation": "Art 50(2) is an exemption from s21(1) whose limbs (a)-(c) are cumulative, on condition of the indication in 50(3). Each limb is a conjunct of `art50`: (a) through the certificate and statement facts, (b) as `invitesDealingWithCertifier` false, (c) as `onlyCertifiedDescription`.",
+          "kind": "carve-out",
+          "provision": "legislation-uk:uksi/2005/1529/article/50(2)",
+          "provision_sha256": "c1ef6b7bd8d42798ba20b38e92f65c584e5fe7aaf66f2de67d64e4753d1f87aa",
+          "quote": "If the requirements of paragraph (3) are met, the financial promotion restriction does not apply to any communication which—",
+          "sha256": "c1ef6b7bd8d42798ba20b38e92f65c584e5fe7aaf66f2de67d64e4753d1f87aa"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.writtenWarningSent"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FPO.Investors.obsBusinessDay",
+          "effect": "Fact `writtenWarningSent` (16).",
+          "id": "uk.fpo.art48.business-day",
+          "interpretation": "The days excluded from \"business day\" (48(9), 50A(9)) are applied by the consumer when computing whether the written warning was sent within two business days. The model has no calendar.",
+          "kind": "scope",
+          "provision": "legislation-uk:uksi/2005/1529/article/48(9)",
+          "provision_sha256": "f75b61680bdecd6388cb8231c32d676e5c8e562100e9f060fb8544b09975742f",
+          "quote": "except a Saturday, a Sunday, Christmas Day, Good Friday or a day which is a bank holiday",
+          "sha256": "f75b61680bdecd6388cb8231c32d676e5c8e562100e9f060fb8544b09975742f"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.certificateCurrent",
+            "Lexcore.UK.FPO.Investors.art50"
+          ],
+          "alternatives": [
+            {
+              "reading": "An integer fact for the certificate's age in days, compared with 1095.",
+              "rejected_because": "\"Three years\" is calendar years; a fixed day count would be wrong across a leap day."
+            }
+          ],
+          "decl": "Lexcore.UK.FPO.Investors.obsCertificateCurrent",
+          "effect": "Fact 19.",
+          "id": "uk.fpo.art50.certificate-current",
+          "interpretation": "Whether the certificate is current is one input fact, computed by the consumer from the certificate date and the communication date by calendar years. The model has no date arithmetic for it.",
+          "kind": "temporal",
+          "provision": "legislation-uk:uksi/2005/1529/article/50(4)",
+          "provision_sha256": "6f5039fbecac2c0fad8f19d2bad811590232c4f5baeef8a0cd9d0ab1c0030d5e",
+          "quote": "a certificate is current if it is signed and dated not more than three years before the date on which the communication is made.",
+          "sha256": "6f5039fbecac2c0fad8f19d2bad811590232c4f5baeef8a0cd9d0ab1c0030d5e"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.holdsCertificate",
+            "Lexcore.UK.FPO.Investors.certificateCurrent",
+            "Lexcore.UK.FPO.Investors.signedStatement50",
+            "Lexcore.UK.FPO.Investors.art50"
+          ],
+          "alternatives": [
+            {
+              "reading": "Accept a reasonable belief that the recipient is certified, as in arts 48 and 50A.",
+              "rejected_because": "50(2)(a) has no belief wording."
+            }
+          ],
+          "decl": "Lexcore.UK.FPO.Investors.obsCertifiedStatus",
+          "effect": "`art50` requires facts 18, 19 and 20 to be true.",
+          "id": "uk.fpo.art50.actual-status",
+          "interpretation": "Unlike arts 48 and 50A, art 50 requires that the recipient actually is a certified sophisticated investor: a current certificate (50(1)(a), 50(4)) and a statement signed within twelve months (50(1)(b)). Each is a fact; there is no belief fact.",
+          "kind": "scope",
+          "provision": "legislation-uk:uksi/2005/1529/article/50(2)(a)",
+          "provision_sha256": "e30c50d2c3b35ed4f6e12c5b19bcc2972d71f07044c865606a1ba238a2822886",
+          "quote": "is made to a certified sophisticated investor;",
+          "sha256": "e30c50d2c3b35ed4f6e12c5b19bcc2972d71f07044c865606a1ba238a2822886"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.invitesDealingWithCertifier",
+            "Lexcore.UK.FPO.Investors.art50"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FPO.Investors.obsCertifierDealing",
+          "effect": "`art50` requires fact 21 to be false; unknown leaves the exemption unknown.",
+          "id": "uk.fpo.art50.no-dealing-with-certifier",
+          "interpretation": "The exemption is lost if the communication invites dealing with the authorised person who signed the certificate. Encoded as the fact `invitesDealingWithCertifier` being known false.",
+          "kind": "carve-out",
+          "provision": "legislation-uk:uksi/2005/1529/article/50(2)(b)",
+          "provision_sha256": "4021295701aace29b39011dedbe8b381dd287c04415ba6852b7c18a2a331f125",
+          "quote": "does not invite or induce the recipient to engage in investment activity with the person who has signed the certificate",
+          "sha256": "4021295701aace29b39011dedbe8b381dd287c04415ba6852b7c18a2a331f125"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.indicationHighNetWorth"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FPO.Investors.obsIndicationWords",
+          "effect": "Fact 17.",
+          "id": "uk.fpo.art48.indication-words",
+          "interpretation": "48(7)(a) requires the communication to say that it is exempt from s21 on the ground that it is made to a high net worth individual. The exemption words are the content of that indication, not an exception the model must apply; the indication is the fact `indicationHighNetWorth` (see `uk.fpo.indications`).",
+          "kind": "scope",
+          "provision": "legislation-uk:uksi/2005/1529/article/48(7)",
+          "provision_sha256": "fd58eb4f7bbb22c8c063b80c07ae3278b8a8d918caecb8875302b283b16243b2",
+          "quote": "the communication is accompanied by an indication—",
+          "sha256": "fd58eb4f7bbb22c8c063b80c07ae3278b8a8d918caecb8875302b283b16243b2"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.indicationHighNetWorth",
+            "Lexcore.UK.FPO.Investors.indicationCertified",
+            "Lexcore.UK.FPO.Investors.indicationSelfCertified"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FPO.Investors.obsIndications",
+          "effect": "Facts 17, 23 and 25.",
+          "id": "uk.fpo.indications",
+          "interpretation": "The indications required by 48(7), 50(3) and 50A(7) are each one fact (all limbs present). The model does not check their wording; whether a given text gives each indication is decided outside the model. The exemption words inside them (\"exempt from the general restriction\", \"unless this exemption or any other exemption applies\") are part of what the indication must say, not exceptions the model must apply.",
+          "kind": "scope",
+          "provision": "legislation-uk:uksi/2005/1529/article/50(3)(c)",
+          "provision_sha256": "46c3927085b14ea10b938cbbdc9001b532461464c18321c9f79a52540d3e4972",
+          "quote": "that the content of the communication has not been approved by an authorised person",
+          "sha256": "46c3927085b14ea10b938cbbdc9001b532461464c18321c9f79a52540d3e4972"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.onlyListedInvestments",
+            "Lexcore.UK.FPO.Investors.art48",
+            "Lexcore.UK.FPO.Investors.art50A"
+          ],
+          "alternatives": [
+            {
+              "reading": "An enum fact for the investment kind, with the proviso as a separate fact.",
+              "rejected_because": "\"Relates only to one or more investments\" is a property of the whole communication, which may relate to several investments; a single kind would not capture it."
+            }
+          ],
+          "decl": "Lexcore.UK.FPO.Investors.obsInvestmentsOnly",
+          "effect": "Fact 12 (`onlyListedInvestments`; the name means: only investments listed in paragraph (8)).",
+          "id": "uk.fpo.art48.qualifying-investments",
+          "interpretation": "\"Relates only to\" investments within paragraph (8), including the proviso on liability, is one input fact; the kinds in 48(8)(a)-(g) (unlisted company shares, debt, alternative finance bonds, warrants and certificates, funds, options, futures and contracts for differences over them) are not enumerated as facts.",
+          "kind": "carve-out",
+          "provision": "legislation-uk:uksi/2005/1529/article/48(8)",
+          "provision_sha256": "afb030d20435120e901321ba1148968780b055aed53ad2266ba916500d9a74af",
+          "quote": "provided in each case that it is an investment under the terms of which the investor cannot incur a liability or obligation to pay or contribute more than he commits by way of investment.",
+          "sha256": "afb030d20435120e901321ba1148968780b055aed53ad2266ba916500d9a74af"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.nonRealTimeOrSolicited",
+            "Lexcore.UK.FPO.Investors.art48"
+          ],
+          "alternatives": [
+            {
+              "reading": "Apply the non-real time condition to all three exemptions.",
+              "rejected_because": "Only 48(1)(a) states it; 50(2) and 50A(3) list their conditions without it."
+            }
+          ],
+          "decl": "Lexcore.UK.FPO.Investors.obsNonRealTime",
+          "effect": "Fact 10 is a conjunct of `art48` only.",
+          "id": "uk.fpo.art48.non-real-time-or-solicited",
+          "interpretation": "Whether a communication is non-real time or solicited real time (defined in arts 7 and 8 of the Order) is one input fact. Art 50 and art 50A have no such condition, so an unsolicited real time communication can still be exempt under them.",
+          "kind": "definition-dependency",
+          "provision": "legislation-uk:uksi/2005/1529/article/48(1)(a)",
+          "provision_sha256": "70e9317dd6dc4a8b26215147b8e2f6dc70017b1f8a9d1a428e5dc6c7791dc98b",
+          "quote": "is a non-real time communication or a solicited real time communication;",
+          "sha256": "70e9317dd6dc4a8b26215147b8e2f6dc70017b1f8a9d1a428e5dc6c7791dc98b"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.believesHighNetWorth",
+            "Lexcore.UK.FPO.Investors.art48"
+          ],
+          "alternatives": [
+            {
+              "reading": "Read the omitted words back in (a certified high net worth individual).",
+              "rejected_because": "Repealed words are not part of the law at the pinned date; the pin on 48(1)(b) forces a review if the text changes again."
+            }
+          ],
+          "decl": "Lexcore.UK.FPO.Investors.obsOmittedWord",
+          "effect": "No certificate fact for art 48; the statement route of 48(2) is folded into the belief fact.",
+          "id": "uk.fpo.art48.omitted-word",
+          "interpretation": "The \"...\" is legislation.gov.uk's mark for words repealed by amendment. The model reads the text as it stands: the term is \"high net worth individual\" as defined in 48(2), with no certification requirement.",
+          "kind": "temporal",
+          "provision": "legislation-uk:uksi/2005/1529/article/48(1)(b)",
+          "provision_sha256": "65ac5c33a50a1294417e3233aa08c280aebe765850f94cf8de0c230e830f5edd",
+          "quote": "to be a ... high net worth individual, and",
+          "sha256": "65ac5c33a50a1294417e3233aa08c280aebe765850f94cf8de0c230e830f5edd"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.restriction",
+            "Lexcore.UK.FPO.Investors.withFpo"
+          ],
+          "alternatives": [
+            {
+              "reading": "Set `treasuryOrderExemption` to false when none of the three articles applies.",
+              "rejected_because": "The Order has many other exemptions; concluding that none applies from these three would fail open."
+            }
+          ],
+          "decl": "Lexcore.UK.FPO.Investors.obsPlugIn",
+          "effect": "`pack` = s21 rule with three more exceptions; `withFpo` supplies the s21 input.",
+          "id": "uk.fpo.plugs-into-s21-5",
+          "interpretation": "Each article is an exemption from the s21(1) restriction, made under s21(5). They are added as exceptions to the s21 rule; the s21 input `treasuryOrderExemption` is kept for every other FPO exemption. The articles are sufficient for that input, never necessary: when none applies, the input stays as given, so an unknown input still escalates.",
+          "kind": "cross-reference",
+          "provision": "legislation-uk:uksi/2005/1529/article/48(1)",
+          "provision_sha256": "aa14d823d25b4a8d8d66999fde95b89b321dc507e7a160f147a945b671aa5b53",
+          "quote": "the financial promotion restriction does not apply to any communication which—",
+          "sha256": "aa14d823d25b4a8d8d66999fde95b89b321dc507e7a160f147a945b671aa5b53"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.believesHighNetWorth",
+            "Lexcore.UK.FPO.Investors.believesSelfCertified",
+            "Lexcore.UK.FPO.Investors.art48",
+            "Lexcore.UK.FPO.Investors.art50A"
+          ],
+          "alternatives": [
+            {
+              "reading": "Require the recipient actually to be a high net worth individual (a signed statement under 48(2)).",
+              "rejected_because": "The text exempts a communication to an individual the communicator believes on reasonable grounds to be one; actual status is evidence for the belief, not the condition."
+            }
+          ],
+          "decl": "Lexcore.UK.FPO.Investors.obsReasonableBelief",
+          "effect": "Facts 11 and 24 carry the belief; the definitions in 48(2) and 50A(1) are not separately encoded.",
+          "id": "uk.fpo.art48.reasonable-belief",
+          "interpretation": "Arts 48(1)(b) and 50A(3)(a) turn on the communicator's belief on reasonable grounds, not on the recipient's actual status. The facts `believesHighNetWorth` and `believesSelfCertified` are that belief; whether the grounds are reasonable is decided outside the model.",
+          "kind": "ambiguity",
+          "provision": "legislation-uk:uksi/2005/1529/article/48(1)(b)",
+          "provision_sha256": "65ac5c33a50a1294417e3233aa08c280aebe765850f94cf8de0c230e830f5edd",
+          "quote": "believes on reasonable grounds to be a",
+          "sha256": "65ac5c33a50a1294417e3233aa08c280aebe765850f94cf8de0c230e830f5edd"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.onlyListedInvestments"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat \"Schedule l\" as a reference to some other schedule.",
+              "rejected_because": "The Order has no Schedule \"l\"; the parallel text of 48(8)(b) and the rest of 50A(8) refer to Schedule 1."
+            }
+          ],
+          "decl": "Lexcore.UK.FPO.Investors.obsScheduleTypo",
+          "effect": "One investment fact for both articles.",
+          "id": "uk.fpo.art50A.schedule-l",
+          "interpretation": "The pinned text of 50A(8)(b) reads \"Schedule l\" (letter l); it is read as Schedule 1, as in 48(8)(b). This is why 50A(8)(b) and 48(8)(b) have different hashes while the rest of paragraph (8) matches.",
+          "kind": "ambiguity",
+          "provision": "legislation-uk:uksi/2005/1529/article/50A(8)(b)",
+          "provision_sha256": "d60bc7382bcc2777f0a313b5dce74f745addb87839e5760503aa52eb95b4c99b",
+          "quote": "paragraph 15 of Schedule l being",
+          "sha256": "d60bc7382bcc2777f0a313b5dce74f745addb87839e5760503aa52eb95b4c99b"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.warningRequirement",
+            "Lexcore.UK.FPO.Investors.onlyListedInvestments",
+            "Lexcore.UK.FPO.Investors.art50A"
+          ],
+          "alternatives": [
+            {
+              "reading": "Separate facts for each article.",
+              "rejected_because": "The facts describe one communication; identical requirements would get identical values, and the hash check fails if the texts ever diverge."
+            }
+          ],
+          "decl": "Lexcore.UK.FPO.Investors.obsSharedWarning",
+          "effect": "`warningRequirement` and `onlyListedInvestments` are shared by `art48` and `art50A`.",
+          "id": "uk.fpo.art50A.shared-warning",
+          "interpretation": "The warning terms of 50A(5) and 48(5), the presentation rules of 50A(6) and 48(6), and the qualifying investments of 50A(8) and 48(8) are textually identical (equal hashes, checked by `shared_text`), so one set of warning facts and one investment fact serve both articles. 50A(5A) is worded slightly differently from 48(5A) (\"In addition to the warning in paragraph (5)\") but requires the same information.",
+          "kind": "cross-reference",
+          "provision": "legislation-uk:uksi/2005/1529/article/50A(5)",
+          "provision_sha256": "0b889bfb34f2025870779760aa1b1e01ef59745a965c02cf1bab5e2ea9d57e15",
+          "quote": "The warning must be in the following terms—",
+          "sha256": "0b889bfb34f2025870779760aa1b1e01ef59745a965c02cf1bab5e2ea9d57e15"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.believesHighNetWorth",
+            "Lexcore.UK.FPO.Investors.believesSelfCertified"
+          ],
+          "alternatives": [
+            {
+              "reading": "Encode the monetary thresholds of the Schedule 5 statements as integer facts.",
+              "rejected_because": "Their text is not in the pinned corpus as a provision, so any figure would be quoted from memory, which the corpus rules forbid."
+            }
+          ],
+          "decl": "Lexcore.UK.FPO.Investors.obsStatementConditions",
+          "effect": "No threshold facts; a later segmentation of Schedule 5 would let the definitions in 48(2) and 50A(1) be encoded.",
+          "id": "uk.fpo.sch5.statement-conditions",
+          "interpretation": "The form of the high net worth and self-certified sophisticated investor statements (Schedule 5 Parts 1 and 2), and with it the income, asset and experience conditions, sits in the statement itself, which the pinned corpus does not segment. The conditions are not encoded; they enter only through the belief facts.",
+          "kind": "definition-dependency",
+          "provision": "legislation-uk:uksi/2005/1529/schedule/5/paragraph/1",
+          "provision_sha256": "64cedeb625140911b28ccd02638fe6cf06744a224513aa5ffd0d3d05321a9b80",
+          "quote": "must be in the following form and contain the following information",
+          "sha256": "64cedeb625140911b28ccd02638fe6cf06744a224513aa5ffd0d3d05321a9b80"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.signedStatement50",
+            "Lexcore.UK.FPO.Investors.believesHighNetWorth",
+            "Lexcore.UK.FPO.Investors.believesSelfCertified"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FPO.Investors.obsStatementDefect",
+          "effect": "No separate defect fact.",
+          "id": "uk.fpo.art50.statement-defects",
+          "interpretation": "A statement with a wording defect that does not alter its meaning still counts (50(1A); likewise 48(3) and 50A(2) for form and wording). The tolerance is folded into the statement facts: `signedStatement50` is true for such a statement.",
+          "kind": "carve-out",
+          "provision": "legislation-uk:uksi/2005/1529/article/50(1A)",
+          "provision_sha256": "5872c9ed4dd839fc69902d53ac9f3d220e1714bd79be55859277c0bb5c3bb622",
+          "quote": "is not affected by a defect in the wording of the statement, provided that the defect does not alter the statement's meaning.",
+          "sha256": "5872c9ed4dd839fc69902d53ac9f3d220e1714bd79be55859277c0bb5c3bb622"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FPO.Investors.warningRequirement",
+            "Lexcore.UK.FPO.Investors.warningAccompanies",
+            "Lexcore.UK.FPO.Investors.warningImpracticable",
+            "Lexcore.UK.FPO.Investors.oralWarningGiven",
+            "Lexcore.UK.FPO.Investors.writtenWarningSent"
+          ],
+          "alternatives": [
+            {
+              "reading": "Accept the oral and written route whether or not the accompanying warning was practicable.",
+              "rejected_because": "The text makes the second route available only \"where ... this is not reasonably practicable\"."
+            },
+            {
+              "reading": "Encode each of 48(5A)(a)-(c) and 48(6)(a)-(h) as its own fact.",
+              "rejected_because": "Possible, but they are all conjuncts of one requirement with no alternatives; splitting them adds facts without changing any verdict. A consumer may compute the warning facts from them."
+            }
+          ],
+          "decl": "Lexcore.UK.FPO.Investors.obsWarningRoute",
+          "effect": "`warningRequirement` = accompanies, or (impracticable and oral and written).",
+          "id": "uk.fpo.art48.warning-route",
+          "interpretation": "48(4) is met by the accompanying warning, or, where that is not reasonably practicable, by both the oral warning of 48(4)(a) and the written warning of 48(4)(b). The form and content requirements of 48(5), (5A) and (6) are folded into the warning facts; impracticability is an input fact.",
+          "kind": "ambiguity",
+          "provision": "legislation-uk:uksi/2005/1529/article/48(4)",
+          "provision_sha256": "b9663c302beb87b6207b215d03680e78f7342e9cddf23d000d766aab379c8102",
+          "quote": "or where, because of the nature of the communication, this is not reasonably practicable,—",
+          "sha256": "b9663c302beb87b6207b215d03680e78f7342e9cddf23d000d766aab379c8102"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
           "decl": "Lexcore.UK.FSMA.S21.citations",
           "id": "legislation-uk:ukpga/2000/8/section/21(1)",
           "provision_sha256": "1c6a6803549c0b3aca88a9b47345508ecf2ed070cb6fd8c6b93913582186f866",
@@ -2379,6 +3109,22 @@
           "provision_sha256": "d12adaaa00c9707cf2cecbb339f4a4238e7c9eb9fcb7cfdbb959cc3d71c2fdcd",
           "quote": "The content of a communication may be approved for the purposes of this section by an authorised person only if the giving of the approval—",
           "sha256": "d12adaaa00c9707cf2cecbb339f4a4238e7c9eb9fcb7cfdbb959cc3d71c2fdcd"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.approvedContent",
+            "Lexcore.UK.FSMA.S21.contentApproved"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FSMA.S21.obsApprovalLimb",
+          "effect": "Exception `approvedContent` = all [contentApproved, approvalPermitted].",
+          "id": "uk.fsma.s21.approved-content-limb",
+          "interpretation": "s21(2)(b) is the second exemption route: the content is approved by an authorised person. It is encoded together with s21(2A) (see `uk.fsma.s21.approval-gateway`): the approval counts only if s21(2A) permits it.",
+          "kind": "carve-out",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(2)(b)",
+          "provision_sha256": "3c7bee1b9230ad2bc68d1ba21a4b0775afdacae36cd2ba26c8aeaa8a5441de66",
+          "quote": "the content of the communication is approved for the purposes of this section by an authorised person.",
+          "sha256": "3c7bee1b9230ad2bc68d1ba21a4b0775afdacae36cd2ba26c8aeaa8a5441de66"
         },
         {
           "affects": [
@@ -2504,6 +3250,22 @@
           "provision_sha256": "1c6a6803549c0b3aca88a9b47345508ecf2ed070cb6fd8c6b93913582186f866",
           "quote": "communicate an invitation or inducement to",
           "sha256": "1c6a6803549c0b3aca88a9b47345508ecf2ed070cb6fd8c6b93913582186f866"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.treasuryOrder",
+            "Lexcore.UK.FSMA.S21.treasuryOrderExemption"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FSMA.S21.obsOrderContent",
+          "effect": "None beyond exception `treasuryOrder`.",
+          "id": "uk.fsma.s21.order-content",
+          "interpretation": "s21(6) lists what an order under s21(5) may provide; it is a power, not itself an exemption. The exemptions are in the order. This module takes them as the input `treasuryOrderExemption`; `Lexcore.UK.FPO.Investors` encodes articles 48, 50 and 50A of the Financial Promotion Order 2005 and supplies that input from them.",
+          "kind": "scope",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(6)",
+          "provision_sha256": "e42ef32cfb0213aafe0840c33bcd6fe06d75f3d503c2f3a99b8186e5acdeb7e5",
+          "quote": "An order under subsection (5) may, in particular, provide that subsection (1) does not apply in relation to communications—",
+          "sha256": "e42ef32cfb0213aafe0840c33bcd6fe06d75f3d503c2f3a99b8186e5acdeb7e5"
         },
         {
           "affects": [
@@ -2766,6 +3528,22 @@
           "provision_sha256": "bb1561430660a58f8a17130ef33dcaa479aba566cf712e72d76d5150231f4bdf",
           "quote": "subject to the reporting requirements of section 13 or 15(d) of the Exchange Act and has:",
           "sha256": "bb1561430660a58f8a17130ef33dcaa479aba566cf712e72d76d5150231f4bdf"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144.shellIssuerExcluded",
+            "Lexcore.US.CFR17.Rule144.scope"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule144.obsShellCure",
+          "effect": "None beyond fact `shellIssuerExcluded`.",
+          "id": "us.cfr17.rule144.shell-cure",
+          "interpretation": "(i)(2) restores the rule for a former shell issuer that reports, has filed its reports for 12 months (other than Form 8-K reports) and filed Form 10 information at least one year ago; the sale is then \"subject to the requirements of this section\", which this module applies through its other conditions. All of (i) is the one input `shellIssuerExcluded`; `Lexcore.US.CFR17.Rule144Conditions` encodes (i)(2) as exception `i2Cured` and computes the input from it.",
+          "kind": "carve-out",
+          "provision": "ecfr:17-CFR-230.144(i)(2)",
+          "provision_sha256": "74af5002ff43ab1931dce697787ec8ac741892fb02cc6a17ab50072b0be24da2",
+          "quote": "Notwithstanding paragraph (i)(1)",
+          "sha256": "74af5002ff43ab1931dce697787ec8ac741892fb02cc6a17ab50072b0be24da2"
         },
         {
           "affects": [
@@ -3087,6 +3865,23 @@
         {
           "affects": [
             "Lexcore.US.CFR17.Rule144Conditions.currentInfo",
+            "Lexcore.US.CFR17.Rule144Conditions.holding",
+            "Lexcore.US.CFR17.Rule144Conditions.issuerReporting90d"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule144Conditions.obsB1ii",
+          "effect": "`currentInfo.applies` = any [sellerAffiliate, issuerReporting90d].",
+          "id": "us.cfr17.rule144.conditions.b1ii-non-reporting",
+          "interpretation": "(b)(1)(ii) is the safe harbour for a non-affiliate of a non-reporting issuer, on condition (d) only. Its exemption marker is the harbour itself, not an exception to a condition. It is encoded by the scope of the conditions: `currentInfo` applies to a non-affiliate only when the issuer has reported for 90 days, and `holding` requires one year when it has not.",
+          "kind": "scope",
+          "provision": "ecfr:17-CFR-230.144(b)(1)(ii)",
+          "provision_sha256": "e365764e82e47f6cb8428153b603253e80f54f4177c8908e33455d45f8ec3cc0",
+          "quote": "If the issuer of the securities is not, or has not been for a period of at least 90 days immediately before the sale, subject to the reporting requirements",
+          "sha256": "e365764e82e47f6cb8428153b603253e80f54f4177c8908e33455d45f8ec3cc0"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144Conditions.currentInfo",
             "Lexcore.US.CFR17.Rule144Conditions.filedReports12m",
             "Lexcore.US.CFR17.Rule144Conditions.xbrlSubmitted12m",
             "Lexcore.US.CFR17.Rule144Conditions.nonreportingInfoPublic"
@@ -3197,6 +3992,22 @@
         },
         {
           "affects": [
+            "Lexcore.US.CFR17.Rule144Conditions.manner",
+            "Lexcore.US.CFR17.Rule144Conditions.f3iiDebt"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule144Conditions.obsMannerExclusions",
+          "effect": "Exceptions `f3i-non-affiliate-estate` and `f3iiDebt` on `manner` (`debt_clears_manner`).",
+          "id": "us.cfr17.rule144.conditions.manner-exclusions",
+          "interpretation": "(f)(3)(i) (a non-affiliate estate or beneficiary) and (f)(3)(ii) (debt securities) are exceptions to rule `manner`. Because `manner` applies only to affiliates, the (f)(3)(i) exception cannot change a verdict; it is kept so the rule mirrors the text.",
+          "kind": "carve-out",
+          "provision": "ecfr:17-CFR-230.144(f)(3)",
+          "provision_sha256": "a86b1c5e6903ca4562df65774962d5632453a03bf375cb41cf7a3dc031f33af4",
+          "quote": "Paragraph (f) of this section shall not apply to:",
+          "sha256": "a86b1c5e6903ca4562df65774962d5632453a03bf375cb41cf7a3dc031f33af4"
+        },
+        {
+          "affects": [
             "Lexcore.US.CFR17.Rule144Conditions.b1iOneYear"
           ],
           "alternatives": [],
@@ -3224,6 +4035,37 @@
           "provision_sha256": "fa57ef620ce2c2dafbd4d6f496d94a3bc5f6c7f853a434f94977c6cc0b814358",
           "quote": "who sells restricted securities of the issuer for his or her own account",
           "sha256": "fa57ef620ce2c2dafbd4d6f496d94a3bc5f6c7f853a434f94977c6cc0b814358"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144Conditions.sellerPaidOther",
+            "Lexcore.US.CFR17.Rule144Conditions.manner"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule144Conditions.obsPaidOther",
+          "effect": "Fact `sellerPaidOther`.",
+          "id": "us.cfr17.rule144.conditions.executing-broker-paid",
+          "interpretation": "Payment to the broker or dealer who executes the order is outside (f)(2)(ii). The exclusion is part of the fact: `sellerPaidOther` is true only for a payment to someone else.",
+          "kind": "carve-out",
+          "provision": "ecfr:17-CFR-230.144(f)(2)(ii)",
+          "provision_sha256": "18037a6049c8715892bbae0166107468ed53b9c6e8c728baba0aadb0f276a513",
+          "quote": "other than the broker or dealer who executes the order to sell the securities",
+          "sha256": "18037a6049c8715892bbae0166107468ed53b9c6e8c728baba0aadb0f276a513"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144Conditions.evasion"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule144Conditions.obsPreliminaryNote",
+          "effect": "None beyond rule `evasion`.",
+          "id": "us.cfr17.rule144.conditions.preliminary-note",
+          "interpretation": "The Preliminary Note explains the background: a sale must be registered unless an exemption applies, section 4(1) exempts transactions by a person \"other than an issuer, underwriter, or dealer\", and Rule 144 is a safe harbor from the definition of underwriter. Its \"unless\", \"other than\" and \"however\" clauses state that background, not further conditions, and fix what the verdicts mean (as in `Rule144`). The one operative limit in the Note, the plan or scheme to evade registration, is rule `evasion` (see `us.cfr17.rule144.conditions.evasion-scheme`).",
+          "kind": "scope",
+          "provision": "ecfr:17-CFR-230.144[preliminary-note]",
+          "provision_sha256": "378cd561cf676c6e6e29730181327c57671ab578873ac3d8eb3b6dd3f8785ca1",
+          "quote": "Certain basic principles are essential to an understanding of the registration requirements",
+          "sha256": "378cd561cf676c6e6e29730181327c57671ab578873ac3d8eb3b6dd3f8785ca1"
         },
         {
           "affects": [
@@ -3266,6 +4108,23 @@
         },
         {
           "affects": [
+            "Lexcore.US.CFR17.Rule144Conditions.shell",
+            "Lexcore.US.CFR17.Rule144Conditions.shellStatus",
+            "Lexcore.US.CFR17.Rule144Conditions.i1iExcepted"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule144Conditions.obsShellDefinition",
+          "effect": "Rule `shell`: fires on `shellStatus` current or former, unless `i1iExcepted` or `i2Cured`.",
+          "id": "us.cfr17.rule144.conditions.shell-definition",
+          "interpretation": "(i)(1) is rule `shell`. Its sub-paragraphs define the issuers caught: (i)(1)(i)(A) and (B)(1)-(3) (no or nominal operations, and no or nominal assets, cash only, or cash and nominal assets) describe a shell, and (i)(1)(ii) a former one; their markers are limbs of the definition, folded into the enum `shellStatus`. The \"other than a business combination related shell company ... or an asset-backed issuer\" exclusion in (i)(1)(i) is exception `i1iExcepted`.",
+          "kind": "carve-out",
+          "provision": "ecfr:17-CFR-230.144(i)(1)",
+          "provision_sha256": "44af6fab96036a8828cefd61b6d0ed5eed28acc06f972000ae48338992aeb015",
+          "quote": "This section is not available for the resale of securities initially issued by an issuer defined below:",
+          "sha256": "44af6fab96036a8828cefd61b6d0ed5eed28acc06f972000ae48338992aeb015"
+        },
+        {
+          "affects": [
             "Lexcore.US.CFR17.Rule144Conditions.volume",
             "Lexcore.US.CFR17.Rule144Conditions.volumeExceedsE1",
             "Lexcore.US.CFR17.Rule144Conditions.volumeExceedsE2"
@@ -3280,6 +4139,23 @@
           "provision_sha256": "9466f7f8050b414f142a2f5c5b2cb33077991624cda06b536367829ca6f9d24e",
           "quote": "the amount of securities sold, together with all sales of securities of the same class sold for the account of such person within the preceding three months, shall not exceed the greatest of:",
           "sha256": "9466f7f8050b414f142a2f5c5b2cb33077991624cda06b536367829ca6f9d24e"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule144Conditions.volume",
+            "Lexcore.US.CFR17.Rule144Conditions.volumeExceedsE1",
+            "Lexcore.US.CFR17.Rule144Conditions.volumeExceedsE2"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule144Conditions.obsVolumeExcept",
+          "effect": "Rule `volume`: debt uses `volumeExceedsE2`, other securities `volumeExceedsE1`; no restricted-securities condition.",
+          "id": "us.cfr17.rule144.conditions.volume-except",
+          "interpretation": "\"Except as hereinafter provided\" points to the rest of (e): the debt-securities limit of (e)(2), encoded as the alternative `volumeExceedsE2` for debt, and the aggregation rules, folded into the volume facts. The \"regardless of whether those securities are restricted\" clauses of (e)(1) and (e)(2) widen the limit to all affiliate sales, which the model does by applying `volume` to every affiliate. The \"if no such notice is required\" date in (e)(1)(ii) is part of computing the limit and is folded into `volumeExceedsE1`.",
+          "kind": "carve-out",
+          "provision": "ecfr:17-CFR-230.144(e)",
+          "provision_sha256": "027751c94a58328f41a376b52361eb65e3c06e1959efe1b54aa05ed6a9f659e2",
+          "quote": "Except as hereinafter provided",
+          "sha256": "027751c94a58328f41a376b52361eb65e3c06e1959efe1b54aa05ed6a9f659e2"
         }
       ]
     },
@@ -3431,6 +4307,39 @@
         },
         {
           "affects": [
+            "Lexcore.US.CFR17.Rule504.stateRouteExc",
+            "Lexcore.US.CFR17.Rule504.solicitation",
+            "Lexcore.US.CFR17.Rule504.resale"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule504.obs502Except",
+          "effect": "Exception `stateRouteExc` on `solicitation` and `resale`.",
+          "id": "us.cfr17.rule504.502c-d-except",
+          "interpretation": "The exceptions in 502(c) and 502(d) for 504(b)(1) are the state-registration routes of 504(b)(1)(i)-(iii), encoded once as `stateRouteExc` on `solicitation` and `resale`. The 506(c) exception in 502(c) concerns Rule 506, which this module does not formalise.",
+          "kind": "cross-reference",
+          "provision": "ecfr:17-CFR-230.502(c)",
+          "provision_sha256": "935e26bc059c74f83ecd8271554d9ee5db3d8ca85e7049174f160ec059494a52",
+          "quote": "Except as provided in § 230.504(b)(1) or § 230.506(c)",
+          "sha256": "935e26bc059c74f83ecd8271554d9ee5db3d8ca85e7049174f160ec059494a52"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.stateRouteExc",
+            "Lexcore.US.CFR17.Rule504.resale"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule504.obs502dExcept",
+          "effect": "Exception `stateRouteExc` on `resale`.",
+          "id": "us.cfr17.rule504.502d-except",
+          "interpretation": "The resale limitation of 502(d) gives way to 504(b)(1) in the same way as 502(c): an offering under a 504(b)(1) state route is outside it. Encoded by `stateRouteExc` on `resale` (see `us.cfr17.rule504.502c-d-except`).",
+          "kind": "cross-reference",
+          "provision": "ecfr:17-CFR-230.502(d)",
+          "provision_sha256": "6b2cf76cc7e41acb71a7ed11cedc376c1885ce025bd9b4339997217be0d5405d",
+          "quote": "Except as provided in § 230.504(b)(1), securities acquired in a transaction under Regulation D",
+          "sha256": "6b2cf76cc7e41acb71a7ed11cedc376c1885ce025bd9b4339997217be0d5405d"
+        },
+        {
+          "affects": [
             "Lexcore.US.CFR17.Rule504.deviation508",
             "Lexcore.US.CFR17.Rule504.notProtective",
             "Lexcore.US.CFR17.Rule504.insignificant",
@@ -3468,6 +4377,24 @@
           "provision_sha256": "a70310aee81098e20b14ae7a7c822756d652fe772d87ecc9e5c6f5d5d266ed0e",
           "quote": "the failure to comply shall nonetheless be actionable by the Commission under section 20 of the Act.",
           "sha256": "a70310aee81098e20b14ae7a7c822756d652fe772d87ecc9e5c6f5d5d266ed0e"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.deviation508",
+            "Lexcore.US.CFR17.Rule504.notProtective",
+            "Lexcore.US.CFR17.Rule504.insignificant",
+            "Lexcore.US.CFR17.Rule504.goodFaith"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule504.obs508Conditions",
+          "effect": "Exception `deviation508` = all [notProtective, insignificant, goodFaith].",
+          "id": "us.cfr17.rule504.508-conditions",
+          "interpretation": "508(a)(1)-(3) are the three conditions the relying person must show: the failure did not concern a requirement meant to protect that purchaser, it was insignificant to the offering as a whole, and a good faith and reasonable attempt was made to comply. Each is a fact; `deviation508` needs all three.",
+          "kind": "carve-out",
+          "provision": "ecfr:17-CFR-230.508(a)",
+          "provision_sha256": "166edfe647aebf7eb2e6ec5c8638fd57e8f8c99d3e60c6ff2a6fbf65e47fd3ce",
+          "quote": "if the person relying on the exemption shows:",
+          "sha256": "166edfe647aebf7eb2e6ec5c8638fd57e8f8c99d3e60c6ff2a6fbf65e47fd3ce"
         },
         {
           "affects": [
