@@ -1,0 +1,26 @@
+# lexcore
+
+> Financial regulation across the G20 as a Lean 4 library. Every provision is pinned to its verbatim source text and the sha256 of that text; formalisations record each interpretive choice as a written observation (verbatim quote, chosen reading, rejected alternatives, effect) and are proved consistent with no sorry and standard axioms only. Formalisations are readings of the text, not legal advice, and have had no legal review unless a module says so.
+
+Start with `uv run lexcore guide --json` (the stable CLI contract). Never write legal text or a hash yourself: text comes from the corpus, a hash from `lexcore show` or the MCP tool `get_provision`. Text recorded with `store_text: false` is withheld under its licence; cite it by id and hash only.
+
+## Docs
+
+- [README](https://github.com/esploro-group/lexcore/blob/main/README.md): what lexcore is, guarantees, quick start, citing a provision, reading an observation
+- [AGENTS.md](https://github.com/esploro-group/lexcore/blob/main/AGENTS.md): CLI, the read-only MCP server, lean-lsp-mcp for proof work, hard rules, checks before handing back work
+- [FORMALISATION.md](https://github.com/esploro-group/lexcore/blob/main/FORMALISATION.md): style guide for formalisations; when an observation is required; review checklist
+- [SEMANTICS.md](https://github.com/esploro-group/lexcore/blob/main/SEMANTICS.md): the contract: corpus format, hash rule, three-valued conditions, defeasible rules, pack verdicts
+- [register/README.md](https://github.com/esploro-group/lexcore/blob/main/register/README.md): the jurisdiction register and phased roadmap
+
+## Interfaces
+
+- CLI: `lexcore verify | list | show | fetch | gen-lean | registry | observations | mcp | guide`; data commands take `--json`. Exit codes: 0 ok, 1 check failed, 2 usage, 3 fetch needs a check by hand
+- MCP server (stdio, read-only): `lexcore mcp`; tools get_provision, search_provisions, list_observations, check_marker_coverage, coverage_summary, drift_status
+- Lean: `import Lexcore.UK.FSMA.S21`, then `#observations Lexcore.UK.FSMA.S21`; provisions are generated under `Lexcore.Corpus.<Source>.<Doc>`
+- Generated data: `index/registry.json` (citations and observations per Lean module), `corpus/MANIFEST.json` (documents, licences, `as_of`, `checked_at`)
+
+## Optional
+
+- [Worked formalisation: FSMA 2000 s21](https://github.com/esploro-group/lexcore/blob/main/Lexcore/UK/FSMA/S21.lean)
+- [Rule 144, every condition](https://github.com/esploro-group/lexcore/blob/main/Lexcore/US/CFR17/Rule144Conditions.lean)
+- [Lean ecosystem roadmap](https://github.com/esploro-group/lexcore/blob/main/docs/ecosystem/README.md)

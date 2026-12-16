@@ -21,6 +21,48 @@ uv run lexcore observations Lexcore.UK.FSMA.S21
 Exit codes: 0 success, 1 a check failed, 2 usage error, 3 (`fetch`) a source must be checked by
 hand.
 
+## Look things up over MCP (`lexcore mcp`)
+
+`lexcore mcp` is a read-only MCP server on stdio. It writes nothing, fetches nothing and runs no
+Lean; it answers from `corpus/`, `index/registry.json` and `register/`.
+
+```sh
+claude mcp add lexcore -- uv run --project /path/to/lexcore lexcore mcp
+codex mcp add lexcore -- uv run --project /path/to/lexcore lexcore mcp
+```
+
+| tool | answers |
+|---|---|
+| `get_provision` | one provision by id: verbatim text (null if withheld), sha256 and whether it re-hashes, source URL, licence, markers, Lean name, citers |
+| `search_provisions` | provisions containing every query word; filter by `source` or `jurisdiction` |
+| `list_observations` | observations by module prefix, provision (and its sub-provisions) or id |
+| `check_marker_coverage` | every carve-out marker in the provisions a module pins, with the observations that may account for it |
+| `coverage_summary` | per jurisdiction: documents, provisions, modules, observations, register tier |
+| `drift_status` | `as_of`, `checked_at` and staleness of each document |
+
+## Proof work with lean-lsp-mcp
+
+For Lean editing and proofs, point [lean-lsp-mcp](https://github.com/oOo0oOo/lean-lsp-mcp) at
+the checkout. It drives the Lean language server: diagnostics, goals, hover, `lean_run_code`,
+`lean_multi_attempt`, `lean_verify` and `lean_build`.
+
+```sh
+lake build        # build once first: the language server then loads .olean files, not sources
+claude mcp add lean-lsp -s local \
+  -e LEAN_PROJECT_PATH="$PWD" \
+  -e LEAN_MCP_DISABLED_TOOLS=lean_leansearch,lean_loogle,lean_leanfinder,lean_hammer_premise \
+  -- uvx lean-lsp-mcp
+```
+
+- The external search tools are disabled above: they index Mathlib, which lexcore does not use,
+  and they send your queries to third-party services. Use `lean_local_search` and
+  `lean_hover_info` on `Lexcore.Core` and `Lexcore.Theorems` instead.
+- `lean_run_code` and `lean_multi_attempt` are for trying tactics. What you keep must still pass
+  the checks below: in particular `lean_verify` is not a substitute for
+  `lake env lean scripts/AuditAxioms.lean`.
+- The language server elaborates generated corpus modules like any other; never edit them to
+  make a proof go through. Pins and quotes come from `lexcore show` or `get_provision`.
+
 ## Hard rules
 
 - **Never write legal text or a hash yourself.** Text comes from the corpus. The corpus comes from
@@ -53,7 +95,8 @@ uv run lexcore registry --export && git diff --exit-code index/registry.json
 
 ```
 corpus/                 verbatim provisions + MANIFEST.json
-src/lexcore/            corpus.py, hashing.py, verify.py, drift.py, leangen.py, registry.py, cli.py
+src/lexcore/            corpus.py, hashing.py, verify.py, drift.py, leangen.py, registry.py, cli.py,
+                        lookup.py (read-only queries), mcp.py (lexcore mcp)
 src/lexcore/ingest/     connectors (sources/), segmenter, marker detector, polite fetcher
 Lexcore/                Core, Theorems, Lits, Audit, Provision, Observation; formalisations
 Lexcore/Corpus/         generated provision definitions

@@ -70,6 +70,13 @@ GUIDE: dict[str, Any] = {
             "usage": "lexcore observations [MODULE-PREFIX]",
             "does": "Print the observations recorded in the registry.",
         },
+        {
+            "name": "mcp",
+            "usage": "lexcore mcp",
+            "does": "Read-only MCP server on stdio: get_provision, search_provisions, "
+            "list_observations, check_marker_coverage, coverage_summary, drift_status. Writes "
+            "nothing, fetches nothing, runs no Lean.",
+        },
         {"name": "guide", "usage": "lexcore guide [--json]", "does": "This guide."},
     ],
     "cite_a_provision": (
