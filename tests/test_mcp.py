@@ -101,7 +101,7 @@ def test_withheld_text_is_never_returned():
 def test_jurisdiction_is_inferred_from_the_register_for_new_sources():
     lk = Lookup(CORPUS)
     cases = {
-        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/B-1.01.xml": "ca",
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/B.xml": "ca",
         "https://www.legislation.gov.au/C2004A00001/latest/text": "au",
         "https://elaws.e-gov.go.jp/document?lawid=1": "jp",
         "https://www.elegislation.gov.hk/hk/cap571": "hk",
