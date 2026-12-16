@@ -164,6 +164,19 @@ def permitted (ρ : Env) : Prop :=
   effect := "Fact `acceptsDeposits` (index 1) is an input, not derived from the CDIC Act schedule; the \"does not include prescribed deposits\" carve-out of s413(5) does not touch the rule."
   affects := [``acceptsDeposits, ``violated]
 
+@[observation] def obsPrescribedDeposits : Observation where
+  id := "ca.bank-act.s413.5-prescribed-deposits"
+  kind := .scope
+  provision := B_1_01_s413_en.s413_5
+  sha256 := "b9214049edb008a992bbdd4ca21f5ebe81b0041b249d298e1156a39fe6044866"
+  quote := "but does not include prescribed deposits"
+  interpretation := "The exclusion of prescribed deposits is part of the s413(5) definition, which applies \"For the purpose of subsection (3)\" only. Subsection (3) (the deposit ratio duty) is not a rule of this model (see `obsRatioDuty`), so the exclusion is not an exception the model must handle; s413(1) is unaffected (see `obsDeposit`)."
+  alternatives := [
+    { reading := "Treat prescribed deposits as an exception to s413(1)."
+      rejectedBecause := "The definition, and its exclusion, is limited by its words to subsection (3)." }]
+  effect := "None on the verdict."
+  affects := [``acceptsDeposits]
+
 @[observation] def obsInCanada : Observation where
   id := "ca.bank-act.s413.in-canada"
   kind := .scope
@@ -248,7 +261,7 @@ def permitted (ρ : Env) : Prop :=
 
 /-- All observations of this module, in reading order. -/
 def observations : List Observation := [
-  obsBank, obsDeposit, obsInCanada, obsMember, obsCdicAuthorisation, obsOrder, obsRatioDuty,
+  obsBank, obsDeposit, obsPrescribedDeposits, obsInCanada, obsMember, obsCdicAuthorisation, obsOrder, obsRatioDuty,
   obsFrench, obsFrenchB]
 
 /-! ## Provenance theorems -/
