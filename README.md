@@ -19,7 +19,8 @@ It has two halves:
 The corpus covers the UK (FSMA 2000 s21 and the Financial Promotion Order 2005), the EU (MiCA,
 Regulation (EU) 2023/1114) and the US (17 CFR: Rule 144, Regulation D, Rule 15c3-5, Regulation
 Best Interest and others; 15 U.S.C. 77e and 77q, Securities Act sections 5 and 17). The aim is
-to cover as many G20 economies as possible.
+to cover as many G20 economies as possible. Beyond those three, the corpus pins Canadian federal
+law (Bank Act s413, English and French) from the Department of Justice XML.
 
 Formalisations so far:
 
@@ -31,6 +32,9 @@ Formalisations so far:
   condition of the Rule 144 safe harbour ((c)-(i) and the Preliminary Note), for affiliates and
   non-affiliates, with proofs that it agrees with the (b)(1) model (`refines_b1`,
   `b1_available_clears`).
+- [`Lexcore/CA/BankAct/S413.lean`](Lexcore/CA/BankAct/S413.lean): the Canadian Bank Act's
+  restriction on deposit taking (s413(1)) and its three permitted routes, read from the English
+  and French texts (both authoritative, both pinned).
 
 > **Not legal advice.** A formalisation is a reading of legal text. Its observations record the
 > choices behind that reading. No module has had legal review unless it says so.
@@ -208,6 +212,7 @@ Lexcore/Corpus/             GENERATED from the manifest (lexcore gen-lean)
 Lexcore/UK/FSMA/S21.lean    worked formalisation (FSMA 2000 s21)
 Lexcore/US/CFR17/Rule144.lean  Rule 144(b)(1) safe harbour
 Lexcore/US/CFR17/Rule144Conditions.lean  Rule 144, every condition (c)-(i)
+Lexcore/CA/BankAct/S413.lean  Bank Act s413, restriction on deposit taking (Canada)
 index/registry.json         GENERATED citations and observations per module (lexcore registry --export)
 scripts/                    registry export, axiom audit, drift issue script
 SEMANTICS.md                corpus format and rule semantics (the contract)

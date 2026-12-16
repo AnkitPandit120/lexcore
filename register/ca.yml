@@ -22,9 +22,20 @@ text_licence:
     Opened 2026-12: github.com/justicecanada/laws-lois-xml LICENSE.md names the Open Government Licence - Canada; repository
     last pushed 2026-12-11 and contains eng/ and fra/ XML for Acts and regulations (files for every federal instrument
     below were confirmed present). laws-lois.justice.gc.ca returns HTTP 403 to scripted clients, so the GitHub XML is the
-    fetch path. The Reproduction of Federal Law Order (SI/97-5) was not re-read by us. OSFI guidelines are Government of
-    Canada web content (canada.ca terms) - reuse position unclear, hash-only until checked. Provincial securities rules
-    (NI 45-106, published by each commission) are under commission copyright - hash-only.
+    fetch path. Licence read 2026-12-16 at open.canada.ca/en/open-government-licence-canada (version 2.0): "You are free
+    to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or
+    format for any lawful purpose", on condition that you "Acknowledge the source of the Information by including any
+    attribution statement specified by the Information Provider(s) and, where possible, provide a link to this licence";
+    the fallback statement is "Contains information licensed under the Open Government Licence – Canada." The licence
+    grants no right to use the Information "in a way that suggests any official status". The Reproduction of Federal
+    Law Order (SI/97-5, read 2026-12-16 from eng/regulations/SI-97-5.xml in the same repository): "Anyone may, without
+    charge or request for permission, reproduce enactments and consolidations of enactments of the Government of
+    Canada, ... provided due diligence is exercised in ensuring the accuracy of the materials reproduced and the
+    reproduction is not represented as an official version." The corpus therefore stores text (store_text: true) with
+    that attribution and a "not an official version" statement (NOTICE, corpus/MANIFEST.json). Connector: justice-ca
+    (src/lexcore/ingest/sources/justice_ca.py). OSFI guidelines are Government of Canada web content (canada.ca
+    terms) - reuse position unclear, hash-only until checked. Provincial securities rules (NI 45-106, published by
+    each commission) are under commission copyright - hash-only.
 official_english: {available: "yes", authoritative: true, url: "https://laws-lois.justice.gc.ca/eng/", licence: "OGL-Canada (XML repository)", note: "English and French versions are equally authoritative; interpretation may require reading both."}
 instruments:
   - id: ca-bank-act
@@ -38,7 +49,7 @@ instruments:
     machine_readable: true
     formalisation_value: high
     verified: opened
-    notes: "XML: justicecanada/laws-lois-xml eng/acts/B-1.01.xml (confirmed present). Consumer protection framework in force 30 June 2022: disclosure, complaint handling, prohibition on undue pressure."
+    notes: "XML: justicecanada/laws-lois-xml eng/acts/B-1.01.xml (confirmed present). Consumer protection framework in force 30 June 2022: disclosure, complaint handling, prohibition on undue pressure. Pinned 2026-12-16 (consolidation point in time 2026-10-16): s.413 (restriction on deposit taking) in English (corpus/justice-ca/eng-acts-B-1.01-section-413.jsonl) and French (corpus/justice-ca/fra-lois-B-1.01-article-413.jsonl), formalised in Lexcore/CA/BankAct/S413.lean. Part XII.2 still to pin."
   - id: ca-pcmltfa
     title: "Proceeds of Crime (Money Laundering) and Terrorist Financing Act (S.C. 2000, c. 17)"
     domain: [aml, crypto]

@@ -16,5 +16,10 @@ the required attribution are recorded for each document in corpus/MANIFEST.json 
 - eurlex: © European Union, https://eur-lex.europa.eu/ (reuse under Commission Decision
   2011/833/EU).
 - ecfr: US Government work (eCFR, Office of the Federal Register / GPO); public domain.
+- justice-ca: Contains information licensed under the Open Government Licence – Canada
+  (https://open.canada.ca/en/open-government-licence-canada), from the Department of Justice
+  Canada's consolidated Acts and regulations (https://github.com/justicecanada/laws-lois-xml).
+  Reproduced under the Reproduction of Federal Law Order (SI/97-5). The corpus copy is not an
+  official version of the law.
 
 corpus/MANIFEST.json is authoritative for every document.
