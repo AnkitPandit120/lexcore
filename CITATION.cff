@@ -3,7 +3,9 @@ message: "If you use lexcore in research, please cite it as below."
 title: "lexcore: financial regulation as Lean 4, pinned to source text"
 type: software
 authors:
-  - name: "The lexcore contributors"
+  - name: "Esploro Group"
+    email: "contact@esploro.group"
+    website: "https://www.esploro.group"
 repository-code: "https://github.com/esploro-group/lexcore"
 license: Apache-2.0
 version: 0.1.0
