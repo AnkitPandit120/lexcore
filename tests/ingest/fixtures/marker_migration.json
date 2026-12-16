@@ -4,7 +4,7 @@
  "totals": {
   "added": 0,
   "removed": 0,
-  "unchanged": 2783,
+  "unchanged": 2892,
   "reclassified": 0
  },
  "docs": [
@@ -550,6 +550,40 @@
    },
    "after_by_kind": {
     "except": 1
+   }
+  },
+  {
+   "path": "legislation-au/C2004A00818-section-911A.jsonl",
+   "doc": "C2004A00818/section/911A",
+   "provisions": 109,
+   "provisions_without_context": 0,
+   "markers_before": 109,
+   "markers_after": 109,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 109,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "does_not_apply": 2,
+    "except": 6,
+    "exemption": 92,
+    "notwithstanding": 1,
+    "other_than": 3,
+    "provided_that": 1,
+    "subject_to": 3,
+    "unless": 1
+   },
+   "after_by_kind": {
+    "does_not_apply": 2,
+    "except": 6,
+    "exemption": 92,
+    "notwithstanding": 1,
+    "other_than": 3,
+    "provided_that": 1,
+    "subject_to": 3,
+    "unless": 1
    }
   },
   {

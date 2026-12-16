@@ -15,6 +15,7 @@ import Lexcore.Corpus.Eurlex.Celex32024R1624
 import Lexcore.Corpus.Eurlex.Celex32024R1689
 import Lexcore.Corpus.JusticeCA.B_1_01_s413_en
 import Lexcore.Corpus.JusticeCA.B_1_01_art413_fr
+import Lexcore.Corpus.LegislationAU.C2004A00818_s911A
 import Lexcore.Corpus.LegislationUK.Ukpga_2000_8_s21
 import Lexcore.Corpus.LegislationUK.Uksi_2005_1529
 import Lexcore.Corpus.Uscode.USC15_77e
@@ -50,6 +51,7 @@ def all : List Provision :=
   Lexcore.Corpus.Eurlex.Celex32024R1689.all ++
   Lexcore.Corpus.JusticeCA.B_1_01_s413_en.all ++
   Lexcore.Corpus.JusticeCA.B_1_01_art413_fr.all ++
+  Lexcore.Corpus.LegislationAU.C2004A00818_s911A.all ++
   Lexcore.Corpus.LegislationUK.Ukpga_2000_8_s21.all ++
   Lexcore.Corpus.LegislationUK.Uksi_2005_1529.all ++
   Lexcore.Corpus.Uscode.USC15_77e.all ++
