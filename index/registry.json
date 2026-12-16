@@ -3,6 +3,371 @@
     {
       "citations": [
         {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(1)",
+          "provision_sha256": "dae4edabde0fd87ee54184d39b45c697a5e6b97d77e62e9c35703468473e3d88",
+          "sha256": "dae4edabde0fd87ee54184d39b45c697a5e6b97d77e62e9c35703468473e3d88"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(1)[note:2]",
+          "provision_sha256": "0e2729cdf6aa2e93880358a32f56c460551c6fdddeeb642eb56997c319981245",
+          "sha256": "0e2729cdf6aa2e93880358a32f56c460551c6fdddeeb642eb56997c319981245"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(2)",
+          "provision_sha256": "ec13506cfcdd6f761d2e1cf19cc50089df8d0446be8c8925e66b63d23ea8aea8",
+          "sha256": "ec13506cfcdd6f761d2e1cf19cc50089df8d0446be8c8925e66b63d23ea8aea8"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(2)(a)",
+          "provision_sha256": "e5b764dc8d2d54daeb32eb7284dfcabc550b8a6f43bef0235f9776479349a342",
+          "sha256": "e5b764dc8d2d54daeb32eb7284dfcabc550b8a6f43bef0235f9776479349a342"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(2)(g)",
+          "provision_sha256": "bbfdf66ad4ef1eb38451405d374779d86e7aca926ffc0f35c36f824d69dfa3b5",
+          "sha256": "bbfdf66ad4ef1eb38451405d374779d86e7aca926ffc0f35c36f824d69dfa3b5"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(2)(g)(i)",
+          "provision_sha256": "945b882fdc50d48c44ba896ff46f8c55d20b10e75a552119c9f8ca3374312926",
+          "sha256": "945b882fdc50d48c44ba896ff46f8c55d20b10e75a552119c9f8ca3374312926"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(2)(g)(ii)",
+          "provision_sha256": "27069f371cd9f742d3aba11400b979b404a8a5096d415fe31e77a27bf0f66ad2",
+          "sha256": "27069f371cd9f742d3aba11400b979b404a8a5096d415fe31e77a27bf0f66ad2"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(2)(g)(iii)",
+          "provision_sha256": "a801088fb160d679316117df977fa6c2a9d5af000388abd5c091a16d79b3aa47",
+          "sha256": "a801088fb160d679316117df977fa6c2a9d5af000388abd5c091a16d79b3aa47"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(2)(i)",
+          "provision_sha256": "60f02f1cce25829463040d2a59b98a8ea4247c1d9b42c1578feb5dccb882a11f",
+          "sha256": "60f02f1cce25829463040d2a59b98a8ea4247c1d9b42c1578feb5dccb882a11f"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(2)(k)",
+          "provision_sha256": "4f3e6ab56daab82a409d1beb1bd55110363f202d2ef81a791a6c801ee92ee645",
+          "sha256": "4f3e6ab56daab82a409d1beb1bd55110363f202d2ef81a791a6c801ee92ee645"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(2)(l)",
+          "provision_sha256": "2f0d1d15e69e2157cd0e1822d0d3d45345e9f034b6110d3bf986d0877e497c92",
+          "sha256": "2f0d1d15e69e2157cd0e1822d0d3d45345e9f034b6110d3bf986d0877e497c92"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(2)[note:1]",
+          "provision_sha256": "e8157270d808159124ed2ddd0d777e6982145d01f5ef01592a6edec4fd89167d",
+          "sha256": "e8157270d808159124ed2ddd0d777e6982145d01f5ef01592a6edec4fd89167d"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(4)",
+          "provision_sha256": "ebf31cca6352a98a3d11da5049a400f5b9b31ba7577e6ed72a491cd7013dd502",
+          "sha256": "ebf31cca6352a98a3d11da5049a400f5b9b31ba7577e6ed72a491cd7013dd502"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(4A)",
+          "provision_sha256": "72027597ac665d62a5c03b6efa41a484ede2f65813a598818da10505ec1ef258",
+          "sha256": "72027597ac665d62a5c03b6efa41a484ede2f65813a598818da10505ec1ef258"
+        },
+        {
+          "decl": "Lexcore.AU.CorpAct.S911A.citations",
+          "id": "legislation-au:C2004A00818/section/911A(5B)",
+          "provision_sha256": "72ec8f5d4a75ccfe3cf0d48aa03607c7950536852162ddea6f477f7e819b795c",
+          "sha256": "72ec8f5d4a75ccfe3cf0d48aa03607c7950536852162ddea6f477f7e819b795c"
+        }
+      ],
+      "module": "Lexcore.AU.CorpAct.S911A",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.apraBody",
+            "Lexcore.AU.CorpAct.S911A.apraResponsible",
+            "Lexcore.AU.CorpAct.S911A.wholesaleOnly",
+            "Lexcore.AU.CorpAct.S911A.apraWholesaleExemption"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsApra",
+          "effect": "Exception `apraWholesaleExemption`; any one of the three known false rules it out.",
+          "id": "au.corporations-act.s911A.2-g-apra-wholesale",
+          "interpretation": "(2)(g) is encoded condition by condition: an APRA-regulated body ((g)(i)), a service within APRA's responsibilities ((g)(ii)) and wholesale clients only ((g)(iii)). All three must be known true.",
+          "kind": "carve-out",
+          "provision": "legislation-au:C2004A00818/section/911A(2)(g)",
+          "provision_sha256": "bbfdf66ad4ef1eb38451405d374779d86e7aca926ffc0f35c36f824d69dfa3b5",
+          "quote": "all of the following apply:",
+          "sha256": "bbfdf66ad4ef1eb38451405d374779d86e7aca926ffc0f35c36f824d69dfa3b5"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.otherExemption"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsAsicExemption",
+          "effect": "Part of fact `otherExemption`.",
+          "id": "au.corporations-act.s911A.2-l-asic-exemption",
+          "interpretation": "ASIC decides what it exempts; the model takes the outcome as part of `otherExemption` and cannot check it.",
+          "kind": "discretion",
+          "provision": "legislation-au:C2004A00818/section/911A(2)(l)",
+          "provision_sha256": "2f0d1d15e69e2157cd0e1822d0d3d45345e9f034b6110d3bf986d0877e497c92",
+          "quote": "the provision of the service is covered by an exemption specified by ASIC in writing and published in the Gazette.",
+          "sha256": "2f0d1d15e69e2157cd0e1822d0d3d45345e9f034b6110d3bf986d0877e497c92"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.carriesOnBusiness",
+            "Lexcore.AU.CorpAct.S911A.inJurisdiction",
+            "Lexcore.AU.CorpAct.S911A.applies"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat any provision of a financial service to a person in Australia as carrying on a business here.",
+              "rejected_because": "The text conditions the requirement on carrying on a business in this jurisdiction, a concept the Act defines; a single provision of a service is not necessarily carrying on a business."
+            }
+          ],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsBusiness",
+          "effect": "Facts `carriesOnBusiness` and `inJurisdiction` (indices 0 and 1) make up `applies`.",
+          "id": "au.corporations-act.s911A.carries-on-business",
+          "interpretation": "\"Financial services business\" and carrying it on \"in this jurisdiction\" are defined elsewhere in the Act (Chapter 7 definitions and its extended meaning of carrying on a business in this jurisdiction), which this module does not pin. Both are input facts.",
+          "kind": "definition-dependency",
+          "provision": "legislation-au:C2004A00818/section/911A(1)",
+          "provision_sha256": "dae4edabde0fd87ee54184d39b45c697a5e6b97d77e62e9c35703468473e3d88",
+          "quote": "a person who carries on a financial services business in this jurisdiction",
+          "sha256": "dae4edabde0fd87ee54184d39b45c697a5e6b97d77e62e9c35703468473e3d88"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.requirement"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsConsequences",
+          "effect": "None on the verdict.",
+          "id": "au.corporations-act.s911A.offence-and-civil-penalty",
+          "interpretation": "The model reports a contravention of s911A(1). Its consequences, an offence (Note 2 to (1), s1311(1)) and a civil penalty provision (s911A(5B)), are not modelled.",
+          "kind": "scope",
+          "provision": "legislation-au:C2004A00818/section/911A(5B)",
+          "provision_sha256": "72ec8f5d4a75ccfe3cf0d48aa03607c7950536852162ddea6f477f7e819b795c",
+          "quote": "A person contravenes this subsection if the person contravenes subsection (1).",
+          "sha256": "72ec8f5d4a75ccfe3cf0d48aa03607c7950536852162ddea6f477f7e819b795c"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.requirement"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsEvidentialBurden",
+          "effect": "None: unknown exemption facts already escalate.",
+          "id": "au.corporations-act.s911A.evidential-burden",
+          "interpretation": "The burden of raising an exemption in proceedings is procedural and outside the model, which needs exemption facts to be known before it says `compliant` anyway (fail closed).",
+          "kind": "scope",
+          "provision": "legislation-au:C2004A00818/section/911A(2)[note:1]",
+          "provision_sha256": "e8157270d808159124ed2ddd0d777e6982145d01f5ef01592a6edec4fd89167d",
+          "quote": "A defendant bears an evidential burden in relation to the matters in this subsection.",
+          "sha256": "e8157270d808159124ed2ddd0d777e6982145d01f5ef01592a6edec4fd89167d"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.licensed",
+            "Lexcore.AU.CorpAct.S911A.violated"
+          ],
+          "alternatives": [
+            {
+              "reading": "Holding any AFS licence meets the requirement.",
+              "rejected_because": "The text requires a licence \"covering the provision of the financial services\"."
+            }
+          ],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsLicenceCoverage",
+          "effect": "`violated` is `licensed` known false.",
+          "id": "au.corporations-act.s911A.licence-covering-service",
+          "interpretation": "The requirement is met for a service only if the licence held covers that service (its authorisations). Whether it does is the input fact `licensed`.",
+          "kind": "ambiguity",
+          "provision": "legislation-au:C2004A00818/section/911A(1)",
+          "provision_sha256": "dae4edabde0fd87ee54184d39b45c697a5e6b97d77e62e9c35703468473e3d88",
+          "quote": "must hold an Australian financial services licence covering the provision of the financial services",
+          "sha256": "dae4edabde0fd87ee54184d39b45c697a5e6b97d77e62e9c35703468473e3d88"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.limit4",
+            "Lexcore.AU.CorpAct.S911A.limitsClear"
+          ],
+          "alternatives": [
+            {
+              "reading": "Model (4) as a separate rule that fires when an excluded service relies on an exemption.",
+              "rejected_because": "(4) does not impose a duty; it says the person \"is not exempt\", so it belongs in the condition of each exemption."
+            }
+          ],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsLimit4",
+          "effect": "`limitsClear` requires `limit4` false; see `limit_blocks_exemption`.",
+          "id": "au.corporations-act.s911A.4-limits",
+          "interpretation": "s911A(4) removes every s911A(2) exemption for the operation of a registered scheme or a traditional trustee company service. Each encoded exemption therefore requires `limit4` known false.",
+          "kind": "carve-out",
+          "provision": "legislation-au:C2004A00818/section/911A(4)",
+          "provision_sha256": "ebf31cca6352a98a3d11da5049a400f5b9b31ba7577e6ed72a491cd7013dd502",
+          "quote": "A person is not exempt under any paragraph of subsection (2) for a financial service they provide if the service is:",
+          "sha256": "ebf31cca6352a98a3d11da5049a400f5b9b31ba7577e6ed72a491cd7013dd502"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.limit4A",
+            "Lexcore.AU.CorpAct.S911A.limitsClear"
+          ],
+          "alternatives": [
+            {
+              "reading": "Split (4A) into \"is a superannuation trustee service\" and, per exemption, \"expressly covers it\".",
+              "rejected_because": "Only (2)(ga) of the paragraphs encoded or grouped here names superannuation trustee services; a per-exemption split would add facts without changing any verdict the model can reach."
+            }
+          ],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsLimit4A",
+          "effect": "`limitsClear` requires `limit4A` false.",
+          "id": "au.corporations-act.s911A.4A-super-trustee",
+          "interpretation": "s911A(4A) is one input fact, `limit4A`: the service is a superannuation trustee service and the exemption relied on does not expressly cover one. Its \"unless\" is folded into that fact; (2)(ga), which expressly covers such a service, is part of `otherExemption`.",
+          "kind": "carve-out",
+          "provision": "legislation-au:C2004A00818/section/911A(4A)",
+          "provision_sha256": "72027597ac665d62a5c03b6efa41a484ede2f65813a598818da10505ec1ef258",
+          "quote": "A person is not exempt under any paragraph of subsection (2) for a superannuation trustee service unless the exemption expressly covers a superannuation trustee service.",
+          "sha256": "72027597ac665d62a5c03b6efa41a484ede2f65813a598818da10505ec1ef258"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.requirement"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsOffenceNote",
+          "effect": "None on the verdict.",
+          "id": "au.corporations-act.s911A.offence-note",
+          "interpretation": "The note points to the general offence provision; the model does not formalise criminal liability.",
+          "kind": "cross-reference",
+          "provision": "legislation-au:C2004A00818/section/911A(1)[note:2]",
+          "provision_sha256": "0e2729cdf6aa2e93880358a32f56c460551c6fdddeeb642eb56997c319981245",
+          "quote": "Failure to comply with this subsection is an offence (see subsection 1311(1)).",
+          "sha256": "0e2729cdf6aa2e93880358a32f56c460551c6fdddeeb642eb56997c319981245"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.otherExemption",
+            "Lexcore.AU.CorpAct.S911A.otherExemptions"
+          ],
+          "alternatives": [
+            {
+              "reading": "Mark them as known but unencoded (`marked`), so the rule could never report a definite violation.",
+              "rejected_because": "That would leave the model unable to report any unlicensed service as a violation; an explicit input keeps it decisive when the answer is known and makes it escalate when it is not."
+            }
+          ],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsOthers",
+          "effect": "Exception `otherExemptions`; with `otherExemption` unknown an unlicensed service escalates.",
+          "id": "au.corporations-act.s911A.2-other-paragraphs",
+          "interpretation": "The remaining paragraphs of s911A(2) ((b) to (f), (ga), (h), (j), and the regulation and ASIC exemptions of (k) and (l)) are one input fact, `otherExemption`. (k) and (l) depend on instruments outside the corpus.",
+          "kind": "cross-reference",
+          "provision": "legislation-au:C2004A00818/section/911A(2)(k)",
+          "provision_sha256": "4f3e6ab56daab82a409d1beb1bd55110363f202d2ef81a791a6c801ee92ee645",
+          "quote": "the provision of the service is covered by an exemption prescribed in regulations made for the purposes of this paragraph;",
+          "sha256": "4f3e6ab56daab82a409d1beb1bd55110363f202d2ef81a791a6c801ee92ee645"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.licensed",
+            "Lexcore.AU.CorpAct.S911A.violated",
+            "Lexcore.AU.CorpAct.S911A.requirement"
+          ],
+          "alternatives": [
+            {
+              "reading": "Evaluate the business as a whole: violation if any service is unlicensed and unexempt.",
+              "rejected_because": "The text exempts \"a financial service they provide\"; a whole-business answer is the conjunction of per-service answers, which a consumer can compute from this model."
+            }
+          ],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsPerService",
+          "effect": "Every fact except `carriesOnBusiness` and `inJurisdiction` is about the one service under evaluation.",
+          "id": "au.corporations-act.s911A.per-service",
+          "interpretation": "The requirement attaches to a business, but the exemptions in s911A(2) and the licence's coverage attach to each financial service. The model evaluates one financial service at a time: is this service covered by the person's licence, or exempt?",
+          "kind": "scope",
+          "provision": "legislation-au:C2004A00818/section/911A(2)",
+          "provision_sha256": "ec13506cfcdd6f761d2e1cf19cc50089df8d0446be8c8925e66b63d23ea8aea8",
+          "quote": "a person is exempt from the requirement to hold an Australian financial services licence for a financial service they provide",
+          "sha256": "ec13506cfcdd6f761d2e1cf19cc50089df8d0446be8c8925e66b63d23ea8aea8"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.relatedBodiesOnly",
+            "Lexcore.AU.CorpAct.S911A.relatedBodiesExemption"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsRelated",
+          "effect": "Exception `relatedBodiesExemption`.",
+          "id": "au.corporations-act.s911A.2-i-related-bodies",
+          "interpretation": "(2)(i) is the input fact `relatedBodiesOnly`; \"related body corporate\" is a defined term of the Act, not pinned here.",
+          "kind": "carve-out",
+          "provision": "legislation-au:C2004A00818/section/911A(2)(i)",
+          "provision_sha256": "60f02f1cce25829463040d2a59b98a8ea4247c1d9b42c1578feb5dccb882a11f",
+          "quote": "the person provides the service only to related bodies corporate of the person;",
+          "sha256": "60f02f1cce25829463040d2a59b98a8ea4247c1d9b42c1578feb5dccb882a11f"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.representative",
+            "Lexcore.AU.CorpAct.S911A.representativeExemption"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsRepresentative",
+          "effect": "Exception `representativeExemption` (with the (4)/(4A) limits).",
+          "id": "au.corporations-act.s911A.2-a-representative",
+          "interpretation": "(2)(a) with its two limbs ((i) the principal holds a covering licence, (ii) the principal is itself exempt under s911A(2)) is one input fact, `representative`. \"Representative\" is a defined term of the Act, not pinned here.",
+          "kind": "carve-out",
+          "provision": "legislation-au:C2004A00818/section/911A(2)(a)",
+          "provision_sha256": "e5b764dc8d2d54daeb32eb7284dfcabc550b8a6f43bef0235f9776479349a342",
+          "quote": "the person provides the service as representative of a second person who carries on a financial services business and who:",
+          "sha256": "e5b764dc8d2d54daeb32eb7284dfcabc550b8a6f43bef0235f9776479349a342"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.requirement"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsSubjectTo",
+          "effect": "Exceptions `representativeExemption`, `apraWholesaleExemption`, `relatedBodiesExemption`, `otherExemptions`.",
+          "id": "au.corporations-act.s911A.subject-to-this-section",
+          "interpretation": "The \"subject to this section\" proviso points to the exemptions of s911A(2) as limited by s911A(3), (4), (4A), (5) and (5A). They are modelled as exceptions of the one rule, each conditioned on the limits of (4) and (4A).",
+          "kind": "carve-out",
+          "provision": "legislation-au:C2004A00818/section/911A(1)",
+          "provision_sha256": "dae4edabde0fd87ee54184d39b45c697a5e6b97d77e62e9c35703468473e3d88",
+          "quote": "Subject to this section",
+          "sha256": "dae4edabde0fd87ee54184d39b45c697a5e6b97d77e62e9c35703468473e3d88"
+        },
+        {
+          "affects": [
+            "Lexcore.AU.CorpAct.S911A.wholesaleOnly"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.AU.CorpAct.S911A.obsWholesale",
+          "effect": "Fact `wholesaleOnly` (index 6).",
+          "id": "au.corporations-act.s911A.wholesale-client",
+          "interpretation": "\"Wholesale client\" is defined by the Act (as the complement of \"retail client\"), which this module does not pin. Whether every client of the service is a wholesale client is the input fact `wholesaleOnly`.",
+          "kind": "definition-dependency",
+          "provision": "legislation-au:C2004A00818/section/911A(2)(g)(iii)",
+          "provision_sha256": "a801088fb160d679316117df977fa6c2a9d5af000388abd5c091a16d79b3aa47",
+          "quote": "the service is provided only to wholesale clients;",
+          "sha256": "a801088fb160d679316117df977fa6c2a9d5af000388abd5c091a16d79b3aa47"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
           "decl": "Lexcore.CA.BankAct.S413.citations",
           "id": "justice-ca:eng/acts/B-1.01/section/413(1)",
           "provision_sha256": "fec017f6806dbc75bac38675db429eb491b7dde935d690eee7a0a40b212a62a7",
