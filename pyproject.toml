@@ -1,0 +1,57 @@
+[project]
+name = "lexcore"
+version = "0.1.0"
+description = "Financial regulation pinned to verbatim source text, formalised in Lean 4 with written observations"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Dipankar Sarkar", email = "me@dipankar.name" }]
+keywords = ["regulation", "lean4", "formal-verification", "legal-text", "compliance", "corpus"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Legal Industry",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = ["pydantic>=2"]
+
+[project.optional-dependencies]
+# `lexcore fetch` and the ingest connectors: HTTP and XML parsing.
+fetch = ["httpx>=0.27", "lxml>=5"]
+
+[project.scripts]
+lexcore = "lexcore.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lexcore"]
+
+# The corpus ships inside the wheel under lexcore/_corpus (found by lexcore.corpus.default_corpus_dir).
+[tool.hatch.build.targets.wheel.force-include]
+"corpus" = "lexcore/_corpus"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+extend-exclude = ["register"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
