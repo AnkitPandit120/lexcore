@@ -6,10 +6,13 @@ import Lexcore.Corpus.Ecfr.CFR17_230_506
 import Lexcore.Corpus.Ecfr.CFR17_240_15c3_5
 import Lexcore.Corpus.Ecfr.CFR17_240_15l_1
 import Lexcore.Corpus.Ecfr.CFR17_240_17a_14
+import Lexcore.Corpus.Ecfr.CFR17_275_204_5
 import Lexcore.Corpus.Ecfr.CFR17_275_206_4_1
 import Lexcore.Corpus.Eurlex.Celex32023R1114
 import Lexcore.Corpus.LegislationUK.Ukpga_2000_8_s21
 import Lexcore.Corpus.LegislationUK.Uksi_2005_1529
+import Lexcore.Corpus.Uscode.USC15_77e
+import Lexcore.Corpus.Uscode.USC15_77q
 
 /-!
 # The pinned corpus as Lean data
@@ -32,10 +35,13 @@ def all : List Provision :=
   Lexcore.Corpus.Ecfr.CFR17_240_15c3_5.all ++
   Lexcore.Corpus.Ecfr.CFR17_240_15l_1.all ++
   Lexcore.Corpus.Ecfr.CFR17_240_17a_14.all ++
+  Lexcore.Corpus.Ecfr.CFR17_275_204_5.all ++
   Lexcore.Corpus.Ecfr.CFR17_275_206_4_1.all ++
   Lexcore.Corpus.Eurlex.Celex32023R1114.all ++
   Lexcore.Corpus.LegislationUK.Ukpga_2000_8_s21.all ++
   Lexcore.Corpus.LegislationUK.Uksi_2005_1529.all ++
+  Lexcore.Corpus.Uscode.USC15_77e.all ++
+  Lexcore.Corpus.Uscode.USC15_77q.all ++
   []
 
 end Lexcore.Corpus

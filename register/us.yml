@@ -38,7 +38,7 @@ instruments:
     machine_readable: true
     formalisation_value: high
     verified: opened
-    notes: "s.5 registration requirement, s.4 exemptions (4(a)(2) private placements, 4(a)(7) resales). Basis of Esploro's SEC offerings rule pack."
+    notes: "s.5 registration requirement, s.4 exemptions (4(a)(2) private placements, 4(a)(7) resales). Basis of Esploro's SEC offerings rule pack. In the corpus: 15 U.S.C. 77e (s.5) and 77q (s.17), from the GovInfo US Code (2024 edition) via the uscode connector."
   - id: us-regd
     title: "Regulation D - Rules 501-508 (17 CFR 230.501-230.508)"
     domain: [securities, consumer]

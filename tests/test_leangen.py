@@ -37,6 +37,9 @@ def test_known_names():
     e, n = name("ecfr/17-CFR-230.144.jsonl")
     assert leangen.module_path(e["source"], e["doc"])[0] == "Lexcore.Corpus.Ecfr.CFR17_230_144"
     assert n["ecfr:17-CFR-230.144(d)(1)(ii)"] == "s230_144_d_1_ii"
+    e, n = name("uscode/15-USC-77q.jsonl")
+    assert leangen.module_path(e["source"], e["doc"])[0] == "Lexcore.Corpus.Uscode.USC15_77q"
+    assert n["uscode:15-USC-77q(b)"] == "s77q_b"
     e, n = name("eurlex/32023R1114.jsonl")
     assert n["eurlex:32023R1114:art63(5)(a)"] == "art63_5_a"
 
