@@ -38,6 +38,9 @@ indices), so a consumer can prove its own encoding equal to this one.
   `compliant` in the (b)(1) model `Rule144`, on the facts `toB1` translates.
 * `b1_available_clears`: when the (b)(1) model finds the harbour available, the (c), (d) and (i)
   rules here do not fire.
+* `non_affiliate_clears_e_f_h`, `debt_clears_manner`, `form144_thresholds` and
+  `volume_equity_limit`: conditions (e), (f) and (h) bind affiliates only, (f) does not apply to
+  debt securities, and the Form 144 thresholds are exclusive to the unit and the cent.
 * `compliant_stable`, `nothing_known_escalates`, worked examples, and the provenance theorems
   `citations_pinned`, `rules_cite_only_pinned`, `observations_ok`.
 
@@ -723,5 +726,41 @@ theorem exAffiliateOk_available : pack.verdict exAffiliateOk = .compliant := by 
 theorem exAffiliateNoForm144_unavailable : pack.verdict exAffiliateNoForm144 = .violation := by
   decide
 theorem exEstateShell_unavailable : pack.verdict exEstateShell = .violation := by decide
+
+/-! ## Conditions (e), (f) and (h) on their own (issue #4) -/
+
+/-- **(e), (f) and (h) bind affiliates only.** For a seller known not to be an affiliate, the
+volume, manner-of-sale and Form 144 rules never fire, whatever else is unknown. -/
+theorem non_affiliate_clears_e_f_h (ρ : Env) (h : ρ.bool sellerAffiliate = some false) :
+    volume.fires ρ = .no ∧ manner.fires ρ = .no ∧ form144.fires ρ = .no := by
+  have ha : eval ρ (holds sellerAffiliate) = .no := eval_bool_no.2 h
+  refine ⟨?_, ?_, ?_⟩ <;>
+    simp only [Rule.fires, volume, manner, form144, ha, no_and]
+
+/-- **(f)(3)(ii): no manner-of-sale condition for debt securities.** -/
+theorem debt_clears_manner (ρ : Env) (h : ρ.bool securitiesDebt = some true) :
+    manner.fires ρ = .no := by
+  have hx : anyExc ρ manner.exceptions = .yes := by
+    rw [anyExc_eq_yes_iff]
+    exact ⟨f3iiDebt, by simp [manner], by
+      simp only [f3iiDebt, Exception.value, holds, eval, atom, h]; rfl⟩
+  simp only [Rule.fires, hx, not_yes, and_no]
+
+/-- An affiliate's sale of `units` units for `cents` US cents in three months, no Form 144 filed,
+nothing else known. -/
+def exNoForm144 (units cents : Int) : Env :=
+  Env.ofLists [(1, true), (18, false)] [] [(16, units), (17, cents)]
+
+/-- **(h): the thresholds are exclusive.** Exactly 5,000 units and USD 50,000 need no Form 144;
+one more unit, or one more cent, does. -/
+theorem form144_thresholds :
+    form144.fires (exNoForm144 5000 5000000) = .no ∧
+    form144.fires (exNoForm144 5001 5000000) = .yes ∧
+    form144.fires (exNoForm144 5000 5000001) = .yes := by decide
+
+/-- **(e): the debt and equity limits are separate.** An affiliate's equity sale that exceeds
+the (e)(1) limit fires the volume rule even if the (e)(2) debt limit is unknown. -/
+theorem volume_equity_limit :
+    volume.fires (Env.ofLists [(1, true), (3, false), (11, true)] [] []) = .yes := by decide
 
 end Lexcore.US.CFR17.Rule144Conditions
