@@ -1,0 +1,67 @@
+name: Source drift
+
+# Weekly: re-fetch every corpus document from its primary source, re-hash it, and compare with
+# the pinned corpus. One issue per drifted document (label source-drift); documents a source
+# refused (HTTP 403/429, bot challenge, robots.txt) go into one "check by hand" issue (label
+# source-check). Nothing is ever re-pinned here: re-pinning is a reviewed pull request.
+
+on:
+  schedule:
+    - cron: "23 5 * * 1"   # Mondays 05:23 UTC
+  workflow_dispatch:
+    inputs:
+      docs:
+        description: "Comma-separated documents (corpus path or stem); empty = all"
+        required: false
+        default: ""
+      dry_run:
+        description: "Print the issues instead of opening them"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: source-drift
+  cancel-in-progress: false
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      - name: Install (fetch extra)
+        run: uv sync --locked --extra fetch
+      - name: Fetch from the primary sources and compare
+        env:
+          DOCS: ${{ inputs.docs }}
+        run: |
+          set +e
+          if [ -n "$DOCS" ]; then
+            IFS=, read -ra targets <<< "$DOCS"
+          else
+            targets=(--all)
+          fi
+          uv run lexcore fetch "${targets[@]}" --json drift.json
+          code=$?
+          echo "lexcore fetch exited $code (0 no drift, 1 drift or error, 3 check by hand)"
+          test -s drift.json
+      - name: Open or update issues
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: uv run python scripts/drift_issues.py drift.json --repo "$GITHUB_REPOSITORY" --run-url "$RUN_URL" $DRY_RUN
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: drift-report
+          path: drift.json
+          if-no-files-found: ignore

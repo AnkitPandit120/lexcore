@@ -1,0 +1,167 @@
+# lexcore
+
+lexcore is a library of financial regulation that people and tools can build on. Every provision
+is pinned to its verbatim source text and the sha256 of that text. Formalisations in Lean 4 say
+what the provisions mean, record each interpretive choice as a written **observation**, and come
+with proofs.
+
+It has two halves:
+
+- **The corpus** (`corpus/`): verbatim provisions from primary sources, one JSONL file per
+  document. Each document records its source licence and attribution in `corpus/MANIFEST.json`.
+  The Python package `lexcore` reads, verifies and re-fetches it.
+- **The Lean package** `Lexcore`: three-valued (strong Kleene) conditions, defeasible rules with
+  exceptions, and pack verdicts, with their generic theorems (`Lexcore/Core.lean`,
+  `Theorems.lean`, `Lits.lean`, `Audit.lean`). It also holds provisions as Lean data
+  (`Provision.lean`, plus the generated `Lexcore/Corpus/`), observations (`Observation.lean`), and
+  the formalisations (`Lexcore/<jurisdiction>/<instrument>/<section>.lean`).
+
+The corpus covers the UK (FSMA 2000 s21 and the Financial Promotion Order 2005), the EU (MiCA,
+Regulation (EU) 2023/1114) and the US (17 CFR: Rule 144, Regulation D, Rule 15c3-5, Regulation
+Best Interest and others). The aim is to cover as many G20 economies as possible. The worked
+formalisation is [`Lexcore/UK/FSMA/S21.lean`](Lexcore/UK/FSMA/S21.lean).
+
+> **Not legal advice.** A formalisation is a reading of legal text. Its observations record the
+> choices behind that reading. No module has had legal review unless it says so.
+
+## Guarantees
+
+| guarantee | how it is enforced |
+|---|---|
+| Corpus texts are verbatim and unchanged | `lexcore verify` re-hashes every provision (sha256 of the whitespace-normalised UTF-8 text) and every manifest entry (CI) |
+| Licences are respected | each document records `licence`, `attribution` and `store_text`; text whose licence does not allow redistribution is never committed (`verify` fails if it is) |
+| A formalisation cites only pinned provisions | each module pins its citations with literal hashes, and `decide` proves them equal to the generated corpus; re-pinning the corpus breaks `lake build` until the module is reviewed (CI tests this) |
+| Observations quote the law, not a paraphrase | `lexcore registry --check` checks that every quote appears verbatim in its provision and that every observation hash matches (CI) |
+| Proofs are proofs | no `sorry`, `admit`, `native_decide` or extra axioms. `scripts/AuditAxioms.lean` checks that every theorem depends only on `propext`, `Classical.choice` and `Quot.sound` (CI) |
+| Fail-closed semantics | unknown facts are `unknown`, never a default. The generic theorems prove that learning facts never changes a definite verdict, and that `compliant` needs a definite basis |
+| Generated files are current | `lexcore gen-lean --check` and the registry export are re-run in CI and must match the committed files |
+
+## Quick start
+
+```sh
+uv sync --all-extras
+uv run lexcore verify                       # re-hash the corpus against the manifest
+uv run lexcore list                         # documents, versions, last source check, licences
+uv run lexcore show "legislation-uk:ukpga/2000/8/section/21(3)"
+uv run lexcore observations Lexcore.UK      # the written observations
+lake build                                  # Lean (toolchain in lean-toolchain; no mathlib)
+```
+
+`lexcore guide --json` prints the CLI contract for coding agents; see [AGENTS.md](AGENTS.md).
+
+## How to cite a provision
+
+Every corpus provision is a generated Lean definition. Its name comes from the provision's place
+in its document. `lexcore show <id>` prints it:
+
+```
+legislation-uk:ukpga/2000/8/section/21(2)(a)
+  -> Lexcore.Corpus.LegislationUK.Ukpga_2000_8_s21.s21_2_a
+```
+
+A formalisation imports the document module, pins each provision it relies on with the hash it
+read, and proves the pins:
+
+```lean
+import Lexcore.Observation
+import Lexcore.Corpus.LegislationUK.Ukpga_2000_8_s21
+
+open Lexcore Lexcore.Corpus.LegislationUK
+
+@[citations] def citations : List Pin := [
+  pin Ukpga_2000_8_s21.s21_2_a "426264ec69d83d46beb753772101a1805af1de11dbb19670dc45ca009daf4f94"]
+
+theorem citations_pinned : allPinned citations = true := by decide
+```
+
+If the source text changes and the corpus is re-pinned, the generated hash changes, this `decide`
+fails, and the library does not build until someone reviews the formalisation against the new
+text.
+
+From Python:
+
+```python
+from lexcore import Corpus, default_corpus_dir, text_sha256
+from lexcore.registry import load_corpus
+
+c = load_corpus(default_corpus_dir())
+p = c.get("legislation-uk:ukpga/2000/8/section/21(3)")
+assert text_sha256(p.text) == p.sha256
+```
+
+## How to read an observation
+
+An observation sits next to the code it explains. It records one interpretive choice:
+
+```lean
+@[observation] def obsTerritorial : Observation where
+  id := "uk.fsma.s21.territorial-limit"
+  kind := .scope
+  provision := Ukpga_2000_8_s21.s21_3
+  sha256 := "e45adcda6376975cbae854827e6b22a0449691a6b7b778be3aef63f28bd212d2"
+  quote := "In the case of a communication originating outside the United Kingdom, subsection (1) applies only if the communication is capable of having an effect in the United Kingdom."
+  interpretation := "s21(3) limits when s21(1) applies ... It is part of `applies`, not an exception."
+  alternatives := [{ reading := "Model s21(3) as an exemption ...", rejectedBecause := "The text says s21(1) \"applies only if\" ..." }]
+  effect := "`applies` requires: not `originatesOutsideUK`, or `capableOfEffectInUK`."
+  affects := [``originatesOutsideUK, ``capableOfEffectInUK, ``applies]
+```
+
+Read it in this order:
+
+1. **kind**: what sort of choice it is. One of `ambiguity`, `carve-out`, `cross-reference`,
+   `definition-dependency`, `discretion`, `temporal`, `scope` or `translation`.
+2. **quote** and **provision**: the exact words the choice rests on, and where they are. The hash
+   says which version of the text was read.
+3. **interpretation**: the reading the model adopts.
+4. **alternatives**: the other readings that were considered, and why each was rejected.
+5. **effect** and **affects**: what the choice changes in the model, and which Lean definitions it
+   shapes.
+
+To print them, use `#observations Lexcore.UK.FSMA.S21` in Lean, or
+`lexcore observations Lexcore.UK.FSMA.S21` without a Lean toolchain (this reads the committed
+`index/registry.json`). [FORMALISATION.md](FORMALISATION.md) says when an observation is required.
+
+## Keeping the corpus up to date
+
+Every manifest document carries two dates. `as_of` is the version date of the text at its source.
+`checked_at` is the last date the pinned text was confirmed identical to the source.
+
+- **Weekly drift check.** `.github/workflows/drift.yml` runs every Monday, and can also be started
+  by hand. It runs `lexcore fetch` for every document, re-hashes the text and compares it with the
+  pinned hashes. Each document that changed gets one issue labelled `source-drift`. The issue
+  lists the changed provisions with a short text diff, and the Lean modules and observations that
+  cite them. A source that refuses the check (HTTP 403 or 429, a bot challenge, robots.txt) is
+  not counted as drift. It goes into one `source-check` issue, to be checked by hand. The job uses
+  only the workflow's `GITHUB_TOKEN`, with `issues: write`. It is rate-limited, retries with
+  back-off, and respects robots.txt.
+- **Nothing is re-pinned automatically.** To re-pin, re-ingest the document
+  (`python -m lexcore.ingest <source> <doc>`) in a pull request. Review the diff, update every
+  formalisation and observation that cites a changed provision (the build fails until you do),
+  and get the pull request reviewed.
+- **Recording checks.** `lexcore fetch --all --record` writes today's date into `checked_at` for
+  every document found unchanged. Maintainers commit that at least monthly.
+  `lexcore list --stale --days 30` lists documents not confirmed within 30 days.
+
+## Layout
+
+```
+corpus/                     verbatim provisions (JSONL) and MANIFEST.json (schema lexcore-corpus-manifest/1)
+src/lexcore/                Python: corpus model, hashing, verify, drift, Lean generator, CLI
+src/lexcore/ingest/         source connectors (legislation.gov.uk, EUR-Lex, eCFR, ...), segmenter,
+                            carve-out marker detector, polite HTTP fetcher
+Lexcore/Core.lean ...       semantics: Core, Theorems, Lits, Audit (generic proofs)
+Lexcore/Provision.lean      provisions as Lean data; pins
+Lexcore/Observation.lean    observations, @[observation], @[citations], #observations
+Lexcore/Corpus/             GENERATED from the manifest (lexcore gen-lean)
+Lexcore/UK/FSMA/S21.lean    worked formalisation
+index/registry.json         GENERATED citations and observations per module (lexcore registry --export)
+scripts/                    registry export, axiom audit, drift issue script
+SEMANTICS.md                corpus format and rule semantics (the contract)
+FORMALISATION.md            style guide for formalisations
+```
+
+## Licence
+
+The code is licensed under Apache-2.0 (see [LICENSE](LICENSE)). The corpus texts are not: each
+keeps its source licence, which is recorded per document in `corpus/MANIFEST.json`. See
+[NOTICE](NOTICE).

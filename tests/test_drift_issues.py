@@ -1,0 +1,52 @@
+"""The drift workflow's issue script, in dry-run mode (no GitHub calls)."""
+
+import importlib.util
+import json
+
+from lexcore import drift
+
+from .conftest import REPO
+from .test_drift import amended, entry
+
+spec = importlib.util.spec_from_file_location("drift_issues", REPO / "scripts/drift_issues.py")
+drift_issues = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(drift_issues)
+
+
+def test_dry_run_reports_drift_and_check_by_hand(tmp_path, capsys, monkeypatch):
+    monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
+    pinned, fresh = amended()
+    d = drift.compare(entry(), pinned, fresh)
+    blocked = drift.DocDrift(
+        "eurlex/32023R1114.jsonl", "eurlex", "32023R1114", "check_by_hand", "HTTP 429 for x"
+    )
+    ok = drift.DocDrift("ecfr/17-CFR-230.144.jsonl", "ecfr", "17 CFR 230.144", "unchanged")
+    f = tmp_path / "drift.json"
+    f.write_text(json.dumps([x.as_dict() for x in (d, blocked, ok)]))
+
+    def no_gh(*a, **k):
+        raise AssertionError("dry run must not call gh")
+
+    monkeypatch.setattr(drift_issues, "gh", no_gh)
+    assert drift_issues.main([str(f), "--dry-run"]) == 0
+    out = capsys.readouterr().out
+    assert "would open or update an issue labelled source-drift" in out
+    assert "would open or update an issue labelled source-check" in out
+    assert "uk.fsma.s21.territorial-limit" in out  # the observation resting on s21(3)
+    assert "not** evidence of drift" in out and "HTTP 429" in out
+    assert "| `ecfr/17-CFR-230.144.jsonl` | unchanged |" in out
+
+
+def test_upsert_updates_the_existing_issue(monkeypatch):
+    calls = []
+
+    def fake_gh(*args, input=None):
+        calls.append(args)
+        if args[:2] == ("issue", "list"):
+            return json.dumps([{"number": 7, "title": "t", "body": "x <!-- m --> y"}])
+        return ""
+
+    monkeypatch.setattr(drift_issues, "gh", fake_gh)
+    msg = drift_issues.upsert("o/r", "source-drift", "<!-- m -->", "T", "B", dry=False)
+    assert msg.startswith("updated #7")
+    assert not any(c[:2] == ("issue", "create") for c in calls)
