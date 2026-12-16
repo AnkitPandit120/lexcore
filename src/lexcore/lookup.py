@@ -28,6 +28,7 @@ SOURCE_JURISDICTION = {
     "eurlex": "eu",
     "ecfr": "us",
     "uscode": "us",
+    "justice-ca": "ca",
 }
 # Lean module segment (``Lexcore.<X>.…``) -> register code. Others are lower-cased.
 MODULE_JURISDICTION = {"UK": "gb", "INTL": "intl"}
@@ -208,10 +209,16 @@ class Lookup:
     def jurisdiction_of_source(self, source: str, url: str | None = None) -> str | None:
         if source in SOURCE_JURISDICTION:
             return SOURCE_JURISDICTION[source]
-        host = urlparse(url or "").hostname or ""
-        for code, info in self.register().items():
-            if host and any(host == h or host.endswith("." + h) for h in info["hosts"]):
-                return code
+        host = _site(url or "")
+        if not host:
+            return None
+        # The law portal first (EU-member files also list EUR-Lex), then any URL in the file;
+        # exact host or subdomain first, then the same registered domain (elaws. vs laws.).
+        for same in (_same_or_sub, _same_base):
+            for field in ("portal", "hosts"):
+                for code, info in self.register().items():
+                    if any(same(host, h) for h in info[field]):
+                        return code
         return None
 
     def register(self) -> dict[str, dict]:
@@ -222,15 +229,15 @@ class Lookup:
             for f in sorted((self.root / "register").glob("*.yml")):
                 text = f.read_text(encoding="utf-8")
                 code = _field(text, "code") or f.stem
-                hosts = {
-                    (urlparse(u).hostname or "").removeprefix("www.")
-                    for u in re.findall(r"https?://[^\s\"'),]+", text)
-                }
+                hosts = {_site(u) for u in re.findall(r"https?://[^\s\"'),]+", text)}
+                block = re.search(r"^law_portal:\n((?:[ ].*\n?)+)", text, flags=re.M)
+                portal = re.findall(r"https?://[^\s\"'),]+", block.group(1)) if block else []
                 out[code] = {
                     "name": _field(text, "jurisdiction") or code,
                     "priority": _field(text, "priority"),
                     "instruments": len(re.findall(r"^  - id:", text, flags=re.M)),
                     "hosts": sorted(h for h in hosts if h),
+                    "portal": sorted({h for h in map(_site, portal) if h}),
                 }
             self._register = out
         return self._register
@@ -323,6 +330,31 @@ class Lookup:
 def _within(pid: str, ancestor: str) -> bool:
     """``pid`` is ``ancestor`` or one of its sub-provisions (``21(2)(a)`` within ``21(2)``)."""
     return pid == ancestor or (pid.startswith(ancestor) and pid[len(ancestor)] in "(/.-#")
+
+
+def _site(url: str) -> str:
+    """The part of a URL that identifies a publisher: its host without ``www.``, or
+    ``github.com/<org>/<repo>`` for files served from GitHub (raw or not)."""
+    u = urlparse(url)
+    host = (u.hostname or "").removeprefix("www.")
+    if host in ("github.com", "raw.githubusercontent.com"):
+        parts = [x for x in u.path.split("/") if x][:2]
+        return "github.com/" + "/".join(parts) if len(parts) == 2 else ""
+    return host
+
+
+def _same_or_sub(host: str, h: str) -> bool:
+    return host == h or host.endswith("." + h)
+
+
+def _same_base(host: str, h: str) -> bool:
+    """Same last three labels (``e-gov.go.jp``), or last two for short hosts (``sec.gov``)."""
+
+    def base(x: str) -> str:
+        labels = x.split("/")[0].split(".")
+        return ".".join(labels[-3:] if len(labels) > 2 and len(labels[-1]) == 2 else labels[-2:])
+
+    return "/" not in host and "/" not in h and base(host) == base(h)
 
 
 def _relation(pid: str, obs_provision: str) -> str | None:
