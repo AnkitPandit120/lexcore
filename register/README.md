@@ -102,7 +102,7 @@ The order is set by three tests, in this order:
 | Hong Kong | DATA.GOV.HK terms: free reproduction and distribution, commercial included (opened) | HKLM XML bulk ZIPs on DATA.GOV.HK; six ordinances opened inside them | Authoritative (bilingual, equally authentic) | **Phase 2, first** |
 | Canada | OGL-Canada on `justicecanada/laws-lois-xml` (opened) | Official XML on GitHub, updated 2026-12-11; all federal files below confirmed | Authoritative (EN/FR equally) | **Phase 2** |
 | Australia | CC BY 4.0 for the Federal Register, APRA and ASIC (opened) | OData API for metadata (opened); text as HTML/DOCX/PDF (no XML text found) | Authoritative | **Phase 2** |
-| Japan | Copyright Act Art. 13, plus e-Gov terms (terms page not readable by our fetcher) | e-Gov API v2, JSON/XML, no key; all law IDs opened | Unofficial (MOJ JLT, not authoritative) | **Phase 2** |
+| Japan | Copyright Act Art. 13, plus e-Gov terms: PDL1.0, CC BY 4.0-compatible (read) | e-Gov API v2, JSON/XML, no key; all law IDs opened; connector `egov` | Unofficial (MOJ JLT, not authoritative) | **Phase 2** |
 | South Korea | Copyright Act Art. 7, plus MOLEG free-use statement incl. commercial (opened) | Open API; it needs registration of the server IP and domain (tested) | Unofficial (KLRI, reference only) | **Phase 2** |
 | Germany | UrhG s.5 (statutory); portal permits download | Per-law XML and a daily `gii-toc.xml` (opened) | Partial unofficial (BDSG yes; KWG/WpHG only via BaFin) | **Phase 2 (added)** |
 | France | Licence Ouverte for LEGI (data.gouv.fr API: licence `fr-lo`) | LEGI XML dumps; PISTE API (OAuth); legifrance.gouv.fr returns 403 to scripts | Minimal, not authoritative | **Phase 2 (added), last** |
@@ -141,7 +141,7 @@ These findings decide `store_text` for every document. The rule in [AGENTS.md](.
 | South Korea | MOLEG copyright page: free use including commercial; plus Copyright Act Art. 7 | opened |
 | Singapore | SSO Terms clause 13: conditional, **revocable**, extraction 03:00 to 07:00 SGT only | opened |
 | United States | 17 U.S.C. 105 (public domain) | statutory |
-| Japan | Copyright Act Art. 13 plus e-Gov terms (attribution) | statutory; terms page not readable by our fetcher |
+| Japan | Copyright Act Art. 13 plus e-Gov terms: PDL1.0 (source statement; CC BY 4.0-compatible) | statutory; terms read from the page's script bundle |
 
 **2. Storage allowed by a statutory exclusion of official texts from copyright (no portal licence needed, but quote the
 provision in the corpus `licence` field):** Germany (UrhG s.5), Brazil (Lei 9.610 art. 8 IV, opened), Türkiye (Law
