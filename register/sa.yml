@@ -1,0 +1,127 @@
+jurisdiction: Saudi Arabia
+code: sa
+g20: true
+regulators:
+  - {name: "Saudi Central Bank (SAMA)", url: "https://www.sama.gov.sa/"}
+  - {name: "Capital Market Authority (CMA)", url: "https://cma.gov.sa/"}
+  - {name: "Saudi Data and AI Authority (SDAIA)", url: "https://sdaia.gov.sa/"}
+  - {name: "Saudi Arabia Financial Intelligence Unit (SAFIU)", url: "https://www.safiu.gov.sa/"}
+official_language: ar
+law_portal:
+  name: "Bureau of Experts at the Council of Ministers - Laws and Regulations (laws.boe.gov.sa)"
+  url: "https://laws.boe.gov.sa/"
+  api: false
+  api_url: null
+  formats: [html, pdf]
+text_licence:
+  summary: "No reuse licence found for BOE, SAMA Rulebook or CMA texts. Whether the Copyright Law excludes laws and regulations from protection has not been checked by us. Unclear."
+  url: "https://laws.boe.gov.sa/"
+  verbatim_storage_ok: "unclear"
+  notes: >-
+    laws.boe.gov.sa and cma.gov.sa did not answer our scripted requests (2026-12); sama.gov.sa and rulebook.sama.gov.sa did.
+    Hash-only until the Copyright Law's treatment of official texts and the portals' terms are confirmed. The Umm al-Qura
+    gazette is authoritative.
+official_english:
+  available: "partial"
+  authoritative: false
+  url: "https://laws.boe.gov.sa/"
+  licence: "unclear"
+  note: "BOE, SAMA, CMA and SDAIA publish English translations of many instruments; Arabic is authoritative and translations are typically stated to be for reference."
+instruments:
+  - id: sa-cml
+    title: "Capital Market Law (Royal Decree No. M/30 dated 2/6/1424H)"
+    domain: [securities, consumer]
+    issuer: Council of Ministers / CMA
+    type: statute
+    binding: true
+    url: "https://cma.gov.sa/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Framework statute; detail in CMA Rules on the Offer of Securities and Continuing Obligations (private placement categories, exempt offers) - high formalisation value, to add."
+  - id: sa-pdpl
+    title: "Personal Data Protection Law (Royal Decree No. M/19 dated 9/2/1443H, amended by Royal Decree No. M/148 dated 5/9/1444H)"
+    domain: [data, ai]
+    issuer: Council of Ministers / SDAIA
+    type: statute
+    binding: true
+    url: "https://sdaia.gov.sa/en/SDAIA/about/Documents/PersonalDataProtectionLaw.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "In force 14 September 2023 with one-year grace period. Implementing Regulations and Transfer Regulations; credit data and automated processing provisions to check."
+  - id: sa-aml-law
+    title: "Anti-Money Laundering Law (Royal Decree No. M/20 dated 5/2/1439H)"
+    domain: [aml]
+    issuer: Council of Ministers / SAFIU
+    type: statute
+    binding: true
+    url: "https://laws.boe.gov.sa/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Decree reference from memory - confirm on BOE. SAMA AML/CTF Rules give CDD detail."
+  - id: sa-sama-csf
+    title: "SAMA Cyber Security Framework"
+    domain: [resilience, outsourcing]
+    issuer: SAMA
+    type: guidance
+    binding: true
+    url: "https://rulebook.sama.gov.sa/en"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Maturity-level based; SAMA Rulebook home opened, direct section to pin. Check whether superseded by newer SAMA frameworks."
+  - id: sa-sama-outsourcing
+    title: "SAMA Rules on Outsourcing (banks)"
+    domain: [outsourcing]
+    issuer: SAMA
+    type: regulation
+    binding: true
+    url: "https://rulebook.sama.gov.sa/en"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Material outsourcing non-objection, offshore outsourcing conditions. Version and rulebook section to pin."
+  - id: sa-sama-consumer
+    title: "SAMA Financial Consumer Protection Principles and Rules"
+    domain: [consumer]
+    issuer: SAMA
+    type: regulation
+    binding: true
+    url: "https://rulebook.sama.gov.sa/en"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Disclosure, advertising, fair treatment. Section to pin."
+  - id: sa-sama-governance
+    title: "SAMA Key Principles of Governance in Financial Institutions"
+    domain: [accountability]
+    issuer: SAMA
+    type: guidance
+    binding: true
+    url: "https://rulebook.sama.gov.sa/en"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: unverified
+    notes: "Board and senior management responsibilities; fit and proper requirements. No SM&CR-style regime."
+  - id: sa-sdaia-ai-ethics
+    title: "SDAIA AI Ethics Principles"
+    domain: [ai]
+    issuer: SDAIA
+    type: guidance
+    binding: false
+    url: "https://sdaia.gov.sa/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: unverified
+    notes: "Soft law; version/date to confirm. No crypto-asset licensing framework identified - SAMA and CMA have issued public warnings."
+priority: 3

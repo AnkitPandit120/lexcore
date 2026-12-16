@@ -1,0 +1,129 @@
+jurisdiction: United Arab Emirates
+code: ae
+g20: false
+regulators:
+  - {name: "Central Bank of the UAE (CBUAE)", url: "https://www.centralbank.ae/"}
+  - {name: "Securities and Commodities Authority (SCA)", url: "https://www.sca.gov.ae/"}
+  - {name: "Virtual Assets Regulatory Authority (VARA, Dubai)", url: "https://www.vara.ae/"}
+  - {name: "Dubai Financial Services Authority (DIFC)", url: "https://www.dfsa.ae/"}
+  - {name: "Financial Services Regulatory Authority (ADGM)", url: "https://www.adgm.com/"}
+  - {name: "UAE Data Office", url: "https://u.ae/"}
+official_language: ar
+law_portal:
+  name: "UAE Legislation (uaelegislation.gov.ae); CBUAE Rulebook"
+  url: "https://uaelegislation.gov.ae/"
+  api: false
+  api_url: null
+  formats: [html, pdf]
+text_licence:
+  summary: "No reuse licence found for uaelegislation.gov.ae or the CBUAE Rulebook. Whether Federal copyright law excludes legislation has not been checked by us. Unclear."
+  url: "https://uaelegislation.gov.ae/"
+  verbatim_storage_ok: "unclear"
+  notes: >-
+    uaelegislation.gov.ae returned a Cloudflare challenge (HTTP 403) to scripted clients; rulebook.centralbank.ae answered.
+    Free zones (DIFC, ADGM) have their own common-law based legislation and rulebooks with separate terms (ADGM and DFSA
+    rulebooks are English-language and may have clearer reuse terms - check). Hash-only until terms are found.
+official_english:
+  available: "yes"
+  authoritative: false
+  url: "https://rulebook.centralbank.ae/"
+  licence: "unclear"
+  note: "Federal laws are published in Arabic (authoritative) with English versions. In DIFC and ADGM, English is the language of the law and authoritative."
+instruments:
+  - id: ae-fdl-6-2025
+    title: "Federal Decree-Law No. (6) of 2025 Regarding the Central Bank, Regulation of Financial Institutions and Activities, and Insurance Business"
+    domain: [outsourcing, consumer, crypto, accountability]
+    issuer: UAE President / CBUAE
+    type: statute
+    binding: true
+    url: "https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-6-2025-regarding-central-bank-regulation-financial-institutions-and"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Replaces Decree-Law 14/2018; in force 16 September 2025 (per Rulebook). Art. 62 brings licensed financial activities through emerging technologies (incl. DeFi, VA payment tokens) under CBUAE licensing. Also on uaelegislation.gov.ae (legislations/3284)."
+  - id: ae-capital-market-fdl-2025
+    title: "Federal Decree-Law of 2025 Regarding the Regulation of Capital Market (number to confirm)"
+    domain: [securities, crypto]
+    issuer: UAE President / SCA
+    type: statute
+    binding: true
+    url: "https://uaelegislation.gov.ae/en/legislations/4002/download"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Art. 39: SCA regulates virtual asset trading; assets must be admitted by a licensed VA platform and registered with SCA, including in free zones (per search excerpt - verify)."
+  - id: ae-aml-fdl-2025
+    title: "Federal Decree-Law of 2025 Regarding Anti-Money Laundering, and Combating the Financing of Terrorism and Proliferation Financing (number to confirm)"
+    domain: [aml, crypto]
+    issuer: UAE President
+    type: statute
+    binding: true
+    url: "https://uaelegislation.gov.ae/en/legislations/3314/download"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Replaces Decree-Law 20/2018; FIU established within the Central Bank; offence for dealing in fully anonymous virtual assets."
+  - id: ae-pdpl
+    title: "Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data"
+    domain: [data, ai]
+    issuer: UAE President / UAE Data Office
+    type: statute
+    binding: true
+    url: "https://uaelegislation.gov.ae/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Includes a right to object to automated processing decisions. Executive regulations status to check. Not applicable in DIFC/ADGM (own data protection laws)."
+  - id: ae-cbuae-outsourcing
+    title: "CBUAE Outsourcing Regulation for Banks and accompanying Standards"
+    domain: [outsourcing]
+    issuer: CBUAE
+    type: regulation
+    binding: true
+    url: "https://rulebook.centralbank.ae/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Material outsourcing approval, intra-group outsourcing. Circular number/date to pin."
+  - id: ae-cbuae-consumer
+    title: "CBUAE Consumer Protection Regulation and Standards"
+    domain: [consumer]
+    issuer: CBUAE
+    type: regulation
+    binding: true
+    url: "https://rulebook.centralbank.ae/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Disclosure, advertising, suitability, complaint handling. Circular number/date to pin."
+  - id: ae-vara-rulebooks
+    title: "VARA Virtual Assets and Related Activities Regulations and Rulebooks (Dubai, under Dubai Law No. 4 of 2022)"
+    domain: [crypto, consumer]
+    issuer: VARA
+    type: regulation
+    binding: true
+    url: "https://www.vara.ae/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Marketing Regulations, Company Rulebook, activity rulebooks. Emirate-level; interaction with the 2025 federal capital market law to check."
+  - id: ae-dfsa-rulebook
+    title: "DFSA Rulebook (DIFC) - incl. Conduct of Business (COB) and Crypto Token regime"
+    domain: [securities, consumer, crypto, accountability]
+    issuer: DFSA
+    type: regulation
+    binding: true
+    url: "https://www.dfsa.ae/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "English-language common-law rulebook, closely modelled on the UK FCA Handbook - strong candidate for reuse of Esploro's UK rule packs. Reuse terms to check."
+priority: 3

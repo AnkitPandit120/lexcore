@@ -1,0 +1,123 @@
+jurisdiction: Argentina
+code: ar
+g20: true
+regulators:
+  - {name: "Comisión Nacional de Valores (CNV)", url: "https://www.cnv.gov.ar/"}
+  - {name: "Banco Central de la República Argentina (BCRA)", url: "https://www.bcra.gob.ar/"}
+  - {name: "Unidad de Información Financiera (UIF)", url: "https://www.argentina.gob.ar/uif"}
+  - {name: "Agencia de Acceso a la Información Pública (data protection)", url: "https://www.argentina.gob.ar/aaip"}
+official_language: es
+law_portal:
+  name: "Argentina.gob.ar - Normativa (SAIJ/InfoLEG data); Boletín Oficial"
+  url: "https://www.argentina.gob.ar/normativa"
+  api: false
+  api_url: null
+  formats: [html, pdf]
+text_licence:
+  summary: "No explicit open licence for legislative texts found; Ley 11.723 (intellectual property) contains no clear general exclusion for official texts comparable to other jurisdictions. Unclear."
+  url: "https://www.argentina.gob.ar/normativa"
+  verbatim_storage_ok: "unclear"
+  notes: >-
+    Official texts are freely published by the State and widely reproduced, but we found no statement of reuse terms on
+    argentina.gob.ar/normativa, and InfoLEG/SAIJ returned HTTP 403 to scripted clients (2026-12). Hash-only pinning until a
+    legal basis (statutory provision or portal terms) is identified. Note: Argentina's national open-data portal
+    (datos.gob.ar) publishes some datasets under CC BY 4.0 - check whether a legislation dataset exists there.
+official_english: {available: "no", authoritative: false, url: null, licence: null, note: "No official English translations; CNV publishes some English material."}
+instruments:
+  - id: ar-ley-26831
+    title: "Ley 26.831 - Mercado de Capitales (B.O. 28/12/2012)"
+    domain: [securities, consumer]
+    issuer: Congreso de la Nación / CNV
+    type: statute
+    binding: true
+    url: "https://www.argentina.gob.ar/normativa/nacional/ley-26831-206592/texto"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Original text page opened; amended by Ley 27.440 and Ley 27.739 among others (list at .../ley-26831-206592/normas-modifican). Pin the updated text (texto actualizado) when available."
+  - id: ar-normas-cnv
+    title: "Normas de la CNV (N.T. 2013 y mod.)"
+    domain: [securities, consumer, crypto, outsourcing]
+    issuer: CNV
+    type: regulation
+    binding: true
+    url: "https://www.cnv.gov.ar/sitioWeb/MarcoRegulatorio?panel=2"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Consolidated CNV rulebook: public offering, advertising, PSAV (Title XIV Ch. III), IT and outsourcing for agents."
+  - id: ar-rg-cnv-1058
+    title: "Resolución General CNV 1058/2025 - Proveedores de Servicios de Activos Virtuales (B.O. 14/03/2025)"
+    domain: [crypto, aml]
+    issuer: CNV
+    type: regulation
+    binding: true
+    url: "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-1058-2025-410635/texto"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "PSAV registration and categories, USD 150,000 minimum net worth (Categories 1, 2, 4), 10-year record keeping, ban on offering virtual assets that are valores negociables without authorisation; full compliance from 31 December 2025. Thresholds suit formalisation."
+  - id: ar-ley-25246
+    title: "Ley 25.246 - Encubrimiento y lavado de activos de origen delictivo (as amended by Ley 27.739)"
+    domain: [aml, crypto]
+    issuer: Congreso de la Nación / UIF
+    type: statute
+    binding: true
+    url: "https://www.argentina.gob.ar/normativa"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Art. 4 bis PSAV definition (added by Ley 27.739, B.O. 15/3/2024); obliged subjects (Art. 20). Direct text URL to pin."
+  - id: ar-ley-25326
+    title: "Ley 25.326 - Protección de los Datos Personales"
+    domain: [data]
+    issuer: Congreso de la Nación / AAIP
+    type: statute
+    binding: true
+    url: "https://www.argentina.gob.ar/normativa"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Art. 20 on decisions based solely on automated processing (impugnación de valoraciones personales); credit information services (Art. 26). Reform bills pending. Direct URL to pin."
+  - id: ar-ley-24240
+    title: "Ley 24.240 - Defensa del Consumidor"
+    domain: [consumer]
+    issuer: Congreso de la Nación
+    type: statute
+    binding: true
+    url: "https://www.argentina.gob.ar/normativa"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Applies to financial services (Art. 36 credit operations disclosure). Direct URL to pin."
+  - id: ar-bcra-tic
+    title: "BCRA Texto ordenado - Requisitos mínimos para la gestión y control de los riesgos de tecnología y seguridad de la información (Comunicación A 7724 and amendments)"
+    domain: [resilience, outsourcing]
+    issuer: BCRA
+    type: circular
+    binding: true
+    url: "https://www.bcra.gob.ar/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Communication number from memory - confirm. IT governance, third-party services, incident reporting."
+  - id: ar-bcra-usuarios
+    title: "BCRA Texto ordenado - Protección de los usuarios de servicios financieros"
+    domain: [consumer]
+    issuer: BCRA
+    type: circular
+    binding: true
+    url: "https://www.bcra.gob.ar/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Disclosure, fees, advertising, complaint handling for bank customers. Direct URL to pin."
+priority: 3
