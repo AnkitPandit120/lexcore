@@ -54,6 +54,11 @@ ATTRIBUTION = {
         "text withheld (store_text=false) pending reuse terms."
     ),
     "uscode": "US Government work; public domain.",
+    "justice-ca": (
+        "Contains information licensed under the Open Government Licence – Canada "
+        "(Department of Justice Canada, justicecanada/laws-lois-xml). Reproduced under the "
+        "Reproduction of Federal Law Order (SI/97-5); not an official version."
+    ),
 }
 
 

@@ -30,6 +30,7 @@ SOURCE_NAMESPACES = {
     "ecfr": "Ecfr",
     "fca-handbook": "FcaHandbook",
     "uscode": "Uscode",
+    "justice-ca": "JusticeCA",
 }
 ABBREV = {"section": "s", "article": "art", "regulation": "reg", "schedule": "sch"}
 _TOKEN = re.compile(r"[A-Za-z0-9]+")
@@ -53,6 +54,12 @@ def doc_name(source: str, doc: str) -> str:
     elif source == "uscode" and len(toks) >= 2 and toks[1].upper() == "USC":
         # "15 USC 77e" -> USC15_77e
         name = "USC" + toks[0] + "_" + "_".join(toks[2:])
+    elif source == "justice-ca" and doc.count("/") == 4:
+        # "eng/acts/B-1.01/section/413" -> B_1_01_s413_en; "fra/lois/..." -> ..._art413_fr
+        lang_dir, _, code, unit, num = doc.split("/")
+        name = "_".join(
+            [*_TOKEN.findall(code), ABBREV.get(unit, unit) + "_".join(_TOKEN.findall(num))]
+        ) + ("_en" if lang_dir == "eng" else "_fr")
     elif source == "eurlex" and len(toks) == 1 and toks[0][:1].isdigit():
         name = "Celex" + toks[0]
     else:

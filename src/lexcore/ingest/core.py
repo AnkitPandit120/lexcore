@@ -32,6 +32,9 @@ FIELD_ORDER = (
     "exception_markers",
     "refs",
 )
+# Optional per-document fields (SEMANTICS.md), written after FIELD_ORDER when a connector sets
+# them: the language of the text, whether it has legal force, and the document it translates.
+DOC_FIELDS = ("lang", "authoritative", "translation_of")
 PROVISION_KINDS = ("rule", "guidance", "evidential", "definition", "recital", "other")
 SOURCE_DIRS = {
     "ecfr": "ecfr",
@@ -39,6 +42,7 @@ SOURCE_DIRS = {
     "eurlex": "eurlex",
     "fca-handbook": "fca-handbook",
     "uscode": "uscode",
+    "justice-ca": "justice-ca",
 }
 
 
@@ -221,6 +225,7 @@ _REGISTRY: dict[str, str] = {
     "eurlex": "lexcore.ingest.sources.eurlex",
     "fca-handbook": "lexcore.ingest.sources.fca",
     "uscode": "lexcore.ingest.sources.uscode",
+    "justice-ca": "lexcore.ingest.sources.justice_ca",
 }
 SOURCES = tuple(_REGISTRY)
 _LAST_META: dict[tuple[str, str], DocMeta] = {}
