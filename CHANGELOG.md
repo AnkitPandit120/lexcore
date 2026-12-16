@@ -1,0 +1,26 @@
+# Changelog
+
+All notable changes to lexcore. Versions follow semver; before 1.0 a Lean toolchain or corpus
+change is a minor bump and a fix to an observation's text is a patch (see
+[CONTRIBUTING.md](CONTRIBUTING.md#versions-tags-and-the-changelog)). The version is shared by the
+Lake package, the Python package and the agent plugin. Release tags are `v0.x.y`.
+
+## Unreleased
+
+- Lean toolchain `v4.37.0`, read by CI from `lean-toolchain`.
+- Corpus and formalisations for more jurisdictions (see the README and `register/`).
+- `lexcore mcp`, a read-only MCP server, and a plugin for Claude Code and Codex.
+- `lexcore check-imports`; API docs built with doc-gen4 in `docbuild/`.
+
+## 0.1.0
+
+First version, extracted from carveout in December 2026 (not tagged).
+
+- Corpus of verbatim provisions pinned by sha256 (UK, EU, US), with `corpus/MANIFEST.json`
+  recording each document's licence, attribution, `as_of` and `checked_at`.
+- Lean package `Lexcore`: three-valued conditions, defeasible rules and pack verdicts with their
+  generic theorems; provisions and observations as Lean data; formalisations of FSMA 2000 s21
+  and Rule 144.
+- Python package and CLI: `verify`, `list`, `show`, `fetch`, `gen-lean`, `registry`,
+  `observations`, `guide`; weekly source-drift check.
+- Lean toolchain `v4.36.0`.

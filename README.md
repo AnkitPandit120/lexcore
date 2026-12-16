@@ -118,6 +118,19 @@ import Lexcore.UK.FSMA.S21
 #observations Lexcore.UK.FSMA.S21   -- prints the module's observations while it elaborates
 ```
 
+### Lean toolchain
+
+A project that requires lexcore must build with the same Lean toolchain as lexcore's
+`lean-toolchain`:
+
+| lexcore | Lean toolchain |
+|---|---|
+| `main` (0.1.0) | `leanprover/lean4:v4.37.0` |
+
+lexcore follows each stable Lean release, usually within a week. A toolchain bump forces every
+consumer onto the new toolchain, so it is a breaking change: before 1.0 it gets a minor version
+bump (see [CHANGELOG.md](CHANGELOG.md)).
+
 There are no tagged releases yet, so pin `rev` to a commit if you need a fixed corpus. Rule
 packs built on the semantics in `Lexcore/Core.lean` live in
 [carveout](https://github.com/esploro-group/carveout), which vendors a checksummed snapshot of

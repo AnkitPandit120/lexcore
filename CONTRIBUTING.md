@@ -42,6 +42,9 @@ lake env lean scripts/AuditAxioms.lean
 uv run lexcore registry --export      # then commit index/registry.json if it changed
 ```
 
+`lakefile.toml`, `pyproject.toml`, `src/lexcore/__init__.py` and `.claude-plugin/plugin.json`
+must carry the same version (`tests/test_versions.py` checks it).
+
 ## Adding or updating a corpus document
 
 1. Ingest it from the primary source:
@@ -59,6 +62,28 @@ Never edit a corpus file by hand, and never write a hash yourself.
 A new source (a new country's legislation site) needs a connector in `src/lexcore/ingest/sources/`
 that respects the site's robots.txt and terms, segments documents into provisions with stable ids,
 and records the licence and attribution. Open an issue first to agree the id scheme.
+
+## Versions, tags and the changelog
+
+- Versions are semver. Before 1.0, a change to `lean-toolchain` or to the corpus (new or amended
+  provisions, new hashes) is a **minor** bump; a fix to an observation's text, or any other fix,
+  is a **patch**. Record every change under "Unreleased" in [CHANGELOG.md](CHANGELOG.md).
+- Release tags are `v0.x.y` and equal `"v" + version`; they are lexcore's only `v*` tags
+  (Reservoir reads `v*` tags as releases). Maintainers create them; never push a tag in a pull
+  request.
+
+## Bumping the Lean toolchain
+
+One pull request, within a week of a stable Lean release (stable only, never an `-rc`):
+
+1. `lean-toolchain`: the new `leanprover/lean4:vX.Y.0`. CI reads the toolchain from this file.
+2. `docbuild/lakefile.toml`: doc-gen4 `rev` to the same tag, then `cd docbuild && lake update
+   doc-gen4` (CI checks they agree). The same for any other nested package (Verso, Batteries)
+   once there is one.
+3. The toolchain table in README.md ("Use it from a Lean project").
+4. A minor version bump in all four version files, and a CHANGELOG entry.
+5. `lake build`, the axiom audit and `uv run lexcore registry --export` must pass with no change
+   to `index/registry.json` beyond what the release notes explain.
 
 ## Pull requests
 
