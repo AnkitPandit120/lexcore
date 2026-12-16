@@ -77,11 +77,8 @@ jobs:
         run: uv run lexcore gen-lean --check
       - name: lake build
         run: lake build && lake build Lexcore.Audit
-      - name: No escape hatches in the library
-        run: |
-          if grep -rnE '\bsorry\b|\badmit\b|native_decide|^\s*axiom\s' Lexcore scripts --include=*.lean; then
-            echo "sorry/admit/native_decide/axiom found"; exit 1
-          fi
+      - name: No escape hatches in the library (comments stripped)
+        run: uv run pytest tests/test_lean_sources.py
       - name: Axiom audit (every theorem uses standard axioms only)
         run: lake env lean scripts/AuditAxioms.lean
       - name: Registry (index/registry.json) is fresh and consistent
