@@ -1,5 +1,5 @@
-"""``lexcore`` command line: verify, list, show, fetch, gen-lean, registry, observations, mcp,
-guide."""
+"""``lexcore`` command line: verify, list, show, fetch, gen-lean, registry, observations,
+check-imports, mcp, guide."""
 
 from __future__ import annotations
 
@@ -168,6 +168,20 @@ def cmd_observations(a) -> int:
     return 0
 
 
+def cmd_check_imports(a) -> int:
+    from .checks import check
+
+    errs = check(_root(a.corpus))
+    for e in errs:
+        print(f"error: {e}")
+    print(
+        "OK: every Lean module is imported and every corpus module has its header"
+        if not errs
+        else f"FAILED ({len(errs)} errors)"
+    )
+    return 1 if errs else 0
+
+
 def cmd_mcp(a) -> int:
     from .mcp import serve
 
@@ -229,6 +243,11 @@ def build_parser() -> argparse.ArgumentParser:
     s = sub.add_parser("observations", help="print recorded observations")
     s.add_argument("prefix", nargs="?", help="only modules starting with this")
     s.set_defaults(func=cmd_observations)
+
+    s = sub.add_parser(
+        "check-imports", help="every Lean module imported; every corpus module has its header"
+    )
+    s.set_defaults(func=cmd_check_imports)
 
     s = sub.add_parser("mcp", help="read-only MCP server (stdio) for provision lookup")
     s.set_defaults(func=cmd_mcp)

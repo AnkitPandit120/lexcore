@@ -36,6 +36,7 @@ uv run ruff check . && uv run ruff format --check .
 uv run pytest
 uv run lexcore verify                 # corpus hashes and manifest
 uv run lexcore gen-lean --check       # Lexcore/Corpus/ matches the manifest
+uv run lexcore check-imports          # every module imported from Lexcore.lean; corpus headers
 lake build
 lake env lean scripts/AuditAxioms.lean
 uv run lexcore registry --export      # then commit index/registry.json if it changed

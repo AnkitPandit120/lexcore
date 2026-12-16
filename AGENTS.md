@@ -97,7 +97,7 @@ configuration.
 ```sh
 uv run ruff check . && uv run ruff format --check .
 uv run pytest
-uv run lexcore verify && uv run lexcore gen-lean --check
+uv run lexcore verify && uv run lexcore gen-lean --check && uv run lexcore check-imports
 lake build && lake env lean scripts/AuditAxioms.lean
 uv run lexcore registry --export && git diff --exit-code index/registry.json
 ```

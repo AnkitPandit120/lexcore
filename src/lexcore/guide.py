@@ -71,6 +71,13 @@ GUIDE: dict[str, Any] = {
             "does": "Print the observations recorded in the registry.",
         },
         {
+            "name": "check-imports",
+            "usage": "lexcore check-imports",
+            "does": "Check that every Lean file under Lexcore/ is imported from Lexcore.lean, and "
+            "that every generated corpus module has its header (citation, version date, content "
+            "digest, and a sha256 and url per provision).",
+        },
+        {
             "name": "mcp",
             "usage": "lexcore mcp",
             "does": "Read-only MCP server on stdio: get_provision, search_provisions, "

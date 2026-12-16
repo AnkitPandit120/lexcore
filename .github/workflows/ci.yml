@@ -37,6 +37,8 @@ jobs:
         run: uv run lexcore gen-lean --check
       - name: Registry pins and quotes match the corpus
         run: uv run lexcore registry --check
+      - name: Every Lean module is imported; every corpus module has its header
+        run: uv run lexcore check-imports
 
   lean:
     name: lean (lake build, axiom audit, registry freshness, provenance)
