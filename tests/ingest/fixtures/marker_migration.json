@@ -527,6 +527,38 @@
    }
   },
   {
+   "path": "egov/323AC0000000025-article-29.jsonl",
+   "doc": "323AC0000000025/article/29",
+   "provisions": 2,
+   "provisions_without_context": 0,
+   "markers_before": 0,
+   "markers_after": 0,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 0,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {},
+   "after_by_kind": {}
+  },
+  {
+   "path": "egov/323AC0000000025-article-33-2.jsonl",
+   "doc": "323AC0000000025/article/33_2",
+   "provisions": 7,
+   "provisions_without_context": 0,
+   "markers_before": 0,
+   "markers_after": 0,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 0,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {},
+   "after_by_kind": {}
+  },
+  {
    "path": "eurlex/32022R2554.jsonl",
    "doc": "32022R2554",
    "provisions": 863,

@@ -6788,6 +6788,15 @@
 {"id":"eurlex:32024R1689:rec97","doc":"32024R1689","sha256":"78c874a9c7f9fb80912a996c5bba72b52e74370fea8dd018c3d53a7ba65bdbe8","headings":[],"hits":[]}
 {"id":"eurlex:32024R1689:rec98","doc":"32024R1689","sha256":"039f3afd56fef54c1ab1e5cb8931652432d13db80a319ea759452b2c221a3146","headings":[],"hits":[]}
 {"id":"eurlex:32024R1689:rec99","doc":"32024R1689","sha256":"22fc808a0e74c9f5c660e35d9ac74fa0e4417c253032ca14f8165af85f7f71cb","headings":[],"hits":[]}
+{"id":"egov:323AC0000000025/article/29","doc":"323AC0000000025/article/29","sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","headings":["（登録）"],"hits":[]}
+{"id":"egov:323AC0000000025/article/29(1)","doc":"323AC0000000025/article/29","sha256":"a4af72f8513c3ef4795b6b130de42ee27a0290ae4537459ddb635de5c75ea44b","headings":["（登録）"],"hits":[]}
+{"id":"egov:323AC0000000025/article/33-2","doc":"323AC0000000025/article/33_2","sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","headings":["（金融機関の登録）"],"hits":[]}
+{"id":"egov:323AC0000000025/article/33-2(1)","doc":"323AC0000000025/article/33_2","sha256":"cabe82a34e2a9cf4ea39ed93c833d85ae783f5bb8f8667a66d71a40cc4507a12","headings":["（金融機関の登録）"],"hits":[]}
+{"id":"egov:323AC0000000025/article/33-2(1)(i)","doc":"323AC0000000025/article/33_2","sha256":"7bb115c55af4e9d98cce705f7770fd9949c1800fc2e113e468b7dff01929e990","headings":["（金融機関の登録）"],"hits":[]}
+{"id":"egov:323AC0000000025/article/33-2(1)(ii)","doc":"323AC0000000025/article/33_2","sha256":"6c491d411f77f7792e5ab9dc7839c30593878767b5026a658e66672efc932273","headings":["（金融機関の登録）"],"hits":[]}
+{"id":"egov:323AC0000000025/article/33-2(1)(iii)","doc":"323AC0000000025/article/33_2","sha256":"589ce08f4dadfad4fd1c8c4ef96dfcfa03c36eeba23941e841ecc122b2e22ca5","headings":["（金融機関の登録）"],"hits":[]}
+{"id":"egov:323AC0000000025/article/33-2(1)(iv)","doc":"323AC0000000025/article/33_2","sha256":"f8c3f9cfc2d319a9de4def01caacdeab06bb96362c67de6272bae25d2d962dfb","headings":["（金融機関の登録）"],"hits":[]}
+{"id":"egov:323AC0000000025/article/33-2(1)(v)","doc":"323AC0000000025/article/33_2","sha256":"36d4cdcbcbbe1604976cec3f3daccaa31e9490bce34e24a587efb8956a74d52e","headings":["（金融機関の登録）"],"hits":[]}
 {"id":"legislation-au:C2004A00818/section/911A","doc":"C2004A00818/section/911A","sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","headings":["Need for an Australian financial services licence"],"hits":[]}
 {"id":"legislation-au:C2004A00818/section/911A(1)","doc":"C2004A00818/section/911A","sha256":"dae4edabde0fd87ee54184d39b45c697a5e6b97d77e62e9c35703468473e3d88","headings":["Need for an Australian financial services licence"],"hits":[]}
 {"id":"legislation-au:C2004A00818/section/911A(1)[note:1]","doc":"C2004A00818/section/911A","sha256":"422f6d87d56482489ae43975143c19b99e663cba5508f004c6e5d4dd25ed01f5","headings":["Need for an Australian financial services licence"],"hits":[]}
