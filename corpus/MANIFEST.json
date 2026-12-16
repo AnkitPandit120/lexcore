@@ -897,6 +897,78 @@
       ]
     },
     {
+      "path": "hkel/en-cap571-section-114.jsonl",
+      "source": "hkel",
+      "doc": "en/cap571/section/114",
+      "as_of": "2026-11-16",
+      "checked_at": null,
+      "licence": "DATA.GOV.HK-terms",
+      "store_text": true,
+      "attribution": "Source: Department of Justice, Hong Kong e-Legislation (HKeL), via DATA.GOV.HK (https://data.gov.hk/). Intellectual property rights in the Data belong to the Government of the Hong Kong Special Administrative Region. Reproduced under the DATA.GOV.HK Terms and Conditions of Use; not a verified copy (Legislation Publication Ordinance, Cap. 614).",
+      "lang": "en",
+      "authoritative": true,
+      "provisions": 28,
+      "provisions_by_kind": {
+        "rule": 28
+      },
+      "provisions_with_markers": 17,
+      "markers": 24,
+      "markers_by_kind": {
+        "unless": 1,
+        "except": 0,
+        "does_not_apply": 4,
+        "other_than": 0,
+        "subject_to": 2,
+        "notwithstanding": 0,
+        "provided_that": 0,
+        "save_where": 0,
+        "exemption": 14,
+        "cross_ref_exception": 0,
+        "derogation": 0,
+        "without_prejudice": 1,
+        "transitional": 0,
+        "reasonable_belief": 2,
+        "member_state_option": 0
+      },
+      "content_digest": "831b114c8b6bfe9ee43f79a977d3f71abbbeba1fd23a133530c1fa8ffee83fcc"
+    },
+    {
+      "path": "hkel/zh-Hant-cap571-section-114.jsonl",
+      "source": "hkel",
+      "doc": "zh-Hant/cap571/section/114",
+      "as_of": "2026-11-16",
+      "checked_at": null,
+      "licence": "DATA.GOV.HK-terms",
+      "store_text": true,
+      "attribution": "Source: Department of Justice, Hong Kong e-Legislation (HKeL), via DATA.GOV.HK (https://data.gov.hk/). Intellectual property rights in the Data belong to the Government of the Hong Kong Special Administrative Region. Reproduced under the DATA.GOV.HK Terms and Conditions of Use; not a verified copy (Legislation Publication Ordinance, Cap. 614).",
+      "lang": "zh-Hant",
+      "authoritative": true,
+      "provisions": 28,
+      "provisions_by_kind": {
+        "rule": 28
+      },
+      "provisions_with_markers": 0,
+      "markers": 0,
+      "markers_by_kind": {
+        "unless": 0,
+        "except": 0,
+        "does_not_apply": 0,
+        "other_than": 0,
+        "subject_to": 0,
+        "notwithstanding": 0,
+        "provided_that": 0,
+        "save_where": 0,
+        "exemption": 0,
+        "cross_ref_exception": 0,
+        "derogation": 0,
+        "without_prejudice": 0,
+        "transitional": 0,
+        "reasonable_belief": 0,
+        "member_state_option": 0
+      },
+      "content_digest": "4843bb90826e1dd0fc6f1e07735e776e15ee93ddd1bee913c4d611bfd67a7ec6"
+    },
+    {
       "path": "justice-ca/eng-acts-B-1.01-section-413.jsonl",
       "source": "justice-ca",
       "doc": "eng/acts/B-1.01/section/413",
@@ -1154,24 +1226,24 @@
     }
   ],
   "totals": {
-    "docs": 31,
-    "provisions": 8652,
-    "markers": 3013,
+    "docs": 33,
+    "provisions": 8708,
+    "markers": 3037,
     "markers_by_kind": {
-      "unless": 116,
+      "unless": 117,
       "except": 378,
-      "does_not_apply": 478,
+      "does_not_apply": 482,
       "other_than": 271,
-      "subject_to": 153,
+      "subject_to": 155,
       "notwithstanding": 70,
       "provided_that": 264,
       "save_where": 1,
-      "exemption": 916,
+      "exemption": 930,
       "cross_ref_exception": 23,
       "derogation": 45,
-      "without_prejudice": 180,
+      "without_prejudice": 181,
       "transitional": 76,
-      "reasonable_belief": 26,
+      "reasonable_belief": 28,
       "member_state_option": 16
     }
   }

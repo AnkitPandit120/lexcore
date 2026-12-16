@@ -4,7 +4,7 @@
  "totals": {
   "added": 0,
   "removed": 0,
-  "unchanged": 3013,
+  "unchanged": 3037,
   "reclassified": 0
  },
  "docs": [
@@ -741,6 +741,52 @@
     "unless": 30,
     "without_prejudice": 96
    }
+  },
+  {
+   "path": "hkel/en-cap571-section-114.jsonl",
+   "doc": "en/cap571/section/114",
+   "provisions": 28,
+   "provisions_without_context": 0,
+   "markers_before": 24,
+   "markers_after": 24,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 24,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "does_not_apply": 4,
+    "exemption": 14,
+    "reasonable_belief": 2,
+    "subject_to": 2,
+    "unless": 1,
+    "without_prejudice": 1
+   },
+   "after_by_kind": {
+    "does_not_apply": 4,
+    "exemption": 14,
+    "reasonable_belief": 2,
+    "subject_to": 2,
+    "unless": 1,
+    "without_prejudice": 1
+   }
+  },
+  {
+   "path": "hkel/zh-Hant-cap571-section-114.jsonl",
+   "doc": "zh-Hant/cap571/section/114",
+   "provisions": 28,
+   "provisions_without_context": 0,
+   "markers_before": 0,
+   "markers_after": 0,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 0,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {},
+   "after_by_kind": {}
   },
   {
    "path": "justice-ca/eng-acts-B-1.01-section-413.jsonl",
