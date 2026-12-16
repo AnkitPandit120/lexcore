@@ -229,6 +229,861 @@
     {
       "citations": [
         {
+          "decl": "Lexcore.EU.MiCA.Art16.citations",
+          "id": "eurlex:32023R1114:art3(1)(6)",
+          "provision_sha256": "c342a543c57c6ecf9e481e8f3a82524cc4329341955ef9fa3974245d6cb8d58a",
+          "sha256": "c342a543c57c6ecf9e481e8f3a82524cc4329341955ef9fa3974245d6cb8d58a"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art16.citations",
+          "id": "eurlex:32023R1114:art16(1)",
+          "provision_sha256": "f653387220e491bd24eb56150878c7c73d3fcea6aeef392e7d7f3c230666ed60",
+          "sha256": "f653387220e491bd24eb56150878c7c73d3fcea6aeef392e7d7f3c230666ed60"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art16.citations",
+          "id": "eurlex:32023R1114:art16(1)(a)",
+          "provision_sha256": "3386288cfb9f6260973588d8265d63617b919545310e11dc9a7303ddf7f3dd7a",
+          "sha256": "3386288cfb9f6260973588d8265d63617b919545310e11dc9a7303ddf7f3dd7a"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art16.citations",
+          "id": "eurlex:32023R1114:art16(1)(b)",
+          "provision_sha256": "0bf10b9bc6906db11f029cc7eb561bfa2cfae5a09a43030c888afe85805c6d0f",
+          "sha256": "0bf10b9bc6906db11f029cc7eb561bfa2cfae5a09a43030c888afe85805c6d0f"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art16.citations",
+          "id": "eurlex:32023R1114:art16(2)",
+          "provision_sha256": "ddcbddbb10104355effdeff9285e531cf8c88e7a5eb457afbc4aff281aca3a55",
+          "sha256": "ddcbddbb10104355effdeff9285e531cf8c88e7a5eb457afbc4aff281aca3a55"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art16.citations",
+          "id": "eurlex:32023R1114:art16(2)(a)",
+          "provision_sha256": "97d3f83d1bb5ce44e22925a9118200e67210032037866b834e2c073ce21e3df7",
+          "sha256": "97d3f83d1bb5ce44e22925a9118200e67210032037866b834e2c073ce21e3df7"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art16.citations",
+          "id": "eurlex:32023R1114:art16(2)(b)",
+          "provision_sha256": "489c31f5bf588a45d1466194b0086a702ad5b17e1263e9a16da1062fb170d27a",
+          "sha256": "489c31f5bf588a45d1466194b0086a702ad5b17e1263e9a16da1062fb170d27a"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art16.citations",
+          "id": "eurlex:32023R1114:art17(1)",
+          "provision_sha256": "4e374ca475da17b9672230c69d64eaf605fd374b1a132720cf84dc90786d234e",
+          "sha256": "4e374ca475da17b9672230c69d64eaf605fd374b1a132720cf84dc90786d234e"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art16.citations",
+          "id": "eurlex:32023R1114:art17(4)",
+          "provision_sha256": "69e424eb519c5dbc082ff9f5e2800f273d9ee6ee17825c83752e5a54778150cb",
+          "sha256": "69e424eb519c5dbc082ff9f5e2800f273d9ee6ee17825c83752e5a54778150cb"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art16.citations",
+          "id": "eurlex:32023R1114:art143(4)",
+          "provision_sha256": "011767bc3792012e39ba52ece49ac127d7bd4b4871cc61d074a04be923bd3b52",
+          "sha256": "011767bc3792012e39ba52ece49ac127d7bd4b4871cc61d074a04be923bd3b52"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art16.citations",
+          "id": "eurlex:32023R1114:art143(5)",
+          "provision_sha256": "0e56099856cd8ac444097f84d68da34ae30d174d26f2b6576fd5870d5a0bf036",
+          "sha256": "0e56099856cd8ac444097f84d68da34ae30d174d26f2b6576fd5870d5a0bf036"
+        }
+      ],
+      "module": "Lexcore.EU.MiCA.Art16",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.creditInstitution"
+          ],
+          "alternatives": [
+            {
+              "reading": "A credit institution issuer is wholly outside the model (scope `no`), whatever its compliance with Article 17.",
+              "rejected_because": "Art 17(1) still conditions the offer (\"may be offered to the public or admitted to trading if the credit institution\"); dropping credit institutions would report `notApplicable` for an offer Art 17(1) does not permit."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsArt17_4",
+          "effect": "No extra fact; `creditInstitution` carries both readings. Flagged for legal review.",
+          "id": "eu.mica.art16.credit-institutions-not-subject-to-art16",
+          "interpretation": "Art 17(4) and Art 16(1)(b) overlap: a credit institution issuer is outside Article 16, but Art 17(1) permits an offer of its ART only \"if\" it meets Art 17(1)(a)-(b). The model reaches the same place through Art 16(1)(b): a credit institution issuer is exempt exactly when it complies with Article 17. A credit institution that does not comply with Article 17 is reported under this rule, though the duty it breaches is, on this reading, Art 17(1).",
+          "kind": "ambiguity",
+          "provision": "eurlex:32023R1114:art17(4)",
+          "provision_sha256": "69e424eb519c5dbc082ff9f5e2800f273d9ee6ee17825c83752e5a54778150cb",
+          "quote": "A credit institution that issues asset-referenced tokens, including significant asset-referenced tokens, shall not be subject to Articles 16, 18, 20, 21, 24, 35, 41 and 42.",
+          "sha256": "69e424eb519c5dbc082ff9f5e2800f273d9ee6ee17825c83752e5a54778150cb"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.isArt",
+            "Lexcore.EU.MiCA.Art16.applies"
+          ],
+          "alternatives": [
+            {
+              "reading": "Encode the Art 3(1)(6) test as facts (stable value purpose, reference to another value or right, not an e-money token).",
+              "rejected_because": "\"Purports to maintain a stable value\" is a question of fact and presentation that the text does not reduce to observable conditions; splitting it would suggest a precision the definition does not have."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsArtDefinition",
+          "effect": "Fact `isArt` (index 0) is part of `applies`; unknown makes the rule escalate unless an exemption is known.",
+          "id": "eu.mica.art16.asset-referenced-token",
+          "interpretation": "Whether the crypto-asset is an ART, and whether it is within MiCA at all (the exclusions of Art 2), is one input fact. The model does not classify tokens.",
+          "kind": "definition-dependency",
+          "provision": "eurlex:32023R1114:art3(1)(6)",
+          "provision_sha256": "c342a543c57c6ecf9e481e8f3a82524cc4329341955ef9fa3974245d6cb8d58a",
+          "quote": "a type of crypto-asset that is not an electronic money token and that purports to maintain a stable value by referencing another value or right or a combination thereof",
+          "sha256": "c342a543c57c6ecf9e481e8f3a82524cc4329341955ef9fa3974245d6cb8d58a"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.authorisedArt21",
+            "Lexcore.EU.MiCA.Art16.authorisedIssuer"
+          ],
+          "alternatives": [
+            {
+              "reading": "Separate facts for establishment, authorisation and the legal-form condition.",
+              "rejected_because": "Authorisation under Article 21 is granted only to an applicant that meets them; the text makes the three cumulative, so one fact loses no verdict, and the model keeps the competent authority's assessment outside."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsAuthorised",
+          "effect": "Exception `authorisedIssuer` = all [isIssuer, authorisedArt21].",
+          "id": "eu.mica.art16.authorised-issuer",
+          "interpretation": "Point (a) is one input fact: the person is established in the Union and authorised under Article 21 (whose procedure, Articles 18 to 21, is not encoded). For an undertaking that is not a legal person, the fact also covers the third subparagraph of Art 16(1): its legal form gives equivalent protection and it is under equivalent prudential supervision.",
+          "kind": "carve-out",
+          "provision": "eurlex:32023R1114:art16(1)(a)",
+          "provision_sha256": "3386288cfb9f6260973588d8265d63617b919545310e11dc9a7303ddf7f3dd7a",
+          "quote": "a legal person or other undertaking that is established in the Union and has been authorised in accordance with Article 21 by the competent authority of its home Member State",
+          "sha256": "3386288cfb9f6260973588d8265d63617b919545310e11dc9a7303ddf7f3dd7a"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.issuerWrittenConsent",
+            "Lexcore.EU.MiCA.Art16.issuerConsent"
+          ],
+          "alternatives": [
+            {
+              "reading": "The consent route is available only if the issuer itself is authorised under Article 21 or is a credit institution complying with Article 17.",
+              "rejected_because": "Not in the words of the subparagraph. It may follow from the scheme of Title III (an issuer that is not authorised cannot lawfully offer, so arguably cannot license others); flagged for legal review rather than encoded."
+            },
+            {
+              "reading": "Compliance with Articles 27, 29 and 40 is a condition of the consent route.",
+              "rejected_because": "The text states it as a separate sentence (\"Those persons shall comply with\"), not as a proviso on the permission."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsConsent",
+          "effect": "Exception `issuerConsent` = issuerWrittenConsent.",
+          "id": "eu.mica.art16.consent-of-issuer",
+          "interpretation": "A person other than the issuer is outside the restriction when it has the issuer's written consent. The model does not also require the consenting issuer to be authorised: the text does not say so. The duty of such persons to comply with Articles 27, 29 and 40 is a separate obligation, not a condition of the consent route, and is not encoded.",
+          "kind": "ambiguity",
+          "provision": "eurlex:32023R1114:art16(1)",
+          "provision_sha256": "f653387220e491bd24eb56150878c7c73d3fcea6aeef392e7d7f3c230666ed60",
+          "quote": "Notwithstanding the first subparagraph, upon the written consent of the issuer of an asset-referenced token, other persons may offer to the public or seek the admission to trading of that asset-referenced token.",
+          "sha256": "f653387220e491bd24eb56150878c7c73d3fcea6aeef392e7d7f3c230666ed60"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.creditInstitutionArt17",
+            "Lexcore.EU.MiCA.Art16.creditInstitution"
+          ],
+          "alternatives": [
+            {
+              "reading": "Encode Art 17(1)(a) and (b) as facts here.",
+              "rejected_because": "Article 17 is its own set of procedural conditions (with RTS under Art 17(8)); it belongs to a separate formalisation that would feed this fact."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsCreditInstitution",
+          "effect": "Exception `creditInstitution` = all [isIssuer, creditInstitutionArt17].",
+          "id": "eu.mica.art16.credit-institution",
+          "interpretation": "Point (b) is one input fact: the person is a credit institution and complies with Article 17 (an approved white paper and a notification at least 90 working days before first issue, Art 17(1)(a)-(b)). What Article 17 requires is not encoded.",
+          "kind": "cross-reference",
+          "provision": "eurlex:32023R1114:art16(1)(b)",
+          "provision_sha256": "0bf10b9bc6906db11f029cc7eb561bfa2cfae5a09a43030c888afe85805c6d0f",
+          "quote": "a credit institution that complies with Article 17.",
+          "sha256": "0bf10b9bc6906db11f029cc7eb561bfa2cfae5a09a43030c888afe85805c6d0f"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.authorisedArt21"
+          ],
+          "alternatives": [
+            {
+              "reading": "Model the proviso as a separate rule that an unqualified undertaking breaches by issuing.",
+              "rejected_because": "The text attaches the proviso to point (a) (\"For the purposes of point (a) of the first subparagraph\"); it narrows the authorisation route rather than creating a second prohibition."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsLegalForm",
+          "effect": "No separate fact; `authorisedArt21` is false for an undertaking that fails the proviso.",
+          "id": "eu.mica.art16.other-undertakings-legal-form",
+          "interpretation": "The proviso limits point (a) for undertakings that are not legal persons. It is folded into `authorisedArt21`: such an undertaking satisfies point (a) only if the proviso is met.",
+          "kind": "carve-out",
+          "provision": "eurlex:32023R1114:art16(1)",
+          "provision_sha256": "f653387220e491bd24eb56150878c7c73d3fcea6aeef392e7d7f3c230666ed60",
+          "quote": "other undertakings may issue asset-referenced tokens only if their legal form ensures a level of protection for third parties’ interests equivalent to that afforded by legal persons",
+          "sha256": "f653387220e491bd24eb56150878c7c73d3fcea6aeef392e7d7f3c230666ed60"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.linkedToExemptNetwork",
+            "Lexcore.EU.MiCA.Art16.smallIssuer"
+          ],
+          "alternatives": [
+            {
+              "reading": "Read \"linked\" as \"in the same group\" (the consolidation sense of group).",
+              "rejected_because": "MiCA uses \"group\" and \"close links\" elsewhere; it chose a different, undefined phrase here, so importing either definition would add words."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsNetwork",
+          "effect": "Fact `linkedToExemptNetwork` (index 8).",
+          "id": "eu.mica.art16.network-of-exempt-issuers",
+          "interpretation": "\"Linked to a network of other exempt issuers\" is not defined in MiCA. It is an input fact.",
+          "kind": "ambiguity",
+          "provision": "eurlex:32023R1114:art16(2)(a)",
+          "provision_sha256": "97d3f83d1bb5ce44e22925a9118200e67210032037866b834e2c073ce21e3df7",
+          "quote": "the issuer is not linked to a network of other exempt issuers",
+          "sha256": "97d3f83d1bb5ce44e22925a9118200e67210032037866b834e2c073ce21e3df7"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.addressedSolelyToQIs",
+            "Lexcore.EU.MiCA.Art16.heldOnlyByQIs",
+            "Lexcore.EU.MiCA.Art16.qualifiedInvestors"
+          ],
+          "alternatives": [
+            {
+              "reading": "The exemption also covers seeking admission to trading addressed to qualified investors.",
+              "rejected_because": "Point (b) speaks only of \"the offer to the public\"; it still disapplies all of paragraph 1, so the model applies it to the restriction as a whole, but the fact asks about the offer."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsQualifiedInvestors",
+          "effect": "Exception `qualifiedInvestors` = all [addressedSolelyToQIs, heldOnlyByQIs].",
+          "id": "eu.mica.art16.qualified-investors",
+          "interpretation": "Two cumulative facts: the offer is addressed solely to qualified investors, and the token can only be held by them. \"Qualified investors\" is the Art 3(1)(30) definition (by reference to Directive 2014/65/EU), applied outside the model.",
+          "kind": "carve-out",
+          "provision": "eurlex:32023R1114:art16(2)(b)",
+          "provision_sha256": "489c31f5bf588a45d1466194b0086a702ad5b17e1263e9a16da1062fb170d27a",
+          "quote": "the offer to the public of the asset-referenced token is addressed solely to qualified investors and the asset-referenced token can only be held by such qualified investors.",
+          "sha256": "489c31f5bf588a45d1466194b0086a702ad5b17e1263e9a16da1062fb170d27a"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.withinUnion",
+            "Lexcore.EU.MiCA.Art16.offersOrSeeksAdmission",
+            "Lexcore.EU.MiCA.Art16.applies",
+            "Lexcore.EU.MiCA.Art16.violated",
+            "Lexcore.EU.MiCA.Art16.authorisedIssuer",
+            "Lexcore.EU.MiCA.Art16.creditInstitution"
+          ],
+          "alternatives": [
+            {
+              "reading": "Read \"within the Union\" as a condition on the person (established in the Union) rather than on the offer or admission.",
+              "rejected_because": "The phrase follows the offer and the admission in the sentence; establishment in the Union is a separate requirement of point (a) (\"established in the Union\")."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsRestriction",
+          "effect": "`applies` = all [isArt, withinUnion]; `violated` = offersOrSeeksAdmission; exceptions `authorisedIssuer` and `creditInstitution` both require `isIssuer`.",
+          "id": "eu.mica.art16.restriction",
+          "interpretation": "The restriction binds any person, not only issuers. It applies to an ART within the Union; the restricted act is an offer to the public or seeking admission to trading. The \"unless\" limb is two exceptions, each requiring the person to be the issuer and to meet point (a) or point (b).",
+          "kind": "scope",
+          "provision": "eurlex:32023R1114:art16(1)",
+          "provision_sha256": "f653387220e491bd24eb56150878c7c73d3fcea6aeef392e7d7f3c230666ed60",
+          "quote": "A person shall not make an offer to the public, or seek the admission to trading, of an asset-referenced token, within the Union, unless that person is the issuer of that asset-referenced token and is:",
+          "sha256": "f653387220e491bd24eb56150878c7c73d3fcea6aeef392e7d7f3c230666ed60"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.avgOutstandingEurCents",
+            "Lexcore.EU.MiCA.Art16.linkedToExemptNetwork",
+            "Lexcore.EU.MiCA.Art16.smallIssuer",
+            "Lexcore.EU.MiCA.Art16.smallIssuerLimitCents"
+          ],
+          "alternatives": [
+            {
+              "reading": "Test only the current 12-month average.",
+              "rejected_because": "The text says \"never exceeds\": a single day above the limit within the period defeats the exemption."
+            },
+            {
+              "reading": "Treat the limit as exclusive (below EUR 5 000 000).",
+              "rejected_because": "\"Never exceeds\" admits a value equal to the limit."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsSmallIssuer",
+          "effect": "Exception `smallIssuer` = all [avgOutstandingEurCents ≤ 500 000 000, not linkedToExemptNetwork].",
+          "id": "eu.mica.art16.small-issuer",
+          "interpretation": "The exemption holds when the highest 12-month average outstanding value, computed daily, is at most EUR 5 000 000 (inclusive: \"never exceeds\"), and the issuer is not linked to a network of other exempt issuers. The input is that maximum, in euro cents; converting another official currency to its \"equivalent amount\" and computing the rolling average are done outside the model.",
+          "kind": "carve-out",
+          "provision": "eurlex:32023R1114:art16(2)(a)",
+          "provision_sha256": "97d3f83d1bb5ce44e22925a9118200e67210032037866b834e2c073ce21e3df7",
+          "quote": "over a period of 12 months, calculated at the end of each calendar day, the average outstanding value of the asset-referenced token issued by an issuer never exceeds EUR 5 000 000",
+          "sha256": "97d3f83d1bb5ce44e22925a9118200e67210032037866b834e2c073ce21e3df7"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.transitional143_4",
+            "Lexcore.EU.MiCA.Art16.art21Decided",
+            "Lexcore.EU.MiCA.Art16.transitionalIssuer"
+          ],
+          "alternatives": [
+            {
+              "reading": "\"Continue to do so\" covers only issuing, not offering to the public or seeking admission.",
+              "rejected_because": "Issuing an ART to the public is ordinarily an offer to the public; reading the regime as not covering the offer would leave it without effect for the conduct Art 16(1) restricts. Flagged for legal review."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsTransitional",
+          "effect": "Exception `transitionalIssuer` = all [transitional143_4, not art21Decided].",
+          "id": "eu.mica.art16.transitional-art143-4",
+          "interpretation": "An issuer (not a credit institution) that issued the ART under applicable law before 30 June 2024 and applied before 30 July 2024 is outside the restriction until its Article 21 authorisation is granted or refused. \"Continue to do so\" is read as continuing to offer and to seek admission of the ART it issued. The dates are folded into the eligibility fact; the end of the regime is the fact `art21Decided`.",
+          "kind": "temporal",
+          "provision": "eurlex:32023R1114:art143(4)",
+          "provision_sha256": "011767bc3792012e39ba52ece49ac127d7bd4b4871cc61d074a04be923bd3b52",
+          "quote": "may continue to do so until they are granted or refused an authorisation pursuant to Article 21, provided that they apply for authorisation before 30 July 2024.",
+          "sha256": "011767bc3792012e39ba52ece49ac127d7bd4b4871cc61d074a04be923bd3b52"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.transitional143_5",
+            "Lexcore.EU.MiCA.Art16.art17Decided",
+            "Lexcore.EU.MiCA.Art16.transitionalCreditInstitution"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.EU.MiCA.Art16.obsTransitionalCI",
+          "effect": "Exception `transitionalCreditInstitution` = all [transitional143_5, not art17Decided].",
+          "id": "eu.mica.art16.transitional-art143-5",
+          "interpretation": "The credit-institution counterpart of Art 143(4): eligibility (issued under applicable law before 30 June 2024, notified before 30 July 2024) is one fact; the regime ends when the white paper is approved or fails to be approved.",
+          "kind": "temporal",
+          "provision": "eurlex:32023R1114:art143(5)",
+          "provision_sha256": "0e56099856cd8ac444097f84d68da34ae30d174d26f2b6576fd5870d5a0bf036",
+          "quote": "may continue to do so until the crypto-asset white paper has been approved or has failed to be approved pursuant to Article 17",
+          "sha256": "0e56099856cd8ac444097f84d68da34ae30d174d26f2b6576fd5870d5a0bf036"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art16.smallIssuer",
+            "Lexcore.EU.MiCA.Art16.qualifiedInvestors"
+          ],
+          "alternatives": [
+            {
+              "reading": "Make the white paper and its notification a condition of the Art 16(2) exemption.",
+              "rejected_because": "The paragraph first disapplies paragraph 1 (\"Paragraph 1 shall not apply where\") and then imposes the duty on issuers to whom it applies; the duty presupposes the exemption rather than conditioning it."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art16.obsWhitePaperDuty",
+          "effect": "None on the restriction; a separate rule would be needed for the white paper duty.",
+          "id": "eu.mica.art16.exempt-issuer-white-paper",
+          "interpretation": "An issuer exempt under Art 16(2) must still draw up and notify a white paper. That is a separate duty; it is not a condition of the exemption and is not encoded here.",
+          "kind": "scope",
+          "provision": "eurlex:32023R1114:art16(2)",
+          "provision_sha256": "ddcbddbb10104355effdeff9285e531cf8c88e7a5eb457afbc4aff281aca3a55",
+          "quote": "Where this paragraph applies, issuers of asset-referenced tokens shall draw up a crypto-asset white paper as provided for in Article 19 and notify that crypto-asset white paper",
+          "sha256": "ddcbddbb10104355effdeff9285e531cf8c88e7a5eb457afbc4aff281aca3a55"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art3(1)(15)",
+          "provision_sha256": "1aa5f2a8cd122e97e11dc581bb2741564e6a2544a1734690e4213de2c578be86",
+          "sha256": "1aa5f2a8cd122e97e11dc581bb2741564e6a2544a1734690e4213de2c578be86"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art3(1)(16)",
+          "provision_sha256": "6c99704a7b7b66f611640d5bc3d8c0ad7f253290c9f78428d360f5b6f4023e05",
+          "sha256": "6c99704a7b7b66f611640d5bc3d8c0ad7f253290c9f78428d360f5b6f4023e05"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art59(1)",
+          "provision_sha256": "4e4ff2a7982eff59b81d32da8670a66d4af0d0e7f1cc559855a17b7389453c77",
+          "sha256": "4e4ff2a7982eff59b81d32da8670a66d4af0d0e7f1cc559855a17b7389453c77"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art59(1)(a)",
+          "provision_sha256": "0b2c97d3fbe24a32d2a2b8bf0169bcd2f60613b2b41a404d5947c3af802e31d4",
+          "sha256": "0b2c97d3fbe24a32d2a2b8bf0169bcd2f60613b2b41a404d5947c3af802e31d4"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art59(1)(b)",
+          "provision_sha256": "9e4200da371b554500b68ff03835fa4bd18bbaef9233688a5bf1129cf4b6ff4d",
+          "sha256": "9e4200da371b554500b68ff03835fa4bd18bbaef9233688a5bf1129cf4b6ff4d"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art59(3)",
+          "provision_sha256": "460fb3b72a4461be42ec7bb7123aa777154d8c96cbae9dbbfc03da92a871c8a6",
+          "sha256": "460fb3b72a4461be42ec7bb7123aa777154d8c96cbae9dbbfc03da92a871c8a6"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art59(5)",
+          "provision_sha256": "ba5d8602a9562820a31cc54b2eb719dcd6bec21562e5a02b09ae70b7f0b16aba",
+          "sha256": "ba5d8602a9562820a31cc54b2eb719dcd6bec21562e5a02b09ae70b7f0b16aba"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art60(1)",
+          "provision_sha256": "ad7f29ad3c54ccd3d963fb2cd4c3885b864b030b3c726d566310f964d594201c",
+          "sha256": "ad7f29ad3c54ccd3d963fb2cd4c3885b864b030b3c726d566310f964d594201c"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art61(1)",
+          "provision_sha256": "421229a767a1af03fa37be2f27cd6159820f01dc5e24f5f86d0ce06ca2f162f5",
+          "sha256": "421229a767a1af03fa37be2f27cd6159820f01dc5e24f5f86d0ce06ca2f162f5"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art61(2)",
+          "provision_sha256": "67ccfa457bb8b0145466f57b24d0490aac008b1461b5610603cc9aa472bafc2f",
+          "sha256": "67ccfa457bb8b0145466f57b24d0490aac008b1461b5610603cc9aa472bafc2f"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art61(3)",
+          "provision_sha256": "971a35ac61c7cdd519c8d9508d375eaea70d3fedbf1d31b21d4cc0e10587a8b6",
+          "sha256": "971a35ac61c7cdd519c8d9508d375eaea70d3fedbf1d31b21d4cc0e10587a8b6"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art59.citations",
+          "id": "eurlex:32023R1114:art143(3)",
+          "provision_sha256": "7ce1b4adb6400efdc2f6b034efdeca5a82eed320bd5f508fd0a8f22a483462db",
+          "sha256": "7ce1b4adb6400efdc2f6b034efdeca5a82eed320bd5f508fd0a8f22a483462db"
+        }
+      ],
+      "module": "Lexcore.EU.MiCA.Art59",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.art60Entitled",
+            "Lexcore.EU.MiCA.Art59.art60Entity"
+          ],
+          "alternatives": [
+            {
+              "reading": "Being a credit institution, CSD, investment firm and so on is enough.",
+              "rejected_because": "The point requires the entity to be \"allowed to provide crypto-asset services pursuant to Article 60\", and Article 60 makes that conditional on the notification and the service."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art59.obsArt60",
+          "effect": "Exception `art60Entity` = art60Entitled.",
+          "id": "eu.mica.art59.art60-entities",
+          "interpretation": "Point (b) is one input fact: the person is one of the listed entities and Article 60 allows it to provide this service. Article 60 limits each kind of entity to certain services (for example Art 60(2): a CSD only custody and administration) and requires a notification at least 40 working days before first provision; those conditions are applied outside the model.",
+          "kind": "cross-reference",
+          "provision": "eurlex:32023R1114:art59(1)(b)",
+          "provision_sha256": "9e4200da371b554500b68ff03835fa4bd18bbaef9233688a5bf1129cf4b6ff4d",
+          "quote": "that is allowed to provide crypto-asset services pursuant to Article 60.",
+          "sha256": "9e4200da371b554500b68ff03835fa4bd18bbaef9233688a5bf1129cf4b6ff4d"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.authorisedArt63",
+            "Lexcore.EU.MiCA.Art59.authorisedCasp"
+          ],
+          "alternatives": [
+            {
+              "reading": "Any CASP authorisation suffices, whatever services it covers.",
+              "rejected_because": "Art 59(6) says authorisations specify the services, and Art 59(8) requires an extension to add services; a CASP providing an unlisted service is not authorised for it."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art59.obsAuthorised",
+          "effect": "Exception `authorisedCasp` = authorisedArt63.",
+          "id": "eu.mica.art59.authorised-casp",
+          "interpretation": "One input fact: the person is authorised under Article 63 for the service in question (Art 59(6): authorisations specify the services). For an undertaking that is not a legal person, Art 59(3) is folded in: the fact is false unless its legal form gives equivalent protection and it is under equivalent prudential supervision.",
+          "kind": "carve-out",
+          "provision": "eurlex:32023R1114:art59(1)(a)",
+          "provision_sha256": "0b2c97d3fbe24a32d2a2b8bf0169bcd2f60613b2b41a404d5947c3af802e31d4",
+          "quote": "a legal person or other undertaking that has been authorised as crypto-asset service provider in accordance with Article 63; or",
+          "sha256": "0b2c97d3fbe24a32d2a2b8bf0169bcd2f60613b2b41a404d5947c3af802e31d4"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.firmSolicits"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.EU.MiCA.Art59.obsEsmaGuidelines",
+          "effect": "Fact `firmSolicits` (index 7) is an input.",
+          "id": "eu.mica.art59.esma-solicitation-guidelines",
+          "interpretation": "ESMA's guidelines specify when a third-country firm solicits. They are not in the corpus; `firmSolicits` is decided outside the model, with them.",
+          "kind": "discretion",
+          "provision": "eurlex:32023R1114:art61(3)",
+          "provision_sha256": "971a35ac61c7cdd519c8d9508d375eaea70d3fedbf1d31b21d4cc0e10587a8b6",
+          "quote": "to specify the situations in which a third-country firm is deemed to solicit clients established or situated in the Union",
+          "sha256": "971a35ac61c7cdd519c8d9508d375eaea70d3fedbf1d31b21d4cc0e10587a8b6"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.authorisedArt63"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.EU.MiCA.Art59.obsLegalForm",
+          "effect": "No separate fact.",
+          "id": "eu.mica.art59.other-undertakings-legal-form",
+          "interpretation": "Art 59(3) narrows point (a) for undertakings that are not legal persons; it is part of the fact `authorisedArt63`.",
+          "kind": "carve-out",
+          "provision": "eurlex:32023R1114:art59(3)",
+          "provision_sha256": "460fb3b72a4461be42ec7bb7123aa777154d8c96cbae9dbbfc03da92a871c8a6",
+          "quote": "other undertakings that are not legal persons shall only provide crypto-asset services if their legal form ensures a level of protection for third parties’ interests equivalent to that afforded by legal persons",
+          "sha256": "460fb3b72a4461be42ec7bb7123aa777154d8c96cbae9dbbfc03da92a871c8a6"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.memberStateRegimeRunning"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.EU.MiCA.Art59.obsMemberStateOption",
+          "effect": "Fact `memberStateRegimeRunning` (index 10).",
+          "id": "eu.mica.art59.transitional-member-state-option",
+          "interpretation": "Each Member State's choice (notified to the Commission and ESMA) is an input: `memberStateRegimeRunning` is true only if that State applied the regime and its duration has not ended at the service date.",
+          "kind": "discretion",
+          "provision": "eurlex:32023R1114:art143(3)",
+          "provision_sha256": "7ce1b4adb6400efdc2f6b034efdeca5a82eed320bd5f508fd0a8f22a483462db",
+          "quote": "Member States may decide not to apply the transitional regime for crypto-asset service providers provided for in the first subparagraph or to reduce its duration",
+          "sha256": "7ce1b4adb6400efdc2f6b034efdeca5a82eed320bd5f508fd0a8f22a483462db"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.isCasp",
+            "Lexcore.EU.MiCA.Art59.suggestsCasp",
+            "Lexcore.EU.MiCA.Art59.nameRestriction"
+          ],
+          "alternatives": [
+            {
+              "reading": "Test only the person's name and corporate name.",
+              "rejected_because": "The text adds marketing communications and \"any other process\"."
+            },
+            {
+              "reading": "Art 60 entities are not CASPs and so are caught when they describe their crypto services.",
+              "rejected_because": "A CASP is defined as a business \"allowed to provide crypto-asset services in accordance with Article 59\", which includes point (b); the model's `isCasp` is true for an Art 60 entity. Flagged for legal review."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art59.obsName",
+          "effect": "Rule `nameRestriction`: applies = not isCasp; violated = suggestsCasp.",
+          "id": "eu.mica.art59.name-restriction",
+          "interpretation": "A separate rule: a person that is not a CASP must not use a name, corporate name, marketing communication or other process suggesting it is one or likely to confuse. Whether a name or communication suggests CASP status or is likely to confuse is an input fact.",
+          "kind": "ambiguity",
+          "provision": "eurlex:32023R1114:art59(5)",
+          "provision_sha256": "ba5d8602a9562820a31cc54b2eb719dcd6bec21562e5a02b09ae70b7f0b16aba",
+          "quote": "or undertake any other process suggesting that it is a crypto-asset service provider or that is likely to create confusion in that respect.",
+          "sha256": "ba5d8602a9562820a31cc54b2eb719dcd6bec21562e5a02b09ae70b7f0b16aba"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.clientOwnInitiative"
+          ],
+          "alternatives": [
+            {
+              "reading": "Model Art 61(2) as a separate prohibition on marketing new types.",
+              "rejected_because": "Art 61(2) limits what the exemption covers (\"shall not entitle\"); outside it, Art 59(1) already applies."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art59.obsNewTypes",
+          "effect": "No separate fact; it constrains `clientOwnInitiative`.",
+          "id": "eu.mica.art59.reverse-solicitation-new-types",
+          "interpretation": "The model assesses one service to one client. A service of a new type that the firm marketed to the client is not one the client initiated; the input `clientOwnInitiative` must then be false.",
+          "kind": "scope",
+          "provision": "eurlex:32023R1114:art61(2)",
+          "provision_sha256": "67ccfa457bb8b0145466f57b24d0490aac008b1461b5610603cc9aa472bafc2f",
+          "quote": "shall not entitle a third‐country firm to market new types of crypto-assets or crypto-asset services to that client.",
+          "sha256": "67ccfa457bb8b0145466f57b24d0490aac008b1461b5610603cc9aa472bafc2f"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.provides",
+            "Lexcore.EU.MiCA.Art59.violated"
+          ],
+          "alternatives": [
+            {
+              "reading": "Any provision, even occasional and non-professional, triggers Art 59(1).",
+              "rejected_because": "Art 59(1) requires the provider to be a CASP or an Art 60 entity; a CASP is by definition a business providing services on a professional basis, which implies the restriction is aimed at professional provision. Recital and ESMA guidance would decide; not encoded."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art59.obsProfessional",
+          "effect": "Fact `provides` (index 2) is the professional provision of the service.",
+          "id": "eu.mica.art59.professional-basis",
+          "interpretation": "Art 59(1) restricts any person that provides crypto-asset services; the \"professional basis\" element sits in the definition of a CASP, not in Art 59(1). The model takes `provides` as provision in the course of an occupation or business, on a professional basis, so that a private person's one-off act is not reported. This is a reading, flagged for legal review.",
+          "kind": "ambiguity",
+          "provision": "eurlex:32023R1114:art3(1)(15)",
+          "provision_sha256": "1aa5f2a8cd122e97e11dc581bb2741564e6a2544a1734690e4213de2c578be86",
+          "quote": "whose occupation or business is the provision of one or more crypto-asset services to clients on a professional basis",
+          "sha256": "1aa5f2a8cd122e97e11dc581bb2741564e6a2544a1734690e4213de2c578be86"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.withinUnion",
+            "Lexcore.EU.MiCA.Art59.applies",
+            "Lexcore.EU.MiCA.Art59.violated"
+          ],
+          "alternatives": [
+            {
+              "reading": "\"Within the Union\" means only services by firms established in the Union.",
+              "rejected_because": "Art 61 exempts third-country firms serving Union clients at the client's initiative; that exemption would be pointless if third-country firms were outside Art 59(1) anyway."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art59.obsRestriction",
+          "effect": "`applies` = all [isCryptoAssetService, withinUnion]; `violated` = provides.",
+          "id": "eu.mica.art59.restriction",
+          "interpretation": "The rule applies to a crypto-asset service within the Union; the restricted act is providing it. Points (a) and (b) are exceptions. Where a service counts as provided \"within the Union\" (for example to clients in the Union from outside it) is an input fact; Art 61 shows that services to Union clients are in principle within it.",
+          "kind": "scope",
+          "provision": "eurlex:32023R1114:art59(1)",
+          "provision_sha256": "4e4ff2a7982eff59b81d32da8670a66d4af0d0e7f1cc559855a17b7389453c77",
+          "quote": "A person shall not provide crypto-asset services, within the Union, unless that person is:",
+          "sha256": "4e4ff2a7982eff59b81d32da8670a66d4af0d0e7f1cc559855a17b7389453c77"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.thirdCountryFirm",
+            "Lexcore.EU.MiCA.Art59.clientOwnInitiative",
+            "Lexcore.EU.MiCA.Art59.firmSolicits",
+            "Lexcore.EU.MiCA.Art59.reverseSolicitation"
+          ],
+          "alternatives": [
+            {
+              "reading": "Solicitation defeats the exemption only for the clients solicited.",
+              "rejected_because": "The text says that where a firm \"solicits clients or prospective clients in the Union\" the service \"shall not be deemed\" to be on the client's initiative; it does not confine the effect to the solicited client. Flagged for legal review."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art59.obsReverseSolicitation",
+          "effect": "Exception `reverseSolicitation` = all [thirdCountryFirm, clientOwnInitiative, not firmSolicits].",
+          "id": "eu.mica.art59.reverse-solicitation",
+          "interpretation": "The exemption needs a third-country firm, a Union client's own exclusive initiative, and no solicitation in the Union by the firm or anyone acting for it or closely linked to it. Solicitation defeats the exemption whatever the means of communication and notwithstanding any contractual clause or disclaimer, so a contract term saying the client took the initiative is not evidence of `clientOwnInitiative`. Intragroup relationships are reserved (\"Without prejudice to intragroup relationships\") and not modelled: such a relationship is an input to `firmSolicits`.",
+          "kind": "carve-out",
+          "provision": "eurlex:32023R1114:art61(1)",
+          "provision_sha256": "421229a767a1af03fa37be2f27cd6159820f01dc5e24f5f86d0ce06ca2f162f5",
+          "quote": "it shall not be deemed to be a service provided on the client’s own exclusive initiative",
+          "sha256": "421229a767a1af03fa37be2f27cd6159820f01dc5e24f5f86d0ce06ca2f162f5"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.isCryptoAssetService",
+            "Lexcore.EU.MiCA.Art59.applies"
+          ],
+          "alternatives": [
+            {
+              "reading": "Enumerate the ten services as an enum fact.",
+              "rejected_because": "The restriction treats them alike; an enum would add facts without changing any verdict here. Art67 does distinguish them (Annex IV classes) and models the class."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art59.obsService",
+          "effect": "Fact `isCryptoAssetService` (index 0), part of `applies`.",
+          "id": "eu.mica.art59.crypto-asset-service",
+          "interpretation": "Whether the activity is one of the ten services in Art 3(1)(16), each with its own definition in Art 3(1)(17)-(26), and whether the crypto-asset is within MiCA (Art 2), is one input fact.",
+          "kind": "definition-dependency",
+          "provision": "eurlex:32023R1114:art3(1)(16)",
+          "provision_sha256": "6c99704a7b7b66f611640d5bc3d8c0ad7f253290c9f78428d360f5b6f4023e05",
+          "quote": "‘crypto-asset service’ means any of the following services and activities relating to any crypto-asset:",
+          "sha256": "6c99704a7b7b66f611640d5bc3d8c0ad7f253290c9f78428d360f5b6f4023e05"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art59.providedBefore2025",
+            "Lexcore.EU.MiCA.Art59.serviceDateYmd",
+            "Lexcore.EU.MiCA.Art59.memberStateRegimeRunning",
+            "Lexcore.EU.MiCA.Art59.art63Decided",
+            "Lexcore.EU.MiCA.Art59.transitional",
+            "Lexcore.EU.MiCA.Art59.transitionalEnd"
+          ],
+          "alternatives": [
+            {
+              "reading": "The regime still covers services on 1 July 2026.",
+              "rejected_because": "\"Until\" a date ordinarily ends the period at the start of that date; the inclusive reading is possible and is flagged for legal review."
+            },
+            {
+              "reading": "The regime covers only the services the firm provided before 30 December 2024.",
+              "rejected_because": "\"Continue to do so\" refers back to providing \"their services\"; the model asks the user to treat a new kind of service as outside `providedBefore2025`, which is the narrower reading's effect."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art59.obsTransitional",
+          "effect": "Exception `transitional` = all [providedBefore2025, serviceDateYmd < 20260701, memberStateRegimeRunning, not art63Decided].",
+          "id": "eu.mica.art59.transitional-art143-3",
+          "interpretation": "A firm that provided its services under applicable law before 30 December 2024 is outside Art 59(1) for a service dated before 1 July 2026, while its Member State's regime runs and before its authorisation is granted or refused. \"Until 1 July 2026\" is read as excluding 1 July 2026 itself. The Member State option to disapply or shorten the regime is the input `memberStateRegimeRunning`. As of the corpus date (2026-12) the regime has ended everywhere.",
+          "kind": "temporal",
+          "provision": "eurlex:32023R1114:art143(3)",
+          "provision_sha256": "7ce1b4adb6400efdc2f6b034efdeca5a82eed320bd5f508fd0a8f22a483462db",
+          "quote": "may continue to do so until 1 July 2026 or until they are granted or refused an authorisation pursuant to Article 63, whichever is sooner.",
+          "sha256": "7ce1b4adb6400efdc2f6b034efdeca5a82eed320bd5f508fd0a8f22a483462db"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
+          "decl": "Lexcore.EU.MiCA.Art67.citations",
+          "id": "eurlex:32023R1114:art60(10)",
+          "provision_sha256": "520b809a7a95f54b537ea232f33789bb0f6c5c6bb4c64447ab616af884a87e44",
+          "sha256": "520b809a7a95f54b537ea232f33789bb0f6c5c6bb4c64447ab616af884a87e44"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art67.citations",
+          "id": "eurlex:32023R1114:art67(1)",
+          "provision_sha256": "f830bed7364399b99a74d03ff74c5365f303f1511f9db16c505adebefa2d2587",
+          "sha256": "f830bed7364399b99a74d03ff74c5365f303f1511f9db16c505adebefa2d2587"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art67.citations",
+          "id": "eurlex:32023R1114:art67(1)(a)",
+          "provision_sha256": "0c9b656f99425c2b5d2f595fc19af6c271f9d6680a24f7343276422209e965a5",
+          "sha256": "0c9b656f99425c2b5d2f595fc19af6c271f9d6680a24f7343276422209e965a5"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art67.citations",
+          "id": "eurlex:32023R1114:art67(1)(b)",
+          "provision_sha256": "97cd4f8cc1a4f09df03bd73d996dc372d2a3dab088041612435d3c56974c86d4",
+          "sha256": "97cd4f8cc1a4f09df03bd73d996dc372d2a3dab088041612435d3c56974c86d4"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art67.citations",
+          "id": "eurlex:32023R1114:art67(2)",
+          "provision_sha256": "ac4cc9ee78f215bcbc96bdd52b7400d74052b9bbebcc822352c3015a8682c8c0",
+          "sha256": "ac4cc9ee78f215bcbc96bdd52b7400d74052b9bbebcc822352c3015a8682c8c0"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art67.citations",
+          "id": "eurlex:32023R1114:art67(3)",
+          "provision_sha256": "a0b09ef58b1c3223d3dab0c5318ff1d2f982b71dc5ba5369c8de36e5d4d95a7b",
+          "sha256": "a0b09ef58b1c3223d3dab0c5318ff1d2f982b71dc5ba5369c8de36e5d4d95a7b"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art67.citations",
+          "id": "eurlex:32023R1114:art67(4)",
+          "provision_sha256": "eeff6629c4987bcf47474b5cf2e06a2820f76358c83789b477d736c176bd77e2",
+          "sha256": "eeff6629c4987bcf47474b5cf2e06a2820f76358c83789b477d736c176bd77e2"
+        },
+        {
+          "decl": "Lexcore.EU.MiCA.Art67.citations",
+          "id": "eurlex:32023R1114:anxIV",
+          "provision_sha256": "ce2483fd27ad5ff06c307a2b3e63e7e04d29aabcbeaa930a7f300c15d86725ea",
+          "sha256": "ce2483fd27ad5ff06c307a2b3e63e7e04d29aabcbeaa930a7f300c15d86725ea"
+        }
+      ],
+      "module": "Lexcore.EU.MiCA.Art67",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art67.caspClass",
+            "Lexcore.EU.MiCA.Art67.minimumCents",
+            "Lexcore.EU.MiCA.Art67.belowClassMinimum"
+          ],
+          "alternatives": [
+            {
+              "reading": "Classify by the services the CASP actually provides.",
+              "rejected_because": "Annex IV and Art 67(1)(a) refer to the services a CASP is authorised for (\"Crypto-asset service provider authorised for\"; \"depending on the type of the crypto-asset services provided\" is read with the class definitions). Flagged for legal review because point (a) says \"provided\"."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art67.obsAnnexIV",
+          "effect": "Enum fact `caspClass`; `minimumCents` gives 5 000 000, 12 500 000 and 15 000 000 cents.",
+          "id": "eu.mica.art67.annex-iv-classes",
+          "interpretation": "Annex IV sets EUR 50 000 for class 1, EUR 125 000 for class 2 and EUR 150 000 for class 3. Each class is defined by the services the CASP is \"authorised for\"; the class is an input. A CASP authorised for any class 2 service (custody, exchange for funds or for other crypto-assets) is class 2 even if it also has class 1 services, and operating a trading platform makes it class 3.",
+          "kind": "cross-reference",
+          "provision": "eurlex:32023R1114:anxIV",
+          "provision_sha256": "ce2483fd27ad5ff06c307a2b3e63e7e04d29aabcbeaa930a7f300c15d86725ea",
+          "quote": "EUR 50 000 Class 2 Crypto-asset service provider authorised for any crypto-asset services under class 1 and:",
+          "sha256": "ce2483fd27ad5ff06c307a2b3e63e7e04d29aabcbeaa930a7f300c15d86725ea"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art67.art60Entity",
+            "Lexcore.EU.MiCA.Art67.notArt60"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.EU.MiCA.Art67.obsArt60",
+          "effect": "Exception `notArt60` = art60Entity.",
+          "id": "eu.mica.art67.art60-entities",
+          "interpretation": "An entity providing crypto-asset services under Art 60(1)-(6) is not subject to Article 67. Encoded as an exception.",
+          "kind": "carve-out",
+          "provision": "eurlex:32023R1114:art60(10)",
+          "provision_sha256": "520b809a7a95f54b537ea232f33789bb0f6c5c6bb4c64447ab616af884a87e44",
+          "quote": "they shall not be subject to Articles 62, 63, 64, 67, 83 and 84.",
+          "sha256": "520b809a7a95f54b537ea232f33789bb0f6c5c6bb4c64447ab616af884a87e44"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art67.overheadsSurplusEurCents"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.EU.MiCA.Art67.obsFirstYear",
+          "effect": "None on the rule's shape; it fixes how `overheadsSurplusEurCents` is computed.",
+          "id": "eu.mica.art67.first-year-projection",
+          "interpretation": "In its first year a CASP uses its projected fixed overheads; the surplus input is computed on that basis.",
+          "kind": "temporal",
+          "provision": "eurlex:32023R1114:art67(2)",
+          "provision_sha256": "ac4cc9ee78f215bcbc96bdd52b7400d74052b9bbebcc822352c3015a8682c8c0",
+          "quote": "shall use, for the calculation referred to in paragraph 1, point (b), the projected fixed overheads included in their projections for the first 12 months of service provision",
+          "sha256": "ac4cc9ee78f215bcbc96bdd52b7400d74052b9bbebcc822352c3015a8682c8c0"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art67.safeguardsEurCents"
+          ],
+          "alternatives": [
+            {
+              "reading": "Count an insurance policy at its cover limit.",
+              "rejected_because": "Art 67 does not say how a policy is valued; supervisory practice or RTS would decide. Flagged for legal review."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art67.obsForms",
+          "effect": "Fact `safeguardsEurCents` (index 3).",
+          "id": "eu.mica.art67.forms-of-safeguards",
+          "interpretation": "The safeguards are own funds (CET1 under Regulation (EU) No 575/2013 after deductions), an insurance policy or comparable guarantee, or a combination. The amount is an input. How an insurance policy counts towards an amount (its cover limit, or some other measure) is not stated in Art 67 and is left to the input.",
+          "kind": "ambiguity",
+          "provision": "eurlex:32023R1114:art67(4)",
+          "provision_sha256": "eeff6629c4987bcf47474b5cf2e06a2820f76358c83789b477d736c176bd77e2",
+          "quote": "The prudential safeguards referred to in paragraph 1 shall take any of the following forms or a combination thereof:",
+          "sha256": "eeff6629c4987bcf47474b5cf2e06a2820f76358c83789b477d736c176bd77e2"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art67.safeguards",
+            "Lexcore.EU.MiCA.Art67.belowClassMinimum",
+            "Lexcore.EU.MiCA.Art67.belowOverheadsQuarter"
+          ],
+          "alternatives": [
+            {
+              "reading": "Compute max((a), (b)) and compare once.",
+              "rejected_because": "Equivalent in two-valued logic; but with an unknown (a) or (b), comparing against each separately lets a known shortfall in one already report a violation, which \"at least the higher\" entails."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art67.obsHigherOf",
+          "effect": "`violated` = any [belowClassMinimum, belowOverheadsQuarter].",
+          "id": "eu.mica.art67.higher-of",
+          "interpretation": "\"At least the higher of\" (a) and (b) is the same as at least (a) and at least (b). The rule is violated if the safeguards are below the class minimum or below one quarter of the fixed overheads. \"At all times\" is read as: at the moment the facts describe; the model checks one point in time.",
+          "kind": "scope",
+          "provision": "eurlex:32023R1114:art67(1)",
+          "provision_sha256": "f830bed7364399b99a74d03ff74c5365f303f1511f9db16c505adebefa2d2587",
+          "quote": "shall, at all times, have in place prudential safeguards equal to an amount of at least the higher of the following:",
+          "sha256": "f830bed7364399b99a74d03ff74c5365f303f1511f9db16c505adebefa2d2587"
+        },
+        {
+          "affects": [
+            "Lexcore.EU.MiCA.Art67.overheadsSurplusEurCents",
+            "Lexcore.EU.MiCA.Art67.belowOverheadsQuarter"
+          ],
+          "alternatives": [
+            {
+              "reading": "Model the overheads and the safeguards as two facts and compare them in the rule.",
+              "rejected_because": "The condition language compares a fact with a constant; a surplus fact states the same test without extending the semantics."
+            }
+          ],
+          "decl": "Lexcore.EU.MiCA.Art67.obsOverheads",
+          "effect": "Fact `overheadsSurplusEurCents`; `belowOverheadsQuarter` = surplus < 0.",
+          "id": "eu.mica.art67.fixed-overheads",
+          "interpretation": "The fixed overheads (Art 67(3): total expenses after distribution of profits, less the four listed items; Art 67(2): projected overheads in the first year) are computed outside the model. The input is the surplus of the safeguards over one quarter of them. The four deductions of Art 67(3)(a)-(d) are part of that computation, not exceptions to the rule.",
+          "kind": "cross-reference",
+          "provision": "eurlex:32023R1114:art67(3)",
+          "provision_sha256": "a0b09ef58b1c3223d3dab0c5318ff1d2f982b71dc5ba5369c8de36e5d4d95a7b",
+          "quote": "crypto-asset service providers shall calculate their fixed overheads for the preceding year, using figures resulting from the applicable accounting framework",
+          "sha256": "a0b09ef58b1c3223d3dab0c5318ff1d2f982b71dc5ba5369c8de36e5d4d95a7b"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
           "decl": "Lexcore.UK.FSMA.S21.citations",
           "id": "legislation-uk:ukpga/2000/8/section/21(1)",
           "provision_sha256": "1c6a6803549c0b3aca88a9b47345508ecf2ed070cb6fd8c6b93913582186f866",

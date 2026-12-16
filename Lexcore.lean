@@ -11,3 +11,6 @@ import Lexcore.UK.FSMA.S21
 import Lexcore.US.CFR17.Rule144
 import Lexcore.US.CFR17.Rule144Conditions
 import Lexcore.CA.BankAct.S413
+import Lexcore.EU.MiCA.Art16
+import Lexcore.EU.MiCA.Art59
+import Lexcore.EU.MiCA.Art67
