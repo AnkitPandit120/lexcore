@@ -21,5 +21,10 @@ the required attribution are recorded for each document in corpus/MANIFEST.json 
   Canada's consolidated Acts and regulations (https://github.com/justicecanada/laws-lois-xml).
   Reproduced under the Reproduction of Federal Law Order (SI/97-5). The corpus copy is not an
   official version of the law.
+- legislation-au: Sourced from the Federal Register of Legislation at the download date recorded
+  for each document in corpus/MANIFEST.json. For the latest information on Australian Government
+  law please go to https://www.legislation.gov.au. Licensed under CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/). The words are unchanged; the corpus splits each
+  section into provisions and normalises whitespace.
 
 corpus/MANIFEST.json is authoritative for every document.

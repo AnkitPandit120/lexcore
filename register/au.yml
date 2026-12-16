@@ -19,11 +19,20 @@ text_licence:
   url: "https://www.legislation.gov.au/terms-of-use"
   verbatim_storage_ok: "yes"
   notes: >-
-    Opened 2026-12. Attribution wording prescribed: "Sourced from the Federal Register of Legislation at <date>. For the
-    latest information on Australian Government law please go to https://www.legislation.gov.au" (unchanged) or "Based on
-    content from..." (changed). APRA copyright page and ASIC copyright page (opened) both state CC BY 4.0. OData API at
-    api.prod.legislation.gov.au/v1 answered unauthenticated queries (titles search used to confirm the IDs below); no
-    Akoma Ntoso/XML of the text found yet - Word/PDF/HTML are the text formats. Best licence position in the register.
+    Opened 2026-12; terms re-read 2026-12-16 at legislation.gov.au/terms-of-use: "With the exception of the Commonwealth
+    Coat of Arms, and where otherwise noted, all content on the Federal Register of Legislation (the Legislation
+    Register) is provided under Creative Commons Attribution 4.0 International (the CC BY 4.0 licence). This licence
+    allows you to share (copy and redistribute in any medium or format) and to adapt (remix, transform, and build upon)
+    content for any purpose, even commercially." Conditions: link to the Register, attribute the content to the
+    Federal Register of Legislation, link to the CC licence and indicate changes. Prescribed wording for unchanged
+    content: "Sourced from the Federal Register of Legislation at [full date of download]. For the latest information
+    on Australian Government law please go to https://www.legislation.gov.au." ("Based on content from..." if
+    changed). The corpus keeps the words unchanged (split into provisions, whitespace normalised) and uses the
+    "Sourced from" form with the download date (corpus/MANIFEST.json, NOTICE). APRA copyright page and ASIC copyright
+    page (opened) both state CC BY 4.0. OData API at api.prod.legislation.gov.au/v1 answers unauthenticated queries
+    (no robots.txt); no Akoma Ntoso/XML of the text - the connector (legislation-au,
+    src/lexcore/ingest/sources/legislation_au.py) reads the compilation's EPUB (documents/find, format Epub), whose
+    XHTML keeps the Word drafting styles. Best licence position in the register.
 official_english: {available: "yes", authoritative: true, url: "https://www.legislation.gov.au/", licence: "CC BY 4.0"}
 instruments:
   - id: au-corporations-act
@@ -37,7 +46,7 @@ instruments:
     machine_readable: true
     formalisation_value: high
     verified: opened
-    notes: "s.708 disclosure exemptions (small-scale, sophisticated, professional investors), s.707 on-sale restrictions, s.1018A advertising. Very high formalisation value; multi-volume compilation."
+    notes: "s.708 disclosure exemptions (small-scale, sophisticated, professional investors), s.707 on-sale restrictions, s.1018A advertising. Very high formalisation value; multi-volume compilation. Pinned 2026-12-16 from compilation C2026C00553 (No. 151, in force from 2026-12-04): s.911A (need for an AFS licence), corpus/legislation-au/C2004A00818-section-911A.jsonl, formalised in Lexcore/AU/CorpAct/S911A.lean. s.708 still to pin."
   - id: au-dafa-2026
     title: "Corporations Amendment (Digital Assets Framework) Act 2026 (C2026A00038)"
     domain: [crypto]
@@ -123,17 +132,17 @@ instruments:
     verified: opened
     notes: "Replaced BEAR. Accountable persons, accountability maps/statements, deferred remuneration. Close analogue to UK SM&CR - good for cross-jurisdiction comparison."
   - id: au-apra-cps230
-    title: "APRA Prudential Standard CPS 230 Operational Risk Management"
+    title: "APRA Prudential Standard CPS 230 Operational Risk Management (Banking, Insurance, Life Insurance, Health Insurance and Superannuation (prudential standard) determination No. 1 of 2026, F2026L00475)"
     domain: [resilience, outsourcing]
     issuer: APRA
     type: regulation
     binding: true
-    url: "https://www.apra.gov.au/standards/cps-230"
+    url: "https://www.legislation.gov.au/F2026L00475/latest/text"
     as_at: "2026-12"
-    machine_readable: false
+    machine_readable: true
     formalisation_value: high
     verified: opened
-    notes: "Original determination F2023L01242 commenced 1 July 2025; APRA handbook marks it superseded by a revised CPS 230 in force from 1 July 2026 (new FRL ID to pin). Critical operations, tolerance levels, material service providers, 72-hour incident notification. Replaced CPS 231 (outsourcing) and CPS 232."
+    notes: "Opened 2026-12-16 via the FRL API (titles('F2026L00475'), its EPUB text): determination made 23 April 2026 by an APRA delegate, registered 29 April 2026; it revokes determination No. 2 of 2023 (F2023L01242, status Repealed from 1 July 2026) including the CPS 230 made under it as varied in 2024, and determines a new Prudential Standard CPS 230 Operational Risk Management, which 'commences on 1 July 2026'. Critical operations, tolerance levels, material service providers, 72-hour incident notification. Replaced CPS 231 (outsourcing) and CPS 232. CC BY 4.0 (FRL terms)."
   - id: au-apra-cps234
     title: "APRA Prudential Standard CPS 234 Information Security"
     domain: [resilience, outsourcing]
@@ -145,7 +154,7 @@ instruments:
     machine_readable: false
     formalisation_value: high
     verified: opened
-    notes: "72-hour notification of material information security incidents; third-party information assets. FRL ID to pin."
+    notes: "72-hour notification of material information security incidents; third-party information assets. FRL ID to pin: FRL titles are named by determination number, and a title search for 'Information Security' (2026-12-16) found no match, so the ID needs the APRA page or a full-text search."
   - id: au-spf-act
     title: "Scams Prevention Framework Act 2025 (C2025A00015)"
     domain: [consumer, resilience]
