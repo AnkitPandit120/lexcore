@@ -18,3 +18,4 @@ import Lexcore.AU.CorpAct.S911A
 import Lexcore.EU.AIAct.Art6
 import Lexcore.US.CFR17.Rule504
 import Lexcore.HK.SFO.S114
+import Lexcore.JP.FIEA.Art29

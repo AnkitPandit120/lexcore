@@ -576,6 +576,26 @@
         },
         {
           "affects": [
+            "Lexcore.CA.BankAct.S413.acceptsDeposits"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat prescribed deposits as an exception to s413(1).",
+              "rejected_because": "The definition, and its exclusion, is limited by its words to subsection (3)."
+            }
+          ],
+          "decl": "Lexcore.CA.BankAct.S413.obsPrescribedDeposits",
+          "effect": "None on the verdict.",
+          "id": "ca.bank-act.s413.5-prescribed-deposits",
+          "interpretation": "The exclusion of prescribed deposits is part of the s413(5) definition, which applies \"For the purpose of subsection (3)\" only. Subsection (3) (the deposit ratio duty) is not a rule of this model (see `obsRatioDuty`), so the exclusion is not an exception the model must handle; s413(1) is unaffected (see `obsDeposit`).",
+          "kind": "scope",
+          "provision": "justice-ca:eng/acts/B-1.01/section/413(5)",
+          "provision_sha256": "b9214049edb008a992bbdd4ca21f5ebe81b0041b249d298e1156a39fe6044866",
+          "quote": "but does not include prescribed deposits",
+          "sha256": "b9214049edb008a992bbdd4ca21f5ebe81b0041b249d298e1156a39fe6044866"
+        },
+        {
+          "affects": [
             "Lexcore.CA.BankAct.S413.restriction"
           ],
           "alternatives": [],
@@ -2119,6 +2139,127 @@
           "provision_sha256": "919195b338c0846f3dbed3b92c9cf6b6d7c27650eda1588273b416dace8e1def",
           "quote": "Without prejudice to subsection (1) but subject to subsection (4), no person shall—",
           "sha256": "919195b338c0846f3dbed3b92c9cf6b6d7c27650eda1588273b416dace8e1def"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
+          "decl": "Lexcore.JP.FIEA.Art29.citations",
+          "id": "egov:323AC0000000025/article/29(1)",
+          "provision_sha256": "a4af72f8513c3ef4795b6b130de42ee27a0290ae4537459ddb635de5c75ea44b",
+          "sha256": "a4af72f8513c3ef4795b6b130de42ee27a0290ae4537459ddb635de5c75ea44b"
+        },
+        {
+          "decl": "Lexcore.JP.FIEA.Art29.citations",
+          "id": "egov:323AC0000000025/article/33-2(1)",
+          "provision_sha256": "cabe82a34e2a9cf4ea39ed93c833d85ae783f5bb8f8667a66d71a40cc4507a12",
+          "sha256": "cabe82a34e2a9cf4ea39ed93c833d85ae783f5bb8f8667a66d71a40cc4507a12"
+        }
+      ],
+      "module": "Lexcore.JP.FIEA.Art29",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.JP.FIEA.Art29.conductsBusiness",
+            "Lexcore.JP.FIEA.Art29.rule"
+          ],
+          "alternatives": [
+            {
+              "reading": "Model the acts listed in Art. 2(8) as separate facts.",
+              "rejected_because": "Art. 2(8) is not in the corpus, and its exclusions refer to Cabinet Orders; one fact keeps the dependency visible."
+            }
+          ],
+          "decl": "Lexcore.JP.FIEA.Art29.obsBusiness",
+          "effect": "`rule.applies` is `conductsBusiness`.",
+          "id": "jp.fiea.art29.financial-instruments-business",
+          "interpretation": "\"Financial instruments business\" (金融商品取引業) is defined in Art. 2(8), with its own exclusions; Art. 2(8) is not pinned. Whether the person conducts it is the input fact `conductsBusiness`.",
+          "kind": "definition-dependency",
+          "provision": "egov:323AC0000000025/article/29(1)",
+          "provision_sha256": "a4af72f8513c3ef4795b6b130de42ee27a0290ae4537459ddb635de5c75ea44b",
+          "quote": "金融商品取引業は",
+          "sha256": "a4af72f8513c3ef4795b6b130de42ee27a0290ae4537459ddb635de5c75ea44b"
+        },
+        {
+          "affects": [
+            "Lexcore.JP.FIEA.Art29.rule"
+          ],
+          "alternatives": [
+            {
+              "reading": "Read the Japanese Law Translation English text.",
+              "rejected_because": "It is not authoritative and not pinned; it may lag behind amendments."
+            }
+          ],
+          "decl": "Lexcore.JP.FIEA.Art29.obsLanguage",
+          "effect": "None beyond the reading above.",
+          "id": "jp.fiea.art29.language",
+          "interpretation": "Only the Japanese text has legal effect, and the model reads it directly. The \"でなければ...できない\" form (\"may not ... unless\") is a prohibition with a single condition, registration. The carve-out marker detector reads English only, so it records no markers for this provision; the routes outside Art. 29 are handled in `obsOtherRoutes`.",
+          "kind": "translation",
+          "provision": "egov:323AC0000000025/article/29(1)",
+          "provision_sha256": "a4af72f8513c3ef4795b6b130de42ee27a0290ae4537459ddb635de5c75ea44b",
+          "quote": "金融商品取引業は、内閣総理大臣の登録を受けた者でなければ、行うことができない。",
+          "sha256": "a4af72f8513c3ef4795b6b130de42ee27a0290ae4537459ddb635de5c75ea44b"
+        },
+        {
+          "affects": [
+            "Lexcore.JP.FIEA.Art29.otherRoutes",
+            "Lexcore.JP.FIEA.Art29.otherRoute"
+          ],
+          "alternatives": [
+            {
+              "reading": "Encode Art. 33-2 registration as an exception that clears Art. 29.",
+              "rejected_because": "That would assert a legal relation between the two articles that the pinned text does not show; marking it fails closed."
+            },
+            {
+              "reading": "Leave other routes out.",
+              "rejected_because": "A registered financial institution would then be reported as violating Art. 29."
+            }
+          ],
+          "decl": "Lexcore.JP.FIEA.Art29.obsOtherRoutes",
+          "effect": "Exception `otherRoutes` (marked, `when` = `otherRoute`).",
+          "id": "jp.fiea.art29.other-routes",
+          "interpretation": "A financial institution (金融機関) that intends to conduct the acts Art. 33-2 lists registers under Art. 33-2, not Art. 29. Art. 29 has no express carve-out in its words, and the route by which Art. 33-2 (with Art. 33) and other provisions of the Act take a person outside Art. 29 is not pinned. The model therefore marks these routes: a person who relies on one gets `escalate`.",
+          "kind": "carve-out",
+          "provision": "egov:323AC0000000025/article/33-2(1)",
+          "provision_sha256": "cabe82a34e2a9cf4ea39ed93c833d85ae783f5bb8f8667a66d71a40cc4507a12",
+          "quote": "金融機関は、次に掲げる行為のいずれかを業として行おうとするとき",
+          "sha256": "cabe82a34e2a9cf4ea39ed93c833d85ae783f5bb8f8667a66d71a40cc4507a12"
+        },
+        {
+          "affects": [
+            "Lexcore.JP.FIEA.Art29.rule"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.JP.FIEA.Art29.obsPenalty",
+          "effect": "None on the verdict.",
+          "id": "jp.fiea.art29.penalty",
+          "interpretation": "The model reports a contravention of Art. 29. The criminal penalties for unregistered business are elsewhere in the Act and are not pinned or modelled.",
+          "kind": "scope",
+          "provision": "egov:323AC0000000025/article/29(1)",
+          "provision_sha256": "a4af72f8513c3ef4795b6b130de42ee27a0290ae4537459ddb635de5c75ea44b",
+          "quote": "行うことができない",
+          "sha256": "a4af72f8513c3ef4795b6b130de42ee27a0290ae4537459ddb635de5c75ea44b"
+        },
+        {
+          "affects": [
+            "Lexcore.JP.FIEA.Art29.registered",
+            "Lexcore.JP.FIEA.Art29.rule"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat any Art. 29 registration as enough, whatever business it covers.",
+              "rejected_because": "The Act registers a person for kinds of business; the model leaves that judgement to the input fact rather than assume either way."
+            }
+          ],
+          "decl": "Lexcore.JP.FIEA.Art29.obsRegistration",
+          "effect": "`rule.violated` is `registered` known false.",
+          "id": "jp.fiea.art29.registration",
+          "interpretation": "\"Only a person registered by the Prime Minister may conduct it\": the rule is violated when the person conducts the business and is known not to be registered. Registration is read as registration covering the business conducted; the kinds of business a registration covers, and the delegation of the Prime Minister's powers to the FSA, are not modelled.",
+          "kind": "scope",
+          "provision": "egov:323AC0000000025/article/29(1)",
+          "provision_sha256": "a4af72f8513c3ef4795b6b130de42ee27a0290ae4537459ddb635de5c75ea44b",
+          "quote": "内閣総理大臣の登録を受けた者でなければ、行うことができない",
+          "sha256": "a4af72f8513c3ef4795b6b130de42ee27a0290ae4537459ddb635de5c75ea44b"
         }
       ]
     },
