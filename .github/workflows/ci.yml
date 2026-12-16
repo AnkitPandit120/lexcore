@@ -103,3 +103,22 @@ jobs:
           grep -q "decide" /tmp/repin.log
           cp /tmp/pinned.lean "$f"
           lake build Lexcore.UK.FSMA.S21
+
+  reservoir:
+    name: reservoir eligibility (lean-action; non-blocking while the repo is private)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # lean-action's check needs: public repo, root lake-manifest.json, an OSI licence GitHub
+      # detects, and at least 2 stars. The first and last cannot hold before launch, so the step
+      # only reports while the repo is private; it becomes blocking as soon as it is public.
+      # Enabling the check publishes nothing (Reservoir indexes public repos on its own).
+      - uses: leanprover/lean-action@v1
+        continue-on-error: ${{ github.event.repository.private }}
+        with:
+          auto-config: false
+          build: false
+          test: false
+          lint: false
+          use-mathlib-cache: false
+          check-reservoir-eligibility: true
