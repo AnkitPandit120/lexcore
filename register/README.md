@@ -92,7 +92,7 @@ The order is set by three tests, in this order:
 | United Kingdom | Corpus connector exists (`legislation-uk`). OGL v3, XML API, authoritative English. FSMA s.21 and the Financial Promotion Order feed the finprom pack. Caveat: the FCA Handbook is not on legislation.gov.uk, so it is hash-only until the FCA's reuse terms are confirmed. |
 | European Union | Corpus connector exists (`eurlex`). Decision 2011/833/EU reuse, English authentic. The MiCA rule pack. Practical note: EUR-Lex HTML returns an HTTP 202 bot challenge, but the Cellar endpoint (`publications.europa.eu/resource/celex/<CELEX>`) returned every OJ text we tried. |
 | United States | Corpus connector exists (`ecfr`). Public domain. SEC offerings and Reg BI packs. FINRA rules are copyrighted, so hash-only. |
-| India | Owner's priority. English statutes are authoritative; s.52(1)(q) of the Copyright Act permits reproducing Acts and gazette matter. Weak points: India Code has no API and is migrating domains, and RBI/SEBI directions are hash-only until their terms are checked. |
+| India | A large market with authoritative English statutes. s.52(1)(q) of the Copyright Act permits reproducing Acts and gazette matter. Weak points: India Code has no API and is migrating domains, and RBI/SEBI directions are hash-only until their terms are checked. |
 | Singapore | Book roadmap. Authoritative English, and SSO clause 13 grants reproduction permission. Conditions: copyright and permission notices, automated extraction only from 03:00 to 07:00 SGT, and the permission is revocable (removal required), so the connector must support purge and fallback to hash-only. MAS instruments are hash-only for now. |
 
 ### Phase 2: machine-readable portals with clear reuse licences (verified)
@@ -194,7 +194,7 @@ Russia is a G20 member, so `ru.yml` lists the main instruments for completeness:
 AML law, the personal data law, the digital financial assets law, the advertising law, Bank of Russia Regulation
 716-P and the national AI strategy decree. The record is neutral and factual. The jurisdiction is **priority 3 and
 `record_only: true`**. No fetch tooling, ingest connector or formalisation work is planned, and every instrument
-stays `unverified`. Revisit only if the owner decides to.
+stays `unverified`. Revisit only if the maintainers decide to.
 
 ## Good first issues
 
@@ -290,4 +290,4 @@ stays `unverified`. Revisit only if the owner decides to.
 - **[au-union] Record AU instruments; no financial work.** Pin the Malabo Convention hash and its ratification status
   list. Cross-link to `za.yml`. Resolve the AUC copyright position before storing any text.
 - **[ru] Russia: record only.** Keep `ru.yml` as a neutral, factual list. No fetch tooling, no ingestion and no
-  formalisation are planned. Close unless the owner reopens it.
+  formalisation are planned. Close unless the maintainers reopen it.
