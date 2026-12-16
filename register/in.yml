@@ -1,0 +1,160 @@
+jurisdiction: India
+code: in
+g20: true
+regulators:
+  - {name: "Reserve Bank of India", url: "https://www.rbi.org.in/"}
+  - {name: "Securities and Exchange Board of India", url: "https://www.sebi.gov.in/"}
+  - {name: "Insurance Regulatory and Development Authority of India", url: "https://irdai.gov.in/"}
+  - {name: "Financial Intelligence Unit - India", url: "https://fiuindia.gov.in/"}
+  - {name: "Ministry of Electronics and Information Technology (DPDP)", url: "https://www.meity.gov.in/"}
+official_language: "hi, en"
+law_portal:
+  name: "India Code (Legislative Department)"
+  url: "https://www.indiacode.nic.in/"
+  api: false
+  api_url: null
+  formats: [pdf, html]
+text_licence:
+  summary: "Copyright Act, 1957 s.52(1)(q) permits reproduction or publication of any Act of a Legislature and matter published in the Official Gazette (unless reproduction is prohibited). India Code carries no explicit open licence."
+  url: null   # to pin: India Code page for the Copyright Act, 1957
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Statutes and gazetted rules: storage OK on the s.52(1)(q) exception (statutory, not a site licence; the India Code
+    disclaimer page was not readable by our fetcher). RBI Master Directions and SEBI circulars are regulator publications,
+    not gazette matter: their reuse status is unclear - pin hash-only until RBI/SEBI website terms are checked. India Code is
+    migrating from indiacode.nic.in (DSpace handles) to indiacode.gov.in (UUID items); pin both URLs where possible.
+official_english: {available: "yes", authoritative: true, url: "https://www.indiacode.nic.in/", licence: "Copyright Act 1957 s.52(1)(q)"}
+instruments:
+  - id: in-pmla
+    title: "Prevention of Money-laundering Act, 2002 (Act No. 15 of 2003)"
+    domain: [aml, crypto]
+    issuer: Parliament
+    type: statute
+    binding: true
+    url: "https://www.indiacode.nic.in/handle/123456789/2036"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Reporting-entity obligations; virtual digital asset service providers were brought within 'person carrying on designated business or profession' by a Ministry of Finance notification of 7 March 2023. Consolidated text as on 27 July 2025 on indiacode.gov.in."
+  - id: in-dpdp-act
+    title: "Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023)"
+    domain: [data]
+    issuer: Parliament
+    type: statute
+    binding: true
+    url: "https://www.indiacode.nic.in/handle/123456789/22037"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: seen
+    notes: "Consent, legitimate uses (s.7), significant data fiduciary duties. No explicit automated-decision right."
+  - id: in-dpdp-rules
+    title: "Digital Personal Data Protection Rules, 2025 (notified 14 November 2025)"
+    domain: [data]
+    issuer: MeitY
+    type: regulation
+    binding: true
+    url: "https://indiacode.gov.in/items/fe07b131-481d-4cc9-bdb5-7bd218ced646"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: seen
+    notes: "18-month phased commencement from notification; breach notification, consent managers, SDF audits. MeitY PDF: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf. A corrigendum is listed on India Code."
+  - id: in-companies-act-s42
+    title: "Companies Act, 2013 (Act No. 18 of 2013) - s.42 private placement and Part I of Chapter III (prospectus)"
+    domain: [securities]
+    issuer: Parliament
+    type: statute
+    binding: true
+    url: "https://www.indiacode.nic.in/handle/123456789/2114"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: seen
+    notes: "Private placement offer limits and conditions; detail in Companies (Prospectus and Allotment of Securities) Rules, 2014."
+  - id: in-sebi-icdr
+    title: "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018"
+    domain: [securities, consumer]
+    issuer: SEBI
+    type: regulation
+    binding: true
+    url: "https://www.sebi.gov.in/legal/regulations"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Eligibility, disclosure, advertisement rules for public issues. Direct URL to latest consolidated version to be pinned (SEBI publishes amended versions as separate pages)."
+  - id: in-sebi-cscrf
+    title: "SEBI Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (circular SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113, 20 August 2024)"
+    domain: [resilience, outsourcing]
+    issuer: SEBI
+    type: circular
+    binding: true
+    url: "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Category-based obligations, incident reporting, third-party accountability. Clarified by later circulars (2024-2025) and FAQs of 11 June 2025."
+  - id: in-rbi-kyc-md
+    title: "RBI Master Direction - Know Your Customer (KYC) Direction, 2016 (DBR.AML.BC.No.81/14.01.001/2015-16)"
+    domain: [aml]
+    issuer: RBI
+    type: circular
+    binding: true
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Updated repeatedly (latest seen: 14 August 2025). RBI consolidated many Master Directions into entity-wise Directions in late 2025 - confirm whether this MD has been superseded before pinning."
+  - id: in-rbi-it-outsourcing
+    title: "RBI Master Direction on Outsourcing of Information Technology Services (DoS.CO.CSITEG/SEC.1/31.01.015/2023-24, 10 April 2023)"
+    domain: [outsourcing]
+    issuer: RBI
+    type: circular
+    binding: true
+    url: "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12486"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Effective 1 October 2023; cloud and SOC appendices; audit rights over offshore providers; exit strategy."
+  - id: in-rbi-free-ai
+    title: "RBI Report: Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI), August 2025"
+    domain: [ai]
+    issuer: RBI (committee report)
+    type: guidance
+    binding: false
+    url: "https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1306"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: opened
+    notes: "7 Sutras and 26 recommendations; not a direction. Track for follow-on binding directions."
+  - id: in-rbi-it-governance
+    title: "RBI Master Direction on Information Technology Governance, Risk, Controls and Assurance Practices (November 2023)"
+    domain: [resilience, accountability]
+    issuer: RBI
+    type: circular
+    binding: true
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Board IT strategy committee, BCP/DR, incident handling. Direct id URL not yet confirmed."
+  - id: in-rbi-digital-lending
+    title: "RBI (Digital Lending) Directions, 2025"
+    domain: [consumer, data, ai]
+    issuer: RBI
+    type: circular
+    binding: true
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Key fact statement, cooling-off, data collection limits for lending apps. Issued May 2025 replacing 2022 guidelines (to confirm); direct URL to pin."
+priority: 1

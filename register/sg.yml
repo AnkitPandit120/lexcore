@@ -1,0 +1,148 @@
+jurisdiction: Singapore
+code: sg
+g20: false
+regulators:
+  - {name: "Monetary Authority of Singapore", url: "https://www.mas.gov.sg/"}
+  - {name: "Personal Data Protection Commission", url: "https://www.pdpc.gov.sg/"}
+official_language: en
+law_portal:
+  name: "Singapore Statutes Online (Attorney-General's Chambers)"
+  url: "https://sso.agc.gov.sg/"
+  api: false
+  api_url: null
+  formats: [html, pdf]
+text_licence:
+  summary: "Singapore Government copyright. SSO Terms of Use clause (13) grants SSO users permission to use/reproduce any Singapore legislation in any print or electronic material or platform, commercial or non-commercial, subject to conditions."
+  url: "https://sso.agc.gov.sg/Terms-of-Use"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Opened 2026-12 (clause 13 read in full). Conditions: (a) state that the legislation is subject to Singapore Government
+    copyright and reproduced with AGC's permission, and that users may check SSO for the latest version; (b) producers are
+    responsible for accuracy; (c) no suggestion of AGC endorsement, no undue load; (d) automated extraction only between
+    3 a.m. and 7 a.m. Singapore time, not abusive or deceptive. The permission is revocable (cl. 14) and on revocation
+    reproduced text must be removed (cl. 16) - so lexcore must be able to purge sg text and fall back to hash-only.
+    SSO text is unofficial (cl. 8; Interpretation Act s.48 does not apply). MAS notices/guidelines on mas.gov.sg are NOT
+    covered by this permission: hash-only until MAS website terms are confirmed.
+official_english: {available: "yes", authoritative: true, url: "https://sso.agc.gov.sg/", licence: "Singapore Government copyright; SSO Terms of Use cl. 13", note: "English is the language of legislation, but the SSO consolidation itself is not the authoritative text"}
+instruments:
+  - id: sg-sfa
+    title: "Securities and Futures Act 2001"
+    domain: [securities, consumer]
+    issuer: Parliament / MAS
+    type: statute
+    binding: true
+    url: "https://sso.agc.gov.sg/Act/SFA2001"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Part 13 offers of securities: prospectus requirement and exemptions (small offers s.272A, private placements s.272B, institutional/accredited investors s.274/275). Highly conditional; strong offerings rule-pack fit."
+  - id: sg-fsma2022
+    title: "Financial Services and Markets Act 2022"
+    domain: [crypto, aml, resilience]
+    issuer: Parliament / MAS
+    type: statute
+    binding: true
+    url: "https://sso.agc.gov.sg/Act/FSMA2022"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Part 9 digital token service providers (licensing of Singapore entities serving only overseas customers, in force 30 June 2025); technology risk powers."
+  - id: sg-psa
+    title: "Payment Services Act 2019"
+    domain: [crypto, aml, consumer]
+    issuer: Parliament / MAS
+    type: statute
+    binding: true
+    url: "https://sso.agc.gov.sg/Act/PSA2019"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Digital payment token service licensing; consumer protection measures for DPT services."
+  - id: sg-pdpa
+    title: "Personal Data Protection Act 2012"
+    domain: [data]
+    issuer: Parliament / PDPC
+    type: statute
+    binding: true
+    url: "https://sso.agc.gov.sg/Act/PDPA2012"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Consent, notification, mandatory breach notification (Part 6A). PDPC Advisory Guidelines on use of personal data in AI recommendation and decision systems (2024) are a related non-binding instrument."
+  - id: sg-mas-ai-rm
+    title: "MAS Guidelines on Artificial Intelligence Risk Management (consultation P017-2025; response published 2026)"
+    domain: [ai, outsourcing]
+    issuer: MAS
+    type: guidance
+    binding: false
+    url: "https://www.mas.gov.sg/publications/consultations/2025/consultation-paper-on-guidelines-on-artificial-intelligence-risk-management"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Applies to all FIs; AI inventory, risk materiality (impact, complexity, reliance), lifecycle controls, third-party AI, covers GenAI and AI agents. Final guidelines and effective date to be pinned from the MAS response document. Central to the AI-agents-in-banking book."
+  - id: sg-mas-trm
+    title: "MAS Technology Risk Management Guidelines (January 2021)"
+    domain: [resilience, outsourcing]
+    issuer: MAS
+    type: guidance
+    binding: false
+    url: "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Read with the binding technology risk management and cyber hygiene notices (e.g. Notice 644 for banks; incident notification timelines)."
+  - id: sg-mas-outsourcing
+    title: "MAS Guidelines on Outsourcing (Banks) and MAS Notice 658 on Management of Outsourced Relevant Services for Banks"
+    domain: [outsourcing]
+    issuer: MAS
+    type: guidance
+    binding: true
+    url: "https://www.mas.gov.sg/regulation/guidelines"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Notice 658 is binding; guidelines are not. Separate guidelines for non-bank FIs. Direct URLs to pin."
+  - id: sg-mas-626
+    title: "MAS Notice 626 - Prevention of Money Laundering and Countering the Financing of Terrorism (Banks)"
+    domain: [aml]
+    issuer: MAS
+    type: regulation
+    binding: true
+    url: "https://www.mas.gov.sg/regulation/notices"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "CDD, simplified/enhanced CDD triggers, wire transfers. Parallel notice PSN02 for payment service providers (DPT). Direct URL to pin."
+  - id: sg-mas-iac
+    title: "MAS Guidelines on Individual Accountability and Conduct (2020)"
+    domain: [accountability]
+    issuer: MAS
+    type: guidance
+    binding: false
+    url: "https://www.mas.gov.sg/regulation/guidelines"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: unverified
+    notes: "Senior managers, material risk personnel, conduct standards. Direct URL to pin."
+  - id: sg-mas-dpt-consumer
+    title: "MAS Guidelines on Consumer Protection Measures by Digital Payment Token Service Providers"
+    domain: [crypto, consumer]
+    issuer: MAS
+    type: guidance
+    binding: false
+    url: "https://www.mas.gov.sg/regulation/guidelines"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Risk awareness assessment, no incentives, segregation of customer assets; earlier guidelines restrict DPT marketing to the public. Direct URL to pin."
+priority: 1
