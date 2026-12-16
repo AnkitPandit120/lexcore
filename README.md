@@ -16,9 +16,11 @@ It has two halves:
   (`Provision.lean`, plus the generated `Lexcore/Corpus/`), observations (`Observation.lean`), and
   the formalisations (`Lexcore/<jurisdiction>/<instrument>/<section>.lean`).
 
-The corpus covers the UK (FSMA 2000 s21 and the Financial Promotion Order 2005), the EU (MiCA,
-Regulation (EU) 2023/1114) and the US (17 CFR: Rule 144, Regulation D, Rule 15c3-5, Regulation
-Best Interest and others; 15 U.S.C. 77e and 77q, Securities Act sections 5 and 17). The aim is
+The corpus covers the UK (FSMA 2000 s21, the Financial Promotion Order 2005 and the Money
+Laundering Regulations 2017), the EU (MiCA, DORA, the AI Act, the AML Regulation 2024/1624 and
+the Transfer of Funds Regulation 2023/1113) and the US (17 CFR: Rule 144, Regulation D,
+Regulation S, Rule 15c3-5, Regulation Best Interest and others; 15 U.S.C. 77e and 77q,
+Securities Act sections 5 and 17). The aim is
 to cover as many G20 economies as possible. Beyond those three, the corpus pins Canadian federal
 law (Bank Act s413, English and French) from the Department of Justice XML, Australian
 Commonwealth law (Corporations Act 2001 s911A) from the Federal Register of Legislation,,
@@ -36,6 +38,20 @@ Formalisations so far:
   condition of the Rule 144 safe harbour ((c)-(i) and the Preliminary Note), for affiliates and
   non-affiliates, with proofs that it agrees with the (b)(1) model (`refines_b1`,
   `b1_available_clears`).
+- [`Lexcore/UK/FPO/Investors.lean`](Lexcore/UK/FPO/Investors.lean): the Financial Promotion
+  Order's high net worth and sophisticated investor exemptions (arts 48, 50 and 50A), added to
+  the s21 rule, with a proof that they supply the s21 module's Treasury-order input.
+- [`Lexcore/US/CFR17/Rule504.lean`](Lexcore/US/CFR17/Rule504.lean): the Rule 504 exemption
+  (eligible issuers, the USD 10 million limit, bad actors, and the 502(a), (c) and (d)
+  conditions with the 504(b)(1) state routes), with Rule 508 insignificant deviations.
+- [`Lexcore/EU/MiCA/Art16.lean`](Lexcore/EU/MiCA/Art16.lean),
+  [`Art59.lean`](Lexcore/EU/MiCA/Art59.lean) and [`Art67.lean`](Lexcore/EU/MiCA/Art67.lean):
+  MiCA's restriction on offering asset-referenced tokens, the crypto-asset service provider
+  authorisation requirement, and CASP prudential minimums (Annex IV classes and the overheads
+  test), with the Art 143 transitional regimes.
+- [`Lexcore/EU/AIAct/Art6.lean`](Lexcore/EU/AIAct/Art6.lean): AI Act high-risk classification
+  for Annex III point 5(b)-(c) (creditworthiness and insurance pricing) with the Art 6(3)
+  derogation and its profiling limit.
 - [`Lexcore/CA/BankAct/S413.lean`](Lexcore/CA/BankAct/S413.lean): the Canadian Bank Act's
   restriction on deposit taking (s413(1)) and its three permitted routes, read from the English
   and French texts (both authoritative, both pinned).

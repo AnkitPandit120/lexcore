@@ -71,7 +71,7 @@ instruments:
     machine_readable: true
     formalisation_value: high
     verified: opened
-    notes: "CDD, EDD triggers, cryptoasset business registration (reg. 14A), travel rule (Part 7A). Highly conditional text."
+    notes: "CDD, EDD triggers, cryptoasset business registration (reg. 14A), travel rule (Part 7A). Highly conditional text. Pinned whole via legislation-uk (corpus/legislation-uk/uksi-2017-692.jsonl, as of 2026-06-30, 3339 provisions); CDD (regs 27-38) not yet formalised."
   - id: gb-dpa2018
     title: "Data Protection Act 2018 (2018 c. 12)"
     domain: [data]

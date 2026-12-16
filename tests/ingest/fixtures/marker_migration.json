@@ -4,7 +4,7 @@
  "totals": {
   "added": 0,
   "removed": 0,
-  "unchanged": 3037,
+  "unchanged": 3541,
   "reclassified": 0
  },
  "docs": [
@@ -966,6 +966,50 @@
     "transitional": 13,
     "unless": 6,
     "without_prejudice": 4
+   }
+  },
+  {
+   "path": "legislation-uk/uksi-2017-692.jsonl",
+   "doc": "uksi/2017/692",
+   "provisions": 3339,
+   "provisions_without_context": 0,
+   "markers_before": 504,
+   "markers_after": 504,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 504,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "cross_ref_exception": 5,
+    "does_not_apply": 78,
+    "except": 36,
+    "exemption": 192,
+    "notwithstanding": 2,
+    "other_than": 46,
+    "provided_that": 24,
+    "reasonable_belief": 7,
+    "save_where": 1,
+    "subject_to": 48,
+    "transitional": 27,
+    "unless": 31,
+    "without_prejudice": 7
+   },
+   "after_by_kind": {
+    "cross_ref_exception": 5,
+    "does_not_apply": 78,
+    "except": 36,
+    "exemption": 192,
+    "notwithstanding": 2,
+    "other_than": 46,
+    "provided_that": 24,
+    "reasonable_belief": 7,
+    "save_where": 1,
+    "subject_to": 48,
+    "transitional": 27,
+    "unless": 31,
+    "without_prejudice": 7
    }
   },
   {

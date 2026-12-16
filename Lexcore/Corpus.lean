@@ -31,6 +31,7 @@ import Lexcore.Corpus.JusticeCA.B_1_01_art413_fr
 import Lexcore.Corpus.LegislationAU.C2004A00818_s911A
 import Lexcore.Corpus.LegislationUK.Ukpga_2000_8_s21
 import Lexcore.Corpus.LegislationUK.Uksi_2005_1529
+import Lexcore.Corpus.LegislationUK.Uksi_2017_692
 import Lexcore.Corpus.Uscode.USC15_77e
 import Lexcore.Corpus.Uscode.USC15_77q
 
@@ -80,6 +81,7 @@ def all : List Provision :=
   Lexcore.Corpus.LegislationAU.C2004A00818_s911A.all ++
   Lexcore.Corpus.LegislationUK.Ukpga_2000_8_s21.all ++
   Lexcore.Corpus.LegislationUK.Uksi_2005_1529.all ++
+  Lexcore.Corpus.LegislationUK.Uksi_2017_692.all ++
   Lexcore.Corpus.Uscode.USC15_77e.all ++
   Lexcore.Corpus.Uscode.USC15_77q.all ++
   []
