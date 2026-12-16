@@ -1,0 +1,87 @@
+name: API docs
+
+# Builds the doc-gen4 API reference from the nested docbuild/ project and uploads it as a build
+# artifact (api-docs). It is not deployed: GitHub Pages is turned on at launch, when the
+# repository is public (see docs/api-docs.md).
+
+on:
+  push:
+    paths:
+      - "Lexcore/**"
+      - "Lexcore.lean"
+      - "lakefile.toml"
+      - "lake-manifest.json"
+      - "lean-toolchain"
+      - "docbuild/**"
+      - ".github/workflows/docs.yml"
+  pull_request:
+    paths:
+      - "Lexcore/**"
+      - "Lexcore.lean"
+      - "lakefile.toml"
+      - "lake-manifest.json"
+      - "lean-toolchain"
+      - "docbuild/**"
+      - ".github/workflows/docs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: api-docs-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  docs:
+    name: doc-gen4 (lake build Lexcore:docs)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ELAN_VERSION: v4.5.0
+      # sha256 of elan-x86_64-unknown-linux-gnu.tar.gz for ELAN_VERSION (verified before use)
+      ELAN_SHA256: 797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4
+    steps:
+      - uses: actions/checkout@v4
+      - name: docbuild uses the library's toolchain
+        run: |
+          test "$(tr -d '[:space:]' < lean-toolchain)" = "$(tr -d '[:space:]' < docbuild/lean-toolchain)" || {
+            echo "docbuild/lean-toolchain differs from lean-toolchain: bump both (and doc-gen4's rev)"; exit 1
+          }
+          tc="$(tr -d '[:space:]' < lean-toolchain)"
+          grep -q "^rev = \"${tc#leanprover/lean4:}\"$" docbuild/lakefile.toml || {
+            echo "docbuild/lakefile.toml: doc-gen4 rev must equal the toolchain tag ${tc#leanprover/lean4:}"; exit 1
+          }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.elan
+          key: elan-${{ env.ELAN_VERSION }}-${{ hashFiles('lean-toolchain') }}
+      - name: Install elan (pinned release, checksum verified) and the Lean toolchain
+        run: |
+          if [ ! -x "$HOME/.elan/bin/lake" ]; then
+            curl -sSfL -o /tmp/elan.tar.gz \
+              "https://github.com/leanprover/elan/releases/download/${ELAN_VERSION}/elan-x86_64-unknown-linux-gnu.tar.gz"
+            echo "${ELAN_SHA256}  /tmp/elan.tar.gz" | sha256sum -c -
+            tar xzf /tmp/elan.tar.gz -C /tmp
+            /tmp/elan-init -y --no-modify-path --default-toolchain "$(tr -d '[:space:]' < lean-toolchain)"
+          fi
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      # doc-gen4 and its dependencies live in .lake/packages (docbuild's packagesDir); caching
+      # them by docbuild's manifest skips recompiling doc-gen4 on every run.
+      - uses: actions/cache@v4
+        with:
+          path: .lake/packages
+          key: docgen-${{ hashFiles('lean-toolchain', 'docbuild/lake-manifest.json') }}
+      - name: lake build Lexcore:docs
+        working-directory: docbuild
+        run: lake build Lexcore:docs
+      - name: The Lexcore pages were generated
+        run: |
+          test -s docbuild/.lake/build/doc/Lexcore/UK/FSMA/S21.html
+          du -sh docbuild/.lake/build/doc
+      - uses: actions/upload-artifact@v4
+        with:
+          name: api-docs
+          path: docbuild/.lake/build/doc
+          retention-days: 7
+          if-no-files-found: error

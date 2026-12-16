@@ -20,7 +20,7 @@ path = "../"
 [[require]]
 scope = "leanprover"
 name = "doc-gen4"
-rev = "v4.36.0"   # match lean-toolchain; bump together
+rev = "v4.37.0"   # match lean-toolchain; bump together
 ```
 
 Then run `cd docbuild && lake update doc-gen4 && lake build Lexcore:docs`. Output lands in `docbuild/.lake/build/doc/`.
@@ -34,8 +34,8 @@ Things to know:
 **What makes doc-gen4 output useful for lexcore.** Every `Provision`, `Observation` and corpus declaration should carry a docstring. Lead with the citation (instrument, section, version date), then the source URL and the text hash. doc-gen4 renders docstrings as Markdown, so the API site doubles as a browsable, hyperlinked register. Enforce this with a docstring check in CI (see [dependencies and linters](dependencies-linters.md)). Generated corpus files should emit their docstrings from the register.
 
 **Plan** ([#65](https://github.com/esploro-group/lexcore/issues/65))
-- Build docs in CI on every PR.
-- Deploy on push to `main` to GitHub Pages. Deploy with `upload-pages-artifact` + `deploy-pages`, and set Pages' source to "GitHub Actions" ([math_physics_theory PR #4](https://github.com/math-physics-lab/math_physics_theory/pull/4)).
+- Build docs in CI on every PR. Done: `docbuild/` and `.github/workflows/docs.yml`, which uploads the site as a build artifact (see [API docs](../api-docs.md)).
+- At launch, deploy on push to `main` to GitHub Pages. Deploy with `upload-pages-artifact` + `deploy-pages`, and set Pages' source to "GitHub Actions" ([math_physics_theory PR #4](https://github.com/math-physics-lab/math_physics_theory/pull/4)).
 
 ## Verso: narrative docs and website
 

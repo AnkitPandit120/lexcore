@@ -1,0 +1,19 @@
+# API docs for lexcore (doc-gen4). A nested project, so doc-gen4 never enters lexcore's own
+# manifest and downstream users never download it. See docs/api-docs.md.
+#
+#   cd docbuild && lake build Lexcore:docs      # output: docbuild/.lake/build/doc/
+#
+# Bump `rev` together with ../lean-toolchain, then run `lake update doc-gen4` here.
+name = "docbuild"
+reservoir = false
+version = "0.1.0"
+packagesDir = "../.lake/packages"
+
+[[require]]
+scope = "leanprover"
+name = "doc-gen4"
+rev = "v4.37.0"
+
+[[require]]
+name = "lexcore"
+path = "../"
