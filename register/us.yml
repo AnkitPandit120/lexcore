@@ -50,7 +50,7 @@ instruments:
     machine_readable: true
     formalisation_value: high
     verified: opened
-    notes: "Accredited investor definition (230.501), Rule 506(b)/(c), bad actor disqualification (506(d)), general solicitation conditions. Enumerated conditions; very high formalisation value. In the corpus: every section of Regulation D, 17 CFR 230.500-230.508 (230.505 is reserved and has no text), from the eCFR connector."
+    notes: "Accredited investor definition (230.501), Rule 506(b)/(c), bad actor disqualification (506(d)), general solicitation conditions. Enumerated conditions; very high formalisation value. In the corpus: every section of Regulation D, 17 CFR 230.500-230.508 (230.505 is reserved and has no text), from the eCFR connector. Rule 504 with 230.508 formalised in Lexcore/US/CFR17/Rule504.lean."
   - id: us-rule144
     title: "Rule 144 - Persons deemed not to be engaged in a distribution (17 CFR 230.144)"
     domain: [securities]

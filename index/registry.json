@@ -2726,6 +2726,347 @@
           "sha256": "9466f7f8050b414f142a2f5c5b2cb33077991624cda06b536367829ca6f9d24e"
         }
       ]
+    },
+    {
+      "citations": [
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.504(a)",
+          "provision_sha256": "54a19da60cd88063a6d2d0cac1ed0afb17ab12c17f944469b7ba0bfee5f7cd7d",
+          "sha256": "54a19da60cd88063a6d2d0cac1ed0afb17ab12c17f944469b7ba0bfee5f7cd7d"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.504(a)(1)",
+          "provision_sha256": "633a504f03c49f9d88623d06a08c29437b3e01b2dbc45865f631c8edc64a6389",
+          "sha256": "633a504f03c49f9d88623d06a08c29437b3e01b2dbc45865f631c8edc64a6389"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.504(a)(2)",
+          "provision_sha256": "b9a454be4da6053824474ed149b816cb6fa9fc78aa223df6c1582cb25096356d",
+          "sha256": "b9a454be4da6053824474ed149b816cb6fa9fc78aa223df6c1582cb25096356d"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.504(a)(3)",
+          "provision_sha256": "8400bdfd397ffbc439ced993b764d333f2e8af20a818fc463e02b35b537952ae",
+          "sha256": "8400bdfd397ffbc439ced993b764d333f2e8af20a818fc463e02b35b537952ae"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.504(b)(1)",
+          "provision_sha256": "b638f88e1e660469a9822c8f9310e8e44b7aa7cfaf8570a2ce7cc84754aae020",
+          "sha256": "b638f88e1e660469a9822c8f9310e8e44b7aa7cfaf8570a2ce7cc84754aae020"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.504(b)(1)(i)",
+          "provision_sha256": "c6c593bdb04cca72ee2270e8d9e8a3f4e2818faac0c91cdfacb2faa56662a50f",
+          "sha256": "c6c593bdb04cca72ee2270e8d9e8a3f4e2818faac0c91cdfacb2faa56662a50f"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.504(b)(1)(ii)",
+          "provision_sha256": "c22f626f5d7a7a00f757e2ee5dfb70be636ac9e981d213a5fe9cd99c35fec93f",
+          "sha256": "c22f626f5d7a7a00f757e2ee5dfb70be636ac9e981d213a5fe9cd99c35fec93f"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.504(b)(1)(iii)",
+          "provision_sha256": "0713572e03290a459bdddfc42d7ec2ccaf429d49dbf729865d6f29b5f6f1085d",
+          "sha256": "0713572e03290a459bdddfc42d7ec2ccaf429d49dbf729865d6f29b5f6f1085d"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.504(b)(2)",
+          "provision_sha256": "c30b0bb0b0a882c31703284ce2ac8dabf0a50e21cee85581976b87fcc967abbb",
+          "sha256": "c30b0bb0b0a882c31703284ce2ac8dabf0a50e21cee85581976b87fcc967abbb"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.504(b)(2)[instruction]",
+          "provision_sha256": "632d91b9bcf832aa316db4666b52f59e56233a16bc16e7ca177eb47a5a78b4ad",
+          "sha256": "632d91b9bcf832aa316db4666b52f59e56233a16bc16e7ca177eb47a5a78b4ad"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.504(b)(3)",
+          "provision_sha256": "5d39266c176bc4690fb9c3fb868a41e74643b2cf3968505555a5d0564626f255",
+          "sha256": "5d39266c176bc4690fb9c3fb868a41e74643b2cf3968505555a5d0564626f255"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.502(a)",
+          "provision_sha256": "eeaa6e9103b39ccf67e9797c8d57558d001f201146b00b572f44bb274a007662",
+          "sha256": "eeaa6e9103b39ccf67e9797c8d57558d001f201146b00b572f44bb274a007662"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.502(c)",
+          "provision_sha256": "935e26bc059c74f83ecd8271554d9ee5db3d8ca85e7049174f160ec059494a52",
+          "sha256": "935e26bc059c74f83ecd8271554d9ee5db3d8ca85e7049174f160ec059494a52"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.502(d)",
+          "provision_sha256": "6b2cf76cc7e41acb71a7ed11cedc376c1885ce025bd9b4339997217be0d5405d",
+          "sha256": "6b2cf76cc7e41acb71a7ed11cedc376c1885ce025bd9b4339997217be0d5405d"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.508(a)",
+          "provision_sha256": "166edfe647aebf7eb2e6ec5c8638fd57e8f8c99d3e60c6ff2a6fbf65e47fd3ce",
+          "sha256": "166edfe647aebf7eb2e6ec5c8638fd57e8f8c99d3e60c6ff2a6fbf65e47fd3ce"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.508(a)(1)",
+          "provision_sha256": "dc9f7b60e26600b5b5ca8f42b8ebb53e3ab789afd7a957a79336c82f790538ee",
+          "sha256": "dc9f7b60e26600b5b5ca8f42b8ebb53e3ab789afd7a957a79336c82f790538ee"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.508(a)(2)",
+          "provision_sha256": "7176d308a70cd9d4cfb28a7e2a89d2c54c3c20405a7ba4d8f2b2ec6b4eb4f4fb",
+          "sha256": "7176d308a70cd9d4cfb28a7e2a89d2c54c3c20405a7ba4d8f2b2ec6b4eb4f4fb"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.508(a)(3)",
+          "provision_sha256": "b189be40ba0f06b32666fd1078bfb415a5aee6f6115b17a2b1bf74c160423ab6",
+          "sha256": "b189be40ba0f06b32666fd1078bfb415a5aee6f6115b17a2b1bf74c160423ab6"
+        },
+        {
+          "decl": "Lexcore.US.CFR17.Rule504.citations",
+          "id": "ecfr:17-CFR-230.508(b)",
+          "provision_sha256": "a70310aee81098e20b14ae7a7c822756d652fe772d87ecc9e5c6f5d5d266ed0e",
+          "sha256": "a70310aee81098e20b14ae7a7c822756d652fe772d87ecc9e5c6f5d5d266ed0e"
+        }
+      ],
+      "module": "Lexcore.US.CFR17.Rule504",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.meets502a",
+            "Lexcore.US.CFR17.Rule504.meets502c",
+            "Lexcore.US.CFR17.Rule504.meets502d",
+            "Lexcore.US.CFR17.Rule504.stateRoute",
+            "Lexcore.US.CFR17.Rule504.stateRouteExc",
+            "Lexcore.US.CFR17.Rule504.integration",
+            "Lexcore.US.CFR17.Rule504.solicitation",
+            "Lexcore.US.CFR17.Rule504.resale"
+          ],
+          "alternatives": [
+            {
+              "reading": "Encode the three state routes as separate facts.",
+              "rejected_because": "They have the same effect here (disapplying 502(c) and (d)); their content is state law, outside the corpus."
+            }
+          ],
+          "decl": "Lexcore.US.CFR17.Rule504.obs502",
+          "effect": "Rules `integration`, `solicitation`, `resale`; exception `stateRouteExc` on the last two.",
+          "id": "us.cfr17.rule504.conditions-of-502",
+          "interpretation": "The 230.502 conditions are three input facts (integration, no general solicitation, resale limits). 230.501 supplies definitions only and is applied in computing the facts. The (b)(1)(i)-(iii) state routes are one input fact; when it holds, 502(c) and 502(d) do not apply.",
+          "kind": "cross-reference",
+          "provision": "ecfr:17-CFR-230.504(b)(1)",
+          "provision_sha256": "b638f88e1e660469a9822c8f9310e8e44b7aa7cfaf8570a2ce7cc84754aae020",
+          "quote": "offers and sales must satisfy the terms and conditions of §§ 230.501 and 230.502 (a), (c) and (d), except that the provisions of § 230.502 (c) and (d) will not apply",
+          "sha256": "b638f88e1e660469a9822c8f9310e8e44b7aa7cfaf8570a2ce7cc84754aae020"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.deviation508",
+            "Lexcore.US.CFR17.Rule504.notProtective",
+            "Lexcore.US.CFR17.Rule504.insignificant",
+            "Lexcore.US.CFR17.Rule504.goodFaith",
+            "Lexcore.US.CFR17.Rule504.integration",
+            "Lexcore.US.CFR17.Rule504.resale"
+          ],
+          "alternatives": [
+            {
+              "reading": "230.508 applies to every term, condition or requirement of 230.504, including (a) and (b)(3).",
+              "rejected_because": "Possible on the words (\"a term, condition or requirement of § 230.504\"); the model takes the narrower reading so that it never reports an ineligible issuer's offering as available. Flagged for legal review."
+            }
+          ],
+          "decl": "Lexcore.US.CFR17.Rule504.obs508",
+          "effect": "Exception `deviation508` on `integration` and `resale`.",
+          "id": "us.cfr17.rule504.insignificant-deviations",
+          "interpretation": "230.508 is an exception to the integration (502(a)) and resale (502(d)) rules: the three 508(a) facts together save the exemption for this purchaser. It is not attached to the issuer-eligibility rule ((a)) or the bad-actor rule ((b)(3)): those say for which issuers \"no exemption ... shall be available\", which the model reads as not being a term or condition the relying person can deviate from.",
+          "kind": "ambiguity",
+          "provision": "ecfr:17-CFR-230.508(a)",
+          "provision_sha256": "166edfe647aebf7eb2e6ec5c8638fd57e8f8c99d3e60c6ff2a6fbf65e47fd3ce",
+          "quote": "will not result in the loss of the exemption from the requirements of section 5 of the Act for any offer or sale to a particular individual or entity, if the person relying on the exemption shows:",
+          "sha256": "166edfe647aebf7eb2e6ec5c8638fd57e8f8c99d3e60c6ff2a6fbf65e47fd3ce"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.deviation508"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule504.obs508Actionable",
+          "effect": "None on the rules; it limits what `compliant` means.",
+          "id": "us.cfr17.rule504.deviation-still-actionable",
+          "interpretation": "When 508 saves the exemption, the failure is still actionable by the Commission. The model answers only whether the exemption is available; `compliant` does not mean the deviation is lawful.",
+          "kind": "scope",
+          "provision": "ecfr:17-CFR-230.508(b)",
+          "provision_sha256": "a70310aee81098e20b14ae7a7c822756d652fe772d87ecc9e5c6f5d5d266ed0e",
+          "quote": "the failure to comply shall nonetheless be actionable by the Commission under section 20 of the Act.",
+          "sha256": "a70310aee81098e20b14ae7a7c822756d652fe772d87ecc9e5c6f5d5d266ed0e"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.solicitation",
+            "Lexcore.US.CFR17.Rule504.aggregateLimit"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule504.obs508Significant",
+          "effect": "`solicitation` and `aggregateLimit` have no 508 exception (`deviation_never_saves_limit_or_solicitation`).",
+          "id": "us.cfr17.rule504.deemed-significant",
+          "interpretation": "A general-solicitation failure (502(c)) or an aggregate-limit failure (504(b)(2)) is deemed significant, so 508 can never save it. The model does not attach `deviation508` to those rules.",
+          "kind": "carve-out",
+          "provision": "ecfr:17-CFR-230.508(a)(2)",
+          "provision_sha256": "7176d308a70cd9d4cfb28a7e2a89d2c54c3c20405a7ba4d8f2b2ec6b4eb4f4fb",
+          "quote": "any failure to comply with paragraph (c) of § 230.502, paragraph (b)(2) of § 230.504 and paragraph (b)(2)(i) of § 230.506 shall be deemed to be significant to the offering as a whole",
+          "sha256": "7176d308a70cd9d4cfb28a7e2a89d2c54c3c20405a7ba4d8f2b2ec6b4eb4f4fb"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.stateRoute"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule504.obsAccredited",
+          "effect": "No separate fact.",
+          "id": "us.cfr17.rule504.state-route-accredited",
+          "interpretation": "The third state route requires sales only to accredited investors; that requirement is part of the input `stateRoute`, which is false if any sale under that route is to a non-accredited investor.",
+          "kind": "carve-out",
+          "provision": "ecfr:17-CFR-230.504(b)(1)(iii)",
+          "provision_sha256": "0713572e03290a459bdddfc42d7ec2ccaf429d49dbf729865d6f29b5f6f1085d",
+          "quote": "so long as sales are made only to “accredited investors” as defined in § 230.501(a).",
+          "sha256": "0713572e03290a459bdddfc42d7ec2ccaf429d49dbf729865d6f29b5f6f1085d"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.badActor",
+            "Lexcore.US.CFR17.Rule504.badActorRule"
+          ],
+          "alternatives": [
+            {
+              "reading": "Failure to disclose pre-2017 bad-actor events makes the exemption unavailable.",
+              "rejected_because": "The proviso says disclosure \"shall be required\"; it does not say the exemption is unavailable without it."
+            }
+          ],
+          "decl": "Lexcore.US.CFR17.Rule504.obsBadActor",
+          "effect": "Rule `badActorRule`: violated = badActor.",
+          "id": "us.cfr17.rule504.bad-actor",
+          "interpretation": "Whether the issuer would be disqualified under 230.506(d) (with its own exceptions and the January 20, 2017 date) is an input fact. The disclosure of earlier events under 230.506(e) is a separate duty, not a condition of availability, and is not encoded.",
+          "kind": "cross-reference",
+          "provision": "ecfr:17-CFR-230.504(b)(3)",
+          "provision_sha256": "5d39266c176bc4690fb9c3fb868a41e74643b2cf3968505555a5d0564626f255",
+          "quote": "No exemption under this section shall be available for the securities of any issuer if such issuer would be subject to disqualification under § 230.506(d) on or after January 20, 2017",
+          "sha256": "5d39266c176bc4690fb9c3fb868a41e74643b2cf3968505555a5d0564626f255"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.issuerReporting",
+            "Lexcore.US.CFR17.Rule504.investmentCompany",
+            "Lexcore.US.CFR17.Rule504.blankCheck",
+            "Lexcore.US.CFR17.Rule504.ineligibleIssuer"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule504.obsIneligible",
+          "effect": "Rule `ineligibleIssuer`: violated = any [issuerReporting, investmentCompany, blankCheck].",
+          "id": "us.cfr17.rule504.ineligible-issuers",
+          "interpretation": "The three excluded kinds of issuer ((a)(1) reporting, (a)(2) investment company, (a)(3) blank check) are input facts; any one known true makes the exemption unavailable.",
+          "kind": "carve-out",
+          "provision": "ecfr:17-CFR-230.504(a)(3)",
+          "provision_sha256": "8400bdfd397ffbc439ced993b764d333f2e8af20a818fc463e02b35b537952ae",
+          "quote": "A development stage company that either has no specific business plan or purpose or has indicated that its business plan is to engage in a merger or acquisition with an unidentified company or companies, or other entity or person",
+          "sha256": "8400bdfd397ffbc439ced993b764d333f2e8af20a818fc463e02b35b537952ae"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.aggregateCents",
+            "Lexcore.US.CFR17.Rule504.limitCents",
+            "Lexcore.US.CFR17.Rule504.aggregateLimit"
+          ],
+          "alternatives": [
+            {
+              "reading": "Count only the securities sold under 230.504, not those sold in violation of section 5(a).",
+              "rejected_because": "The text deducts sales \"under this § 230.504 or in violation of section 5(a)\"; both are in the sum."
+            },
+            {
+              "reading": "Treat $10,000,000 as an exclusive limit.",
+              "rejected_because": "\"Shall not exceed\" admits a sum equal to the limit."
+            }
+          ],
+          "decl": "Lexcore.US.CFR17.Rule504.obsLimit",
+          "effect": "Rule `aggregateLimit`: violated = aggregateCents > 1 000 000 000.",
+          "id": "us.cfr17.rule504.aggregate-limit",
+          "interpretation": "\"Shall not exceed $10,000,000, less\" the prior and concurrent sales is read as: this offering's aggregate offering price plus those sales is at most $10,000,000 (inclusive). The input is that sum in cents; the 230.501(c) definition and the 12-month look-back are applied outside the model.",
+          "kind": "ambiguity",
+          "provision": "ecfr:17-CFR-230.504(b)(2)",
+          "provision_sha256": "c30b0bb0b0a882c31703284ce2ac8dabf0a50e21cee85581976b87fcc967abbb",
+          "quote": "shall not exceed $10,000,000, less the aggregate offering price for all securities sold within the 12 months before the start of and during the offering",
+          "sha256": "c30b0bb0b0a882c31703284ce2ac8dabf0a50e21cee85581976b87fcc967abbb"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.aggregateCents"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.US.CFR17.Rule504.obsLimitPerTransaction",
+          "effect": "`aggregateCents` is computed as of the transaction assessed.",
+          "id": "us.cfr17.rule504.limit-per-transaction",
+          "interpretation": "A sale that breaks the limit loses the exemption for itself only. The model assesses one transaction, so the sum for an earlier transaction does not include later sales.",
+          "kind": "scope",
+          "provision": "ecfr:17-CFR-230.504(b)(2)[instruction]",
+          "provision_sha256": "632d91b9bcf832aa316db4666b52f59e56233a16bc16e7ca177eb47a5a78b4ad",
+          "quote": "it does not affect the availability of this § 230.504 for the other transactions considered in applying such limitation.",
+          "sha256": "632d91b9bcf832aa316db4666b52f59e56233a16bc16e7ca177eb47a5a78b4ad"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.pack",
+            "Lexcore.US.CFR17.Rule504.scope",
+            "Lexcore.US.CFR17.Rule504.rules"
+          ],
+          "alternatives": [
+            {
+              "reading": "Assess the offering as a whole.",
+              "rejected_because": "230.508(a) saves the exemption \"for any offer or sale to a particular individual or entity\", and the (b)(2) instruction keeps it for earlier sales when a later one breaks the limit; a whole-offering verdict could not express either."
+            }
+          ],
+          "decl": "Lexcore.US.CFR17.Rule504.obsMeaning",
+          "effect": "Pack scope = reliesOn504; six rules, each read as \"unavailable because\".",
+          "id": "us.cfr17.rule504.availability",
+          "interpretation": "Rule 504 is an exemption from section 5, not a prohibition. Each rule fires when the exemption is unavailable for the reason it names; `compliant` means available on the known facts. The model assesses one offer or sale (to one purchaser), because 230.508 and the (b)(2) instruction work transaction by transaction.",
+          "kind": "scope",
+          "provision": "ecfr:17-CFR-230.504(a)",
+          "provision_sha256": "54a19da60cd88063a6d2d0cac1ed0afb17ab12c17f944469b7ba0bfee5f7cd7d",
+          "quote": "Offers and sales of securities that satisfy the conditions in paragraph (b) of this § 230.504 by an issuer that is not:",
+          "sha256": "54a19da60cd88063a6d2d0cac1ed0afb17ab12c17f944469b7ba0bfee5f7cd7d"
+        },
+        {
+          "affects": [
+            "Lexcore.US.CFR17.Rule504.ineligibleIssuer"
+          ],
+          "alternatives": [
+            {
+              "reading": "Read the words as belonging to (a)(3) only.",
+              "rejected_because": "Grammatically they complete the sentence that (a) opens (\"Offers and sales ... by an issuer that is not: ... shall be exempt\"); (a)(3) is a noun phrase in that list."
+            }
+          ],
+          "decl": "Lexcore.US.CFR17.Rule504.obsOperativeWords",
+          "effect": "None on the rules; it explains why (a)(3) carries an exemption marker.",
+          "id": "us.cfr17.rule504.operative-words-in-a3",
+          "interpretation": "The eCFR prints the operative words of paragraph (a) after its last item, so the segmenter pinned them inside (a)(3). The model reads them as completing paragraph (a) for all three items, not as part of the blank-check item.",
+          "kind": "scope",
+          "provision": "ecfr:17-CFR-230.504(a)(3)",
+          "provision_sha256": "8400bdfd397ffbc439ced993b764d333f2e8af20a818fc463e02b35b537952ae",
+          "quote": "shall be exempt from the provision of section 5 of the Act under section 3(b) of the Act.",
+          "sha256": "8400bdfd397ffbc439ced993b764d333f2e8af20a818fc463e02b35b537952ae"
+        }
+      ]
     }
   ],
   "schema": "lexcore-registry/1"

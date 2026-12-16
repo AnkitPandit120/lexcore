@@ -16,3 +16,4 @@ import Lexcore.EU.MiCA.Art59
 import Lexcore.EU.MiCA.Art67
 import Lexcore.AU.CorpAct.S911A
 import Lexcore.EU.AIAct.Art6
+import Lexcore.US.CFR17.Rule504
