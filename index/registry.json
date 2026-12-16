@@ -1710,6 +1710,421 @@
     {
       "citations": [
         {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(1)",
+          "provision_sha256": "523a87cc818f9568da082f2c6d8aba672d82f13ac41cb4b2403d0499d9d04917",
+          "sha256": "523a87cc818f9568da082f2c6d8aba672d82f13ac41cb4b2403d0499d9d04917"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(1)(a)",
+          "provision_sha256": "af15d128eb012b9ab2982dc4cbec5face87a714aee651da9c69d267ef3a2e95d",
+          "sha256": "af15d128eb012b9ab2982dc4cbec5face87a714aee651da9c69d267ef3a2e95d"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(1)(b)",
+          "provision_sha256": "7dffb27940898f73aaa66aac69c0768d9b35014e56335683e36476a03275d924",
+          "sha256": "7dffb27940898f73aaa66aac69c0768d9b35014e56335683e36476a03275d924"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(2)",
+          "provision_sha256": "1c7174199f9203d257af7f0069c3c9404c1b466f26502058035143d6c11cdb06",
+          "sha256": "1c7174199f9203d257af7f0069c3c9404c1b466f26502058035143d6c11cdb06"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(2)(a)",
+          "provision_sha256": "e5642b242c28fd55edef163a0009d0836530af7ceb35f277ecec0b1527698cdd",
+          "sha256": "e5642b242c28fd55edef163a0009d0836530af7ceb35f277ecec0b1527698cdd"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(2)(b)",
+          "provision_sha256": "ded7decc6f4819530d9eeae0b4bca44eff18b0b87655b6350efb1d8a39a651fd",
+          "sha256": "ded7decc6f4819530d9eeae0b4bca44eff18b0b87655b6350efb1d8a39a651fd"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(2)(c)",
+          "provision_sha256": "f0f844929032f7c88fad5e514a5a278df4228cffdbe209f4808d9b0642853d61",
+          "sha256": "f0f844929032f7c88fad5e514a5a278df4228cffdbe209f4808d9b0642853d61"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(3)",
+          "provision_sha256": "919195b338c0846f3dbed3b92c9cf6b6d7c27650eda1588273b416dace8e1def",
+          "sha256": "919195b338c0846f3dbed3b92c9cf6b6d7c27650eda1588273b416dace8e1def"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(3)(a)",
+          "provision_sha256": "4f3290507404e71a1bfcba3e13b0f6598630c8501e9edec07083d711ee418bdd",
+          "sha256": "4f3290507404e71a1bfcba3e13b0f6598630c8501e9edec07083d711ee418bdd"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(3)(b)",
+          "provision_sha256": "a3534cc03985ab4571b95da0cca905f5ac3c2cb41bfc6c5cda84f81bd28b32d5",
+          "sha256": "a3534cc03985ab4571b95da0cca905f5ac3c2cb41bfc6c5cda84f81bd28b32d5"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(4)",
+          "provision_sha256": "03a910baa76aec5cd6dc123f07168bb39de9310beb23d74761e4ca05cc4fce0f",
+          "sha256": "03a910baa76aec5cd6dc123f07168bb39de9310beb23d74761e4ca05cc4fce0f"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(4)(a)",
+          "provision_sha256": "1a14fda10e69c8743aa7478f0055ab55aa16e2772fc80aba9e2ba244490626da",
+          "sha256": "1a14fda10e69c8743aa7478f0055ab55aa16e2772fc80aba9e2ba244490626da"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(4)(b)",
+          "provision_sha256": "cd79f32f922a863d1caaf19509606751e64c1313341c2173ec8fa2932833065d",
+          "sha256": "cd79f32f922a863d1caaf19509606751e64c1313341c2173ec8fa2932833065d"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(4)(b)(i)",
+          "provision_sha256": "7a500d67689b4ebb0dfef8ec1a297f900a02ced3b80141c7de62e74e03ec92b8",
+          "sha256": "7a500d67689b4ebb0dfef8ec1a297f900a02ced3b80141c7de62e74e03ec92b8"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(4)(b)(ii)",
+          "provision_sha256": "b19b80ea8c9c8203b6ce7d780281ccb1570cb9e6c41a215b463794963a1bcbc3",
+          "sha256": "b19b80ea8c9c8203b6ce7d780281ccb1570cb9e6c41a215b463794963a1bcbc3"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(4)(c)",
+          "provision_sha256": "62447b83f073c65a8f951aa78edbb8e4496d90b36585400c30fd13ecae8bb1c8",
+          "sha256": "62447b83f073c65a8f951aa78edbb8e4496d90b36585400c30fd13ecae8bb1c8"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(5)",
+          "provision_sha256": "2f6eedfa23253e7b267b02b9327c7a9d9e370881af7561bd38fc615ff4c574da",
+          "sha256": "2f6eedfa23253e7b267b02b9327c7a9d9e370881af7561bd38fc615ff4c574da"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(6)",
+          "provision_sha256": "4ae76be1e65b8f328a0b0588bc7e63dd5d9a12d62044968c690c603a18edb4d1",
+          "sha256": "4ae76be1e65b8f328a0b0588bc7e63dd5d9a12d62044968c690c603a18edb4d1"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(7)",
+          "provision_sha256": "f65d1c7d7cc79465dae744cb922c9e253d82e5d5c0cdb8d60a3c8f7a903350f4",
+          "sha256": "f65d1c7d7cc79465dae744cb922c9e253d82e5d5c0cdb8d60a3c8f7a903350f4"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:en/cap571/section/114(8)",
+          "provision_sha256": "3f99f8e8cedab2ac9a4ef182d0decb1ed7b0a2beec4e75bd781aadb7acfe2b2a",
+          "sha256": "3f99f8e8cedab2ac9a4ef182d0decb1ed7b0a2beec4e75bd781aadb7acfe2b2a"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:zh-Hant/cap571/section/114(1)",
+          "provision_sha256": "eb4bfa481c05fa83d5e32e864f3ff2ee4993a21971f91b166e3d3f7a7f32c597",
+          "sha256": "eb4bfa481c05fa83d5e32e864f3ff2ee4993a21971f91b166e3d3f7a7f32c597"
+        },
+        {
+          "decl": "Lexcore.HK.SFO.S114.citations",
+          "id": "hkel:zh-Hant/cap571/section/114(4)",
+          "provision_sha256": "30addbb88b3695a46e93a18a1966780203fa787138956ff40beaa7f98a78cb93",
+          "sha256": "30addbb88b3695a46e93a18a1966780203fa787138956ff40beaa7f98a78cb93"
+        }
+      ],
+      "module": "Lexcore.HK.SFO.S114",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.carriesOnBusiness",
+            "Lexcore.HK.SFO.S114.holdsOutBusiness",
+            "Lexcore.HK.SFO.S114.businessRestriction"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat holding out as evidence of carrying on business rather than a separate act.",
+              "rejected_because": "The text lists them as separate limbs joined by \"or\": holding out is prohibited even with no business carried on."
+            }
+          ],
+          "decl": "Lexcore.HK.SFO.S114.obsBusinessAndHoldingOut",
+          "effect": "`businessRestriction.violated` is `carriesOnBusiness` or `holdsOutBusiness`.",
+          "id": "hk.sfo.s114.business-and-holding-out",
+          "interpretation": "Carrying on a business (s114(1)(a)) and holding oneself out as doing so (s114(1)(b)) are alternative prohibited acts, each an input fact; the model has no test for either.",
+          "kind": "ambiguity",
+          "provision": "hkel:en/cap571/section/114(1)(b)",
+          "provision_sha256": "7dffb27940898f73aaa66aac69c0768d9b35014e56335683e36476a03275d924",
+          "quote": "hold himself out as carrying on a business in a regulated activity.",
+          "sha256": "7dffb27940898f73aaa66aac69c0768d9b35014e56335683e36476a03275d924"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.businessRestriction"
+          ],
+          "alternatives": [
+            {
+              "reading": "Read the English text alone.",
+              "rejected_because": "Both texts are equally authentic (Official Languages Ordinance, Cap. 5); a reading must hold for both."
+            }
+          ],
+          "decl": "Lexcore.HK.SFO.S114.obsChinese1",
+          "effect": "None beyond the English reading.",
+          "id": "hk.sfo.s114.bilingual-1",
+          "interpretation": "The Chinese text (\"Save as otherwise provided in subsections (2), (5) and (6), no person shall\") states the same restriction with the same carve-outs as the English \"Subject to subsections (2), (5) and (6), no person shall\". The model follows both; the marker detector does not read Chinese, so the Chinese carve-outs are accounted for through the English provisions.",
+          "kind": "translation",
+          "provision": "hkel:zh-Hant/cap571/section/114(1)",
+          "provision_sha256": "eb4bfa481c05fa83d5e32e864f3ff2ee4993a21971f91b166e3d3f7a7f32c597",
+          "quote": "除第(2)、(5)及(6)款另有規定外，任何人不得",
+          "sha256": "eb4bfa481c05fa83d5e32e864f3ff2ee4993a21971f91b166e3d3f7a7f32c597"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.functionRestriction"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat each Chinese paragraph as a separate disapplication with its own scope.",
+              "rejected_because": "Each paragraph disapplies the same subsection (3) for one class of person, which is what the English lead-in does for all three."
+            }
+          ],
+          "decl": "Lexcore.HK.SFO.S114.obsChinese4",
+          "effect": "None beyond the English reading.",
+          "id": "hk.sfo.s114.bilingual-4",
+          "interpretation": "The Chinese s114(4) distributes \"does not apply to\" (不適用於) into each paragraph (\"第(3)款 —— (a) ... 不適用於該代表\") where the English has one lead-in, \"Subsection (3) shall not apply to—\". The structure differs; the content (three classes to which s114(3) does not apply) is the same, and the model follows it.",
+          "kind": "translation",
+          "provision": "hkel:zh-Hant/cap571/section/114(4)",
+          "provision_sha256": "30addbb88b3695a46e93a18a1966780203fa787138956ff40beaa7f98a78cb93",
+          "quote": "第(3)款 ——",
+          "sha256": "30addbb88b3695a46e93a18a1966780203fa787138956ff40beaa7f98a78cb93"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.licensedCorp",
+            "Lexcore.HK.SFO.S114.registeredAI",
+            "Lexcore.HK.SFO.S114.authorisedPerson",
+            "Lexcore.HK.SFO.S114.licensedCorporation",
+            "Lexcore.HK.SFO.S114.registeredInstitution",
+            "Lexcore.HK.SFO.S114.authorised95"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.HK.SFO.S114.obsExempt2",
+          "effect": "Exceptions `licensedCorp`, `registeredAI`, `authorisedPerson`; any one known true stops s114(1) firing (`exempt1_never_violates`).",
+          "id": "hk.sfo.s114.2-exempt-classes",
+          "interpretation": "Each class of s114(2) is an encoded exception whose condition is one input fact: licensed under s116 or s117 ((a)), registered under s119 ((b)), authorized under s95(2) ((c)), each for the regulated activity in question. The licensing provisions themselves are not formalised.",
+          "kind": "carve-out",
+          "provision": "hkel:en/cap571/section/114(2)",
+          "provision_sha256": "1c7174199f9203d257af7f0069c3c9404c1b466f26502058035143d6c11cdb06",
+          "quote": "Subsection (1) shall not apply to—",
+          "sha256": "1c7174199f9203d257af7f0069c3c9404c1b466f26502058035143d6c11cdb06"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.licensedRep",
+            "Lexcore.HK.SFO.S114.relevantIndividual",
+            "Lexcore.HK.SFO.S114.employee95"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.HK.SFO.S114.obsExempt4",
+          "effect": "Exceptions `licensedRep`, `relevantIndividual`, `employee95`.",
+          "id": "hk.sfo.s114.4-exempt-individuals",
+          "interpretation": "s114(4)(a) (licensed representative acting for his principal within his licence), (b) (an individual acting for a registered institution within its registration and entered in the Monetary Authority's register for it; both limbs required) and (c) (an employee of a person authorized under s95(2), within that authorization) are encoded exceptions.",
+          "kind": "carve-out",
+          "provision": "hkel:en/cap571/section/114(4)",
+          "provision_sha256": "03a910baa76aec5cd6dc123f07168bb39de9310beb23d74761e4ca05cc4fce0f",
+          "quote": "Subsection (3) shall not apply to—",
+          "sha256": "03a910baa76aec5cd6dc123f07168bb39de9310beb23d74761e4ca05cc4fce0f"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.carriedOnAsBusiness",
+            "Lexcore.HK.SFO.S114.performsFunction",
+            "Lexcore.HK.SFO.S114.holdsOutFunction",
+            "Lexcore.HK.SFO.S114.functionRestriction"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.HK.SFO.S114.obsFunctionRestriction",
+          "effect": "`functionRestriction.applies` needs `regulatedActivity` and `carriedOnAsBusiness`; `violated` is `performsFunction` or `holdsOutFunction`.",
+          "id": "hk.sfo.s114.3-regulated-function",
+          "interpretation": "\"Regulated function\" is a defined term of the Ordinance, not pinned. s114(3) applies when the regulated activity is carried on as a business (by anyone, typically the principal); performing a regulated function, or holding out as doing so, is the prohibited act. All are input facts.",
+          "kind": "definition-dependency",
+          "provision": "hkel:en/cap571/section/114(3)(a)",
+          "provision_sha256": "4f3290507404e71a1bfcba3e13b0f6598630c8501e9edec07083d711ee418bdd",
+          "quote": "perform any regulated function in relation to a regulated activity carried on as a business; or",
+          "sha256": "4f3290507404e71a1bfcba3e13b0f6598630c8501e9edec07083d711ee418bdd"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.onHkmaRegister",
+            "Lexcore.HK.SFO.S114.relevantIndividual"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.HK.SFO.S114.obsHkmaRegister",
+          "effect": "Fact `onHkmaRegister` (index 12), required with `actsForRegisteredInstitution`.",
+          "id": "hk.sfo.s114.4-b-ii-hkma-register",
+          "interpretation": "Entry in the register kept under s20 of the Banking Ordinance (Cap. 155), which is not in the corpus, is the input fact `onHkmaRegister`.",
+          "kind": "cross-reference",
+          "provision": "hkel:en/cap571/section/114(4)(b)(ii)",
+          "provision_sha256": "b19b80ea8c9c8203b6ce7d780281ccb1570cb9e6c41a215b463794963a1bcbc3",
+          "quote": "whose name is entered in the register maintained by the Monetary Authority under section 20 of the Banking Ordinance",
+          "sha256": "b19b80ea8c9c8203b6ce7d780281ccb1570cb9e6c41a215b463794963a1bcbc3"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.licensedCorporation"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.HK.SFO.S114.obsLicensing",
+          "effect": "Fact `licensedCorporation` (index 3).",
+          "id": "hk.sfo.s114.2-a-licensing-cross-reference",
+          "interpretation": "Whether a licence under s116 or s117 covers the activity is decided under those sections (and the SFC's register), not here; it is the input fact `licensedCorporation`.",
+          "kind": "cross-reference",
+          "provision": "hkel:en/cap571/section/114(2)(a)",
+          "provision_sha256": "e5642b242c28fd55edef163a0009d0836530af7ceb35f277ecec0b1527698cdd",
+          "quote": "a corporation licensed under section 116 or 117 for the regulated activity;",
+          "sha256": "e5642b242c28fd55edef163a0009d0836530af7ceb35f277ecec0b1527698cdd"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.businessRestriction"
+          ],
+          "alternatives": [
+            {
+              "reading": "Add \"reasonable excuse\" as an exception to the restriction.",
+              "rejected_because": "The excuse qualifies the offence in s114(8), not the prohibition in s114(1); a person with an excuse still contravenes s114(1)."
+            }
+          ],
+          "decl": "Lexcore.HK.SFO.S114.obsOffence",
+          "effect": "None on the verdict.",
+          "id": "hk.sfo.s114.8-offence",
+          "interpretation": "The model reports a contravention of s114(1) or (3). Whether it is an offence (which allows a reasonable excuse) and the penalties of s114(8) and (9) are not modelled.",
+          "kind": "scope",
+          "provision": "hkel:en/cap571/section/114(8)",
+          "provision_sha256": "3f99f8e8cedab2ac9a4ef182d0decb1ed7b0a2beec4e75bd781aadb7acfe2b2a",
+          "quote": "A person who, without reasonable excuse, contravenes subsection (1) commits an offence",
+          "sha256": "3f99f8e8cedab2ac9a4ef182d0decb1ed7b0a2beec4e75bd781aadb7acfe2b2a"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.type8CarveOut"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.HK.SFO.S114.obsPresumption",
+          "effect": "None on the model.",
+          "id": "hk.sfo.s114.7-presumption",
+          "interpretation": "s114(7) is a rule of proof in proceedings (a written confirmation raises a rebuttable presumption of the s114(6) belief). The model takes the belief as part of an input fact and does not model proof.",
+          "kind": "scope",
+          "provision": "hkel:en/cap571/section/114(7)",
+          "provision_sha256": "f65d1c7d7cc79465dae744cb922c9e253d82e5d5c0cdb8d60a3c8f7a903350f4",
+          "quote": "that person shall be presumed, unless the contrary is proved, to have reasonably believed",
+          "sha256": "f65d1c7d7cc79465dae744cb922c9e253d82e5d5c0cdb8d60a3c8f7a903350f4"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.regulatedActivity",
+            "Lexcore.HK.SFO.S114.businessRestriction",
+            "Lexcore.HK.SFO.S114.functionRestriction"
+          ],
+          "alternatives": [
+            {
+              "reading": "Evaluate all of a person's activities at once.",
+              "rejected_because": "s114(2) exempts a person \"for the regulated activity\" it is licensed, registered or authorized for; the answer differs activity by activity."
+            }
+          ],
+          "decl": "Lexcore.HK.SFO.S114.obsRegulatedActivity",
+          "effect": "Fact `regulatedActivity` (index 0) in both rules' `applies`.",
+          "id": "hk.sfo.s114.regulated-activity",
+          "interpretation": "\"Regulated activity\" is a defined term (the types listed in Schedule 5 to the Ordinance), which is not pinned. The model is evaluated for one regulated activity at a time, and whether the activity is one is the input fact `regulatedActivity`; the exemptions are read \"for the regulated activity\" concerned.",
+          "kind": "definition-dependency",
+          "provision": "hkel:en/cap571/section/114(1)(a)",
+          "provision_sha256": "af15d128eb012b9ab2982dc4cbec5face87a714aee651da9c69d267ef3a2e95d",
+          "quote": "carry on a business in a regulated activity; or",
+          "sha256": "af15d128eb012b9ab2982dc4cbec5face87a714aee651da9c69d267ef3a2e95d"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.businessRestriction"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.HK.SFO.S114.obsSubjectTo",
+          "effect": "Exceptions `licensedCorp`, `registeredAI`, `authorisedPerson`, `type8` of `businessRestriction`.",
+          "id": "hk.sfo.s114.subject-to-2-5-6",
+          "interpretation": "The proviso names every carve-out from s114(1): s114(2) (three exempt classes, encoded separately) and s114(5)/(6) (Type 8, one input).",
+          "kind": "carve-out",
+          "provision": "hkel:en/cap571/section/114(1)",
+          "provision_sha256": "523a87cc818f9568da082f2c6d8aba672d82f13ac41cb4b2403d0499d9d04917",
+          "quote": "Subject to subsections (2), (5) and (6), no person shall—",
+          "sha256": "523a87cc818f9568da082f2c6d8aba672d82f13ac41cb4b2403d0499d9d04917"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.type8CarveOut",
+            "Lexcore.HK.SFO.S114.type8"
+          ],
+          "alternatives": [
+            {
+              "reading": "Encode the reasonable-belief test of s114(6) as separate facts (financial accommodation provided; belief held; belief reasonable).",
+              "rejected_because": "\"By reason only of\" makes the carve-out depend on the absence of any other ground of contravention, which the model cannot see; folding it into one fact keeps that judgement explicit and outside the model."
+            }
+          ],
+          "decl": "Lexcore.HK.SFO.S114.obsType8",
+          "effect": "Exception `type8` of `businessRestriction`.",
+          "id": "hk.sfo.s114.5-6-type-8",
+          "interpretation": "s114(5) (activities in Part 3 of Schedule 5) and s114(6) (financial accommodation with a reasonable belief about its use) are one input fact, `type8CarveOut`: the only reason the person would contravene s114(1) for Type 8 regulated activity is conduct those subsections cover. The reasonable belief is an input, and the presumption of s114(7) is not modelled.",
+          "kind": "carve-out",
+          "provision": "hkel:en/cap571/section/114(6)",
+          "provision_sha256": "4ae76be1e65b8f328a0b0588bc7e63dd5d9a12d62044968c690c603a18edb4d1",
+          "quote": "A person shall not be regarded as contravening subsection (1) in relation to Type 8 regulated activity by reason only of providing financial accommodation if he reasonably believes",
+          "sha256": "4ae76be1e65b8f328a0b0588bc7e63dd5d9a12d62044968c690c603a18edb4d1"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.type8CarveOut"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.HK.SFO.S114.obsType8Part3",
+          "effect": "Part of fact `type8CarveOut`.",
+          "id": "hk.sfo.s114.5-schedule-5-part-3",
+          "interpretation": "The activities in Part 3 of Schedule 5 are not pinned; whether the person's Type 8 conduct is within them is part of `type8CarveOut`.",
+          "kind": "cross-reference",
+          "provision": "hkel:en/cap571/section/114(5)",
+          "provision_sha256": "2f6eedfa23253e7b267b02b9327c7a9d9e370881af7561bd38fc615ff4c574da",
+          "quote": "by reason only of carrying on one or more of the activities specified in Part 3 of Schedule 5.",
+          "sha256": "2f6eedfa23253e7b267b02b9327c7a9d9e370881af7561bd38fc615ff4c574da"
+        },
+        {
+          "affects": [
+            "Lexcore.HK.SFO.S114.functionRestriction"
+          ],
+          "alternatives": [
+            {
+              "reading": "Let the s114(2) exemptions also disapply s114(3).",
+              "rejected_because": "s114(3) is \"subject to subsection (4)\" alone; s114(2) disapplies \"Subsection (1)\"."
+            }
+          ],
+          "decl": "Lexcore.HK.SFO.S114.obsWithoutPrejudice",
+          "effect": "Two rules in the pack; `functionRestriction` has only the s114(4) exceptions.",
+          "id": "hk.sfo.s114.3-without-prejudice",
+          "interpretation": "s114(3) is a second, independent rule: \"without prejudice to subsection (1)\" means both can apply to the same person. It is subject to s114(4) only, so the s114(2) classes do not disapply it.",
+          "kind": "scope",
+          "provision": "hkel:en/cap571/section/114(3)",
+          "provision_sha256": "919195b338c0846f3dbed3b92c9cf6b6d7c27650eda1588273b416dace8e1def",
+          "quote": "Without prejudice to subsection (1) but subject to subsection (4), no person shall—",
+          "sha256": "919195b338c0846f3dbed3b92c9cf6b6d7c27650eda1588273b416dace8e1def"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
           "decl": "Lexcore.UK.FSMA.S21.citations",
           "id": "legislation-uk:ukpga/2000/8/section/21(1)",
           "provision_sha256": "1c6a6803549c0b3aca88a9b47345508ecf2ed070cb6fd8c6b93913582186f866",
