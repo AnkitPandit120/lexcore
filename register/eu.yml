@@ -1,0 +1,189 @@
+jurisdiction: European Union
+code: eu
+g20: true
+regulators:
+  - {name: "European Banking Authority", url: "https://www.eba.europa.eu/"}
+  - {name: "European Securities and Markets Authority", url: "https://www.esma.europa.eu/"}
+  - {name: "European Insurance and Occupational Pensions Authority", url: "https://www.eiopa.europa.eu/"}
+  - {name: "European Central Bank (Banking Supervision)", url: "https://www.bankingsupervision.europa.eu/"}
+  - {name: "Anti-Money Laundering Authority (AMLA)", url: "https://www.amla.europa.eu/"}
+  - {name: "European Data Protection Board", url: "https://www.edpb.europa.eu/"}
+  - {name: "European Commission AI Office", url: "https://digital-strategy.ec.europa.eu/en/policies/ai-office"}
+official_language: "bg, cs, da, de, el, en, es, et, fi, fr, ga, hr, hu, it, lt, lv, mt, nl, pl, pt, ro, sk, sl, sv"
+law_portal:
+  name: "EUR-Lex (Publications Office of the EU)"
+  url: "https://eur-lex.europa.eu/"
+  api: true
+  api_url: "https://eur-lex.europa.eu/content/help/data-reuse/webservice.html"
+  formats: [xml, formex, html, pdf]
+text_licence:
+  summary: "Reuse of EUR-Lex documents is authorised free of charge for commercial and non-commercial purposes under Commission Decision 2011/833/EU, with source acknowledgement."
+  url: "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Confirmed indirectly: legislation.gov.uk (opened) reuses EUR-Lex content "under the terms of the Commission
+    Decision 2011/833/EU". The EUR-Lex legal notice page itself did not render for our fetcher; open it to quote
+    the exact clause. EUR-Lex HTML pages return an HTTP 202 bot challenge to scripted clients; the Cellar endpoint
+    (https://publications.europa.eu/resource/celex/<CELEX>, Accept: application/xhtml+xml, Accept-Language: eng) returned the
+    OJ text for every act listed here (opened 2026-12) and is the recommended fetch path. Only the OJ e-edition (since 1 July 2013) is authentic; consolidated texts are documentation
+    only. EBA/ESMA guidelines carry agency copyright notices that generally permit reproduction with acknowledgement;
+    confirm per agency.
+official_english: {available: "yes", authoritative: true, url: "https://eur-lex.europa.eu/", licence: "Decision 2011/833/EU"}
+instruments:
+  - id: eu-ai-act
+    title: "Regulation (EU) 2024/1689 (Artificial Intelligence Act)"
+    domain: [ai, data, consumer]
+    issuer: European Parliament and Council
+    type: regulation
+    binding: true
+    url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Annex III point 5(b) lists creditworthiness/credit scoring of natural persons as high-risk. Phased application; high-risk obligations timing affected by the Commission's 2025 'digital omnibus' proposal - check current status before encoding dates."
+  - id: eu-dora
+    title: "Regulation (EU) 2022/2554 (Digital Operational Resilience Act, DORA)"
+    domain: [resilience, outsourcing]
+    issuer: European Parliament and Council
+    type: regulation
+    binding: true
+    url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "ICT risk management, major incident classification and reporting, ICT third-party risk (register of information, contract terms Art. 30), CTPP oversight. Applies from 17 January 2025. Many RTS/ITS (e.g. incident classification RTS) are separate delegated acts."
+  - id: eu-mica
+    title: "Regulation (EU) 2023/1114 on markets in crypto-assets (MiCA)"
+    domain: [crypto, consumer, securities]
+    issuer: European Parliament and Council
+    type: regulation
+    binding: true
+    url: "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "White paper requirements, marketing communications (Arts 7, 29, 53), ART/EMT regimes, CASP authorisation. Basis of Esploro's MiCA rule pack. Transitional periods for CASPs end by 1 July 2026 at the latest."
+  - id: eu-tfr
+    title: "Regulation (EU) 2023/1113 on information accompanying transfers of funds and certain crypto-assets"
+    domain: [aml, crypto]
+    issuer: European Parliament and Council
+    type: regulation
+    binding: true
+    url: "https://eur-lex.europa.eu/eli/reg/2023/1113/oj"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Crypto travel rule; applies from 30 December 2024."
+  - id: eu-amlr
+    title: "Regulation (EU) 2024/1624 on the prevention of the use of the financial system for money laundering or terrorist financing (AMLR)"
+    domain: [aml, crypto]
+    issuer: European Parliament and Council
+    type: regulation
+    binding: true
+    url: "https://eur-lex.europa.eu/eli/reg/2024/1624/oj"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Single rulebook for CDD; applies largely from 10 July 2027. Companion: Directive (EU) 2024/1640 (AMLD6) and Regulation (EU) 2024/1620 (AMLA)."
+  - id: eu-gdpr
+    title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
+    domain: [data, ai]
+    issuer: European Parliament and Council
+    type: regulation
+    binding: true
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Art. 22 automated individual decision-making; CJEU C-634/21 (SCHUFA) treats credit scores as decisions in some cases. Digital omnibus proposals may amend; check."
+  - id: eu-mifid2
+    title: "Directive 2014/65/EU on markets in financial instruments (MiFID II)"
+    domain: [securities, consumer, outsourcing]
+    issuer: European Parliament and Council
+    type: statute
+    binding: true
+    url: "https://eur-lex.europa.eu/eli/dir/2014/65/oj"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Directive: requires national transposition (see de, fr, it files). Art. 24 information and marketing communications. Delegated Regulation (EU) 2017/565 holds the detailed conduct and outsourcing rules."
+  - id: eu-prospectus
+    title: "Regulation (EU) 2017/1129 (Prospectus Regulation)"
+    domain: [securities, consumer]
+    issuer: European Parliament and Council
+    type: regulation
+    binding: true
+    url: "https://eur-lex.europa.eu/eli/reg/2017/1129/oj"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Offer-to-public exemptions (Art. 1(4)), advertisements (Art. 22). Amended by the 2024 Listing Act package (amending regulation number to confirm); check consolidated version."
+  - id: eu-priips
+    title: "Regulation (EU) No 1286/2014 on key information documents for packaged retail and insurance-based investment products (PRIIPs)"
+    domain: [consumer, securities]
+    issuer: European Parliament and Council
+    type: regulation
+    binding: true
+    url: "https://eur-lex.europa.eu/eli/reg/2014/1286/oj"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "KID requirements; retail investment strategy may amend."
+  - id: eu-ccd2
+    title: "Directive (EU) 2023/2225 on credit agreements for consumers (CCD2)"
+    domain: [consumer, ai, data]
+    issuer: European Parliament and Council
+    type: statute
+    binding: true
+    url: "https://eur-lex.europa.eu/eli/dir/2023/2225/oj"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Advertising rules and creditworthiness assessment incl. right to human intervention on automated assessment (Art. 18). Transposition due 20 November 2025, application from 20 November 2026."
+  - id: eu-crd-governance
+    title: "Directive 2013/36/EU (Capital Requirements Directive), Arts 74, 88, 91 (internal governance, management body)"
+    domain: [accountability, outsourcing]
+    issuer: European Parliament and Council
+    type: statute
+    binding: true
+    url: "https://eur-lex.europa.eu/eli/dir/2013/36/oj"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: low
+    verified: opened
+    notes: "CRD VI (Directive (EU) 2024/1619) adds fit-and-proper and third-country branch rules; transposed nationally (KWG, TUB, CMF)."
+  - id: eu-eba-gl-tprm
+    title: "EBA Guidelines on the sound management of third-party risk (non-ICT) - final report announced 18 September 2026"
+    domain: [outsourcing]
+    issuer: EBA
+    type: guidance
+    binding: false
+    url: "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-third-party-risk-management"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "EBA page status 'Not yet applicable'; application date and EBA/GL reference not shown on the page (do not infer). Once applicable, repeals the Guidelines on outsourcing arrangements (EBA/GL/2019/02), which remain the applicable text until then (2019 version on the same page). ICT third-party risk is governed by DORA."
+  - id: eu-eba-gl-loan-origination
+    title: "EBA Guidelines on loan origination and monitoring (EBA/GL/2020/06)"
+    domain: [ai, consumer]
+    issuer: EBA
+    type: guidance
+    binding: false
+    url: "https://www.eba.europa.eu/regulation-and-policy/credit-risk/guidelines-on-loan-origination-and-monitoring"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Contains a section on use of automated models in creditworthiness assessment (section number to confirm when pinning); direct relevance to model-risk tooling."
+priority: 1

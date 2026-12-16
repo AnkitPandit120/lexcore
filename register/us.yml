@@ -1,0 +1,198 @@
+jurisdiction: United States
+code: us
+g20: true
+regulators:
+  - {name: "Securities and Exchange Commission", url: "https://www.sec.gov/"}
+  - {name: "Board of Governors of the Federal Reserve System", url: "https://www.federalreserve.gov/"}
+  - {name: "Office of the Comptroller of the Currency", url: "https://www.occ.gov/"}
+  - {name: "Federal Deposit Insurance Corporation", url: "https://www.fdic.gov/"}
+  - {name: "Consumer Financial Protection Bureau", url: "https://www.consumerfinance.gov/"}
+  - {name: "Financial Crimes Enforcement Network", url: "https://www.fincen.gov/"}
+  - {name: "Commodity Futures Trading Commission", url: "https://www.cftc.gov/"}
+  - {name: "FINRA (self-regulatory organisation)", url: "https://www.finra.org/"}
+official_language: en
+law_portal:
+  name: "eCFR / GovInfo / U.S. Code (OLRC) / Congress.gov"
+  url: "https://www.ecfr.gov/"
+  api: true
+  api_url: "https://www.ecfr.gov/developers/documentation/api/v1"
+  formats: [xml, uslm, json, html, pdf]
+text_licence:
+  summary: "Works of the US Government are not subject to copyright (17 U.S.C. 105). Statutes, the CFR and Federal Register are public domain."
+  url: "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/html/USCODE-2023-title17-chap1-sec105.htm"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Public domain for federal statutes, regulations and agency guidance. Exceptions: FINRA rules (finra.org,
+    private SRO, copyrighted - hash-only until permission confirmed); state law (e.g. NYDFS 23 NYCRR 500) varies by
+    state. eCFR is an editorial compilation, not the official legal edition (the annual CFR on GovInfo is official).
+official_english: {available: "yes", authoritative: true, url: "https://www.govinfo.gov/", licence: "public domain (17 U.S.C. 105)"}
+instruments:
+  - id: us-sa1933
+    title: "Securities Act of 1933 (15 U.S.C. 77a et seq.)"
+    domain: [securities]
+    issuer: Congress
+    type: statute
+    binding: true
+    url: "https://www.govinfo.gov/app/details/COMPS-1884"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "s.5 registration requirement, s.4 exemptions (4(a)(2) private placements, 4(a)(7) resales). Basis of Esploro's SEC offerings rule pack."
+  - id: us-regd
+    title: "Regulation D - Rules 501-508 (17 CFR 230.501-230.508)"
+    domain: [securities, consumer]
+    issuer: SEC
+    type: regulation
+    binding: true
+    url: "https://www.ecfr.gov/current/title-17/chapter-II/part-230"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Accredited investor definition (230.501), Rule 506(b)/(c), bad actor disqualification (506(d)), general solicitation conditions. Enumerated conditions; very high formalisation value."
+  - id: us-rule144
+    title: "Rule 144 - Persons deemed not to be engaged in a distribution (17 CFR 230.144)"
+    domain: [securities]
+    issuer: SEC
+    type: regulation
+    binding: true
+    url: "https://www.ecfr.gov/current/title-17/section-230.144"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Holding periods, volume limits, manner of sale - resale safe harbour. Companion: Rule 144A (230.144A) and Regulation S (230.901-905)."
+  - id: us-regs
+    title: "Regulation S - Offshore offers and sales (17 CFR 230.901-230.905)"
+    domain: [securities]
+    issuer: SEC
+    type: regulation
+    binding: true
+    url: "https://www.ecfr.gov/current/title-17/section-230.903"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Category 1/2/3 issuer conditions and distribution compliance periods; market-access relevance for non-US issuers."
+  - id: us-regbi
+    title: "Regulation Best Interest (17 CFR 240.15l-1)"
+    domain: [consumer, securities]
+    issuer: SEC
+    type: regulation
+    binding: true
+    url: "https://www.ecfr.gov/current/title-17/section-240.15l-1"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Disclosure, care, conflict of interest and compliance obligations. Form CRS at 240.17a-14. Esploro Reg BI rule pack."
+  - id: us-ia-marketing
+    title: "Investment Adviser Marketing Rule (17 CFR 275.206(4)-1)"
+    domain: [consumer]
+    issuer: SEC
+    type: regulation
+    binding: true
+    url: "https://www.ecfr.gov/current/title-17/section-275.206(4)-1"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Seven general prohibitions, testimonials/endorsements, performance presentation conditions."
+  - id: us-finra-2210
+    title: "FINRA Rule 2210 - Communications with the Public"
+    domain: [consumer, securities]
+    issuer: FINRA
+    type: regulation
+    binding: true
+    url: "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "SRO rule approved by SEC; copyright FINRA - hash-only pinning until reuse permission is confirmed."
+  - id: us-genius
+    title: "GENIUS Act (Public Law 119-27, July 18, 2025)"
+    domain: [crypto, aml, consumer]
+    issuer: Congress
+    type: statute
+    binding: true
+    url: "https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.htm"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: seen
+    notes: "Payment stablecoin regime: permitted issuers, 1:1 reserves, no yield, BSA obligations. USLM XML at congress.gov/119/plaws/publ27/PLAW-119publ27_uslm.xml. Implementing rules from OCC/Fed/FDIC/Treasury in progress."
+  - id: us-sr26-2
+    title: "SR 26-2 - Revised Guidance on Model Risk Management (April 17, 2026; supersedes SR 11-7 and SR 21-8)"
+    domain: [ai]
+    issuer: Federal Reserve / OCC / FDIC
+    type: guidance
+    binding: false
+    url: "https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Replaces SR 11-7 (2011), the long-standing US model-risk baseline (https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107.pdf). Keep SR 11-7 as a historical pin for the model-risk tooling."
+  - id: us-tprm-2023
+    title: "Interagency Guidance on Third-Party Relationships: Risk Management (88 FR 37920, June 9, 2023)"
+    domain: [outsourcing]
+    issuer: Federal Reserve / FDIC / OCC
+    type: guidance
+    binding: false
+    url: "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Lifecycle: planning, due diligence, contract negotiation, monitoring, termination. Opened via the Federal Register API (document 2023-12340)."
+  - id: us-incident-notification
+    title: "Computer-Security Incident Notification rule (12 CFR Part 53 - OCC; parallel Fed 12 CFR 225 Subpart N and FDIC 12 CFR 304 Subpart C)"
+    domain: [resilience]
+    issuer: OCC / Federal Reserve / FDIC
+    type: regulation
+    binding: true
+    url: "https://www.ecfr.gov/current/title-12/chapter-I/part-53"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "36-hour notification of a notification incident; bank service provider notice duty. Clear thresholds."
+  - id: us-regb-adverse-action
+    title: "Regulation B (ECOA) - Notifications / adverse action (12 CFR 1002.9)"
+    domain: [consumer, ai, data]
+    issuer: CFPB
+    type: regulation
+    binding: true
+    url: "https://www.ecfr.gov/current/title-12/chapter-X/part-1002/section-1002.9"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Statement of specific reasons for adverse action, including where complex algorithms are used (CFPB Circular 2022-03; check whether CFPB has withdrawn or revised its circulars)."
+  - id: us-glba-regp
+    title: "Regulation P - Privacy of Consumer Financial Information (12 CFR Part 1016)"
+    domain: [data]
+    issuer: CFPB
+    type: regulation
+    binding: true
+    url: "https://www.ecfr.gov/current/title-12/chapter-X/part-1016"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "GLBA privacy notices and opt-out. Note: no federal omnibus privacy law; state laws (e.g. CCPA ADMT regulations) are out of scope for now."
+  - id: us-cdd
+    title: "BSA Customer Due Diligence and Customer Identification Program (31 CFR 1010.230 and 1020.220)"
+    domain: [aml]
+    issuer: FinCEN
+    type: regulation
+    binding: true
+    url: "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-B/section-1010.230"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Beneficial ownership identification for legal entity customers; CIP for banks at 1020.220."
+priority: 1
