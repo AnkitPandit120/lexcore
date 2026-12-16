@@ -20,8 +20,10 @@ The corpus covers the UK (FSMA 2000 s21 and the Financial Promotion Order 2005),
 Regulation (EU) 2023/1114) and the US (17 CFR: Rule 144, Regulation D, Rule 15c3-5, Regulation
 Best Interest and others; 15 U.S.C. 77e and 77q, Securities Act sections 5 and 17). The aim is
 to cover as many G20 economies as possible. Beyond those three, the corpus pins Canadian federal
-law (Bank Act s413, English and French) from the Department of Justice XML, and Australian
-Commonwealth law (Corporations Act 2001 s911A) from the Federal Register of Legislation.
+law (Bank Act s413, English and French) from the Department of Justice XML, Australian
+Commonwealth law (Corporations Act 2001 s911A) from the Federal Register of Legislation, and
+Hong Kong law (Securities and Futures Ordinance s114, English and Chinese) from the Department of
+Justice's open-data XML on DATA.GOV.HK.
 
 Formalisations so far:
 
@@ -39,6 +41,9 @@ Formalisations so far:
 - [`Lexcore/AU/CorpAct/S911A.lean`](Lexcore/AU/CorpAct/S911A.lean): the Australian financial
   services licence requirement (Corporations Act 2001 s911A(1)) with its exemptions and their
   limits (s911A(2), (4), (4A)).
+- [`Lexcore/HK/SFO/S114.lean`](Lexcore/HK/SFO/S114.lean): the Hong Kong restrictions on carrying
+  on a business in a regulated activity (SFO s114(1)) and on performing regulated functions
+  (s114(3)), with the exempt classes of s114(2), (4), (5) and (6).
 
 > **Not legal advice.** A formalisation is a reading of legal text. Its observations record the
 > choices behind that reading. No module has had legal review unless it says so.
@@ -245,6 +250,7 @@ Lexcore/US/CFR17/Rule144.lean  Rule 144(b)(1) safe harbour
 Lexcore/US/CFR17/Rule144Conditions.lean  Rule 144, every condition (c)-(i)
 Lexcore/CA/BankAct/S413.lean  Bank Act s413, restriction on deposit taking (Canada)
 Lexcore/AU/CorpAct/S911A.lean  Corporations Act 2001 s911A, AFS licence requirement (Australia)
+Lexcore/HK/SFO/S114.lean  Securities and Futures Ordinance s114, licensing requirement (Hong Kong)
 index/registry.json         GENERATED citations and observations per module (lexcore registry --export)
 scripts/                    registry export, axiom audit, drift issue script
 SEMANTICS.md                corpus format and rule semantics (the contract)

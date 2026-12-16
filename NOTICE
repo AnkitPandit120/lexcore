@@ -26,5 +26,14 @@ the required attribution are recorded for each document in corpus/MANIFEST.json 
   law please go to https://www.legislation.gov.au. Licensed under CC BY 4.0
   (https://creativecommons.org/licenses/by/4.0/). The words are unchanged; the corpus splits each
   section into provisions and normalises whitespace.
+- hkel: Source: Department of Justice, Hong Kong e-Legislation (https://www.elegislation.gov.hk/),
+  via DATA.GOV.HK (https://data.gov.hk/), dataset "Hong Kong e-Legislation (HKeL) - current
+  legislation" (XML). The Government of the Hong Kong Special Administrative Region owns the
+  intellectual property rights in the Data and in all copies of it. Reproduced under the DATA.GOV.HK
+  Terms and Conditions of Use (https://data.gov.hk/en/terms-and-conditions), whose conditions
+  include an indemnity in favour of the Government and the Relevant Organisations and attribution
+  to the Government, the Relevant Organisations and DATA.GOV.HK. The corpus copy is not a verified
+  copy (Legislation Publication Ordinance, Cap. 614); English and Chinese texts are kept unchanged
+  apart from splitting into provisions and normalising whitespace.
 
 corpus/MANIFEST.json is authoritative for every document.

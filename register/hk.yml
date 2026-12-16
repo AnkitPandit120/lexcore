@@ -17,12 +17,23 @@ text_licence:
   url: "https://data.gov.hk/en/terms-and-conditions"
   verbatim_storage_ok: "yes"
   notes: >-
-    Opened 2026-12: DATA.GOV.HK terms state "You are allowed to browse, download, distribute, reproduce, hyperlink to, and print
-    the Data for both commercial and non-commercial purposes on a free-of-charge basis on condition that..." (conditions
-    include an indemnity). The permission attaches to the open-data XML (HKLM schema) bulk ZIPs, so lexcore should source
-    text from those ZIPs rather than scraping elegislation.gov.hk (a JavaScript app). Only verified copies on HKeL have legal
-    status (Legislation Publication Ordinance, Cap. 614, s.5). HKMA and SFC guidance are under their own website terms -
-    hash-only until checked.
+    Opened 2026-12; terms re-read 2026-12-16 at data.gov.hk/en/terms-and-conditions ("Use of Data on DATA.GOV.HK"):
+    "You are allowed to browse, download, distribute, reproduce, hyperlink to, and print the Data for both commercial
+    and non-commercial purposes on a free-of-charge basis on condition that:- you shall comply with the Terms of Use;
+    you shall identify clearly the source of the Data and acknowledge the Government and the Relevant Organisations'
+    ownership of the intellectual property rights in the Data and in all copies thereof including but not limited to
+    paper copies, digital copies and copies placed on other websites; you shall indemnify the Government and the
+    Relevant Organisations against any allegations or claims of infringement of the rights of any person and all
+    costs, losses, damages and liabilities incurred by the Government and the Relevant Organisations, which in any
+    case arise directly or indirectly in relation to your use, reproduction and/or distribution of the Data; you
+    shall also give proper attribution to the Government, the Relevant Organisations and DATA.GOV.HK." The source,
+    IP acknowledgement and attribution are in corpus/MANIFEST.json and NOTICE; the indemnity is a condition the
+    project accepts by reproducing the Data (for legal review). The connector (hkel,
+    src/lexcore/ingest/sources/hkel.py) reads the open-data XML (HKLM schema) from the bulk ZIPs at
+    https://resource.data.one.gov.hk/doj/data/ (hkel_c_leg_cap_<range>_<lang>.zip), fetching only the chapter's
+    member by HTTP range requests, and skips versions with status "pending". Only verified copies on HKeL have
+    legal status (Legislation Publication Ordinance, Cap. 614, s.5). HKMA and SFC guidance are under their own
+    website terms - hash-only until checked.
 official_english: {available: "yes", authoritative: true, url: "https://www.elegislation.gov.hk/", licence: "DATA.GOV.HK terms", note: "English and Chinese texts are equally authentic (Official Languages Ordinance, Cap. 5)."}
 instruments:
   - id: hk-sfo
@@ -36,7 +47,7 @@ instruments:
     machine_readable: true
     formalisation_value: high
     verified: opened
-    notes: "Opened via DATA.GOV.HK XML (cap_571, version 2026-11-16). s.103 offers of investments (issue of advertisements), Part XVB VA service providers (VATP licensing). Subsidiary legislation incl. Cap. 571V/571W present in the same dataset."
+    notes: "Opened via DATA.GOV.HK XML (cap_571, version 2026-11-16). Pinned 2026-12-16 in English and Chinese: s.114 (restriction on carrying on business in regulated activities), corpus/hkel/en-cap571-section-114.jsonl and zh-Hant-cap571-section-114.jsonl, formalised in Lexcore/HK/SFO/S114.lean. s.103 offers of investments (issue of advertisements), Part XVB VA service providers (VATP licensing). Subsidiary legislation incl. Cap. 571V/571W present in the same dataset."
   - id: hk-cwumpo
     title: "Companies (Winding Up and Miscellaneous Provisions) Ordinance (Cap. 32) - prospectus regime"
     domain: [securities]
