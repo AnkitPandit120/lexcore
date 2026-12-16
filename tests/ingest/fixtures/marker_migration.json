@@ -4,7 +4,7 @@
  "totals": {
   "added": 0,
   "removed": 0,
-  "unchanged": 2779,
+  "unchanged": 2783,
   "reclassified": 0
  },
  "docs": [
@@ -506,6 +506,50 @@
     "transitional": 16,
     "unless": 30,
     "without_prejudice": 96
+   }
+  },
+  {
+   "path": "justice-ca/eng-acts-B-1.01-section-413.jsonl",
+   "doc": "eng/acts/B-1.01/section/413",
+   "provisions": 12,
+   "provisions_without_context": 0,
+   "markers_before": 3,
+   "markers_after": 3,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 3,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "except": 1,
+    "other_than": 1,
+    "unless": 1
+   },
+   "after_by_kind": {
+    "except": 1,
+    "other_than": 1,
+    "unless": 1
+   }
+  },
+  {
+   "path": "justice-ca/fra-lois-B-1.01-article-413.jsonl",
+   "doc": "fra/lois/B-1.01/article/413",
+   "provisions": 12,
+   "provisions_without_context": 0,
+   "markers_before": 1,
+   "markers_after": 1,
+   "added": 0,
+   "removed": 0,
+   "unchanged": 1,
+   "reclassified": 0,
+   "added_by_kind": {},
+   "removed_by_kind": {},
+   "before_by_kind": {
+    "except": 1
+   },
+   "after_by_kind": {
+    "except": 1
    }
   },
   {
