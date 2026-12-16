@@ -104,6 +104,29 @@ jobs:
           cp /tmp/pinned.lean "$f"
           lake build Lexcore.UK.FSMA.S21
 
+  plugin:
+    name: agent plugin (manifests, skills, MCP smoke test)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Plugin manifests and skills parse and agree
+        run: python3 scripts/check_plugin.py
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      - name: The plugin's MCP command starts the server and answers a lookup
+        run: |
+          uv tool install .
+          export PATH="$(uv tool dir --bin):$PATH"
+          cmd="$(python3 -c 'import json; print(json.load(open(".mcp.json"))["mcpServers"]["lexcore"]["args"][1])')"
+          cd "$RUNNER_TEMP"
+          printf '%s\n' \
+            '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{}}}' \
+            '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"get_provision","arguments":{"id":"legislation-uk:ukpga/2000/8/section/21(3)"}}}' \
+            | sh -c "$cmd" > mcp.out
+          python3 -c 'import json,sys; r=[json.loads(l) for l in open("mcp.out")]; p=r[1]["result"]["structuredContent"]; assert p["sha256_verified"] is True, p; print("ok", p["id"], p["sha256"])'
+
   reservoir:
     name: reservoir eligibility (lean-action; non-blocking while the repo is private)
     runs-on: ubuntu-latest

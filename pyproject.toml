@@ -39,8 +39,12 @@ build-backend = "hatchling.build"
 packages = ["src/lexcore"]
 
 # The corpus ships inside the wheel under lexcore/_corpus (found by lexcore.corpus.default_corpus_dir).
+# The registry and the jurisdiction register sit beside it, where lexcore.lookup looks for them
+# (the parent of the corpus directory), so `lexcore mcp` answers fully from an installed wheel.
 [tool.hatch.build.targets.wheel.force-include]
 "corpus" = "lexcore/_corpus"
+"index/registry.json" = "lexcore/index/registry.json"
+"register" = "lexcore/register"
 
 [tool.ruff]
 line-length = 100

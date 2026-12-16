@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lexcore": {
+      "command": "sh",
+      "args": [
+        "-c",
+        "if ! command -v \"${LEXCORE_BIN:-lexcore}\" >/dev/null 2>&1; then echo \"lexcore plugin: the lexcore command was not found on PATH. Install it with: uv tool install git+https://github.com/esploro-group/lexcore (or uv tool install /path/to/a/lexcore/clone), or set LEXCORE_BIN to its full path, then restart your agent. Setup guide: https://github.com/esploro-group/lexcore/blob/main/docs/integrations/agent-harnesses.md\" >&2; exit 127; fi; exec \"${LEXCORE_BIN:-lexcore}\" mcp"
+      ]
+    }
+  }
+}

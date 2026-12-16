@@ -1,0 +1,20 @@
+{
+  "name": "lexcore",
+  "description": "The lexcore plugin for Claude Code and Codex, served from the lexcore repository itself.",
+  "owner": {
+    "name": "Esploro Group"
+  },
+  "plugins": [
+    {
+      "name": "lexcore",
+      "source": "./",
+      "description": "Cite financial regulation verbatim with its sha256, read the observations behind each Lean formalisation, and check exception coverage, through the read-only lexcore MCP server.",
+      "category": "productivity",
+      "tags": [
+        "regulation",
+        "lean4",
+        "mcp"
+      ]
+    }
+  ]
+}

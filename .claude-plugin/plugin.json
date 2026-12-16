@@ -1,0 +1,23 @@
+{
+  "name": "lexcore",
+  "displayName": "lexcore",
+  "version": "0.1.0",
+  "description": "Look up financial regulation pinned to its verbatim source text and sha256, cite it exactly, read the written observations behind each Lean formalisation, and check that a formalisation accounts for every exception its provisions contain.",
+  "author": {
+    "name": "Esploro Group"
+  },
+  "homepage": "https://github.com/esploro-group/lexcore",
+  "repository": "https://github.com/esploro-group/lexcore",
+  "license": "Apache-2.0",
+  "keywords": [
+    "regulation",
+    "legal-text",
+    "lean4",
+    "formal-verification",
+    "compliance",
+    "mcp"
+  ],
+  "network": {
+    "hosts": []
+  }
+}

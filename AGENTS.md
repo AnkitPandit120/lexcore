@@ -40,6 +40,10 @@ codex mcp add lexcore -- uv run --project /path/to/lexcore lexcore mcp
 | `coverage_summary` | per jurisdiction: documents, provisions, modules, observations, register tier |
 | `drift_status` | `as_of`, `checked_at` and staleness of each document |
 
+The Claude Code and Codex plugin in this repository (`.claude-plugin/`, `.mcp.json`, `skills/`)
+installs this server with three skills: cite a provision, check marker coverage, and author a
+formalisation. See [docs/integrations/agent-harnesses.md](docs/integrations/agent-harnesses.md).
+
 ## Proof work with lean-lsp-mcp
 
 For Lean editing and proofs, point [lean-lsp-mcp](https://github.com/oOo0oOo/lean-lsp-mcp) at
@@ -52,7 +56,14 @@ claude mcp add lean-lsp -s local \
   -e LEAN_PROJECT_PATH="$PWD" \
   -e LEAN_MCP_DISABLED_TOOLS=lean_leansearch,lean_loogle,lean_leanfinder,lean_hammer_premise \
   -- uvx lean-lsp-mcp
+# Codex
+codex mcp add lean-lsp --env LEAN_PROJECT_PATH="$PWD" \
+  --env LEAN_MCP_DISABLED_TOOLS=lean_leansearch,lean_loogle,lean_leanfinder,lean_hammer_premise \
+  -- uvx lean-lsp-mcp
 ```
+
+Other MCP clients take the same command (`uvx lean-lsp-mcp`) and environment in their JSON
+configuration.
 
 - The external search tools are disabled above: they index Mathlib, which lexcore does not use,
   and they send your queries to third-party services. Use `lean_local_search` and

@@ -81,6 +81,20 @@ lake build                                  # Lean (toolchain in lean-toolchain;
 
 `lexcore guide --json` prints the CLI contract for coding agents; see [AGENTS.md](AGENTS.md).
 
+## Use it from Claude Code or Codex
+
+The repository is also a plugin for Claude Code and Codex. It adds the read-only `lexcore mcp`
+server and skills to cite a provision verbatim with its hash, check that a formalisation covers
+every exception it cites, and write a formalisation. Install lexcore with
+`uv tool install git+https://github.com/esploro-group/lexcore`, then:
+
+```sh
+claude plugin marketplace add esploro-group/lexcore && claude plugin install lexcore@lexcore
+codex plugin marketplace add esploro-group/lexcore && codex plugin add lexcore@lexcore
+```
+
+Cursor, Gemini CLI and the details: [docs/integrations/agent-harnesses.md](docs/integrations/agent-harnesses.md).
+
 ## Use it from a Lean project
 
 lexcore is a Lake package with no dependencies beyond Lean core (no mathlib). Add it to your
