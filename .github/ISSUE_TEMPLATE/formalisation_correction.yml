@@ -1,0 +1,35 @@
+name: Formalisation or observation correction
+description: A formalisation, observation or corpus provision doesn't match the law
+labels: [formalisation]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You don't need to know Lean to report this. A formalisation is a reading of legal text, and no module has had legal review unless it says so. Reports that quote the provision text are the most useful kind. Please don't paste text from a source marked `store_text: false`; cite its provision id instead.
+  - type: input
+    id: module
+    attributes:
+      label: Lean module and definition or observation id
+      placeholder: e.g. Lexcore.UK.FSMA.S21 / uk.fsma.s21.territorial-limit
+    validations:
+      required: true
+  - type: input
+    id: provision
+    attributes:
+      label: Provision id
+      description: As printed by `lexcore show`.
+      placeholder: e.g. legislation-uk:ukpga/2000/8/section/21(3)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the relevant text and say how the formalisation or observation reads it differently. If you'd propose another reading, say why the current one should be rejected.
+    validations:
+      required: true
+  - type: textarea
+    id: case
+    attributes:
+      label: A case that shows it (optional)
+      description: Facts and the verdict you expect, versus what the model gives.

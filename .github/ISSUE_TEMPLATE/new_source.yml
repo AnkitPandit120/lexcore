@@ -1,0 +1,34 @@
+name: New source or jurisdiction
+description: Propose a primary source to ingest and pin
+labels: [register]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        lexcore pins text only from primary sources whose licence allows it. Check the jurisdiction's file in `register/` first: it may already list the instrument and what is blocking it.
+  - type: input
+    id: instrument
+    attributes:
+      label: Instrument
+      placeholder: e.g. Corporations Act 2001 (Cth) s708
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official source URL
+      description: The publisher's own page or API, not a mirror.
+    validations:
+      required: true
+  - type: textarea
+    id: licence
+    attributes:
+      label: Reuse terms
+      description: The licence or statutory provision that allows (or forbids) redistributing the text, with a link and a short quote.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is worth formalising
+      description: Enumerated conditions, thresholds and exceptions formalise well; principles-based guidance less so.

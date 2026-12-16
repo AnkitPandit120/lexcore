@@ -30,6 +30,18 @@ Formalisations so far:
 > **Not legal advice.** A formalisation is a reading of legal text. Its observations record the
 > choices behind that reading. No module has had legal review unless it says so.
 
+## Status
+
+lexcore is pre-1.0 and was extracted from carveout in December 2026.
+
+- **Coverage is small.** The corpus has a few UK, EU and US documents, and only the
+  formalisations listed above exist. The [register](register/README.md) lists the
+  sources planned for the other G20 economies, Singapore, Hong Kong and the UAE, and what blocks
+  each one (often the reuse licence).
+- **No legal review yet.** The S21 and Rule 144 readings have not been reviewed by a lawyer
+  ([#13](https://github.com/esploro-group/lexcore/issues/13)).
+- **The Lean API may change** before 1.0, including the module layout and the toolchain version.
+
 ## Guarantees
 
 | guarantee | how it is enforced |
@@ -44,7 +56,12 @@ Formalisations so far:
 
 ## Quick start
 
+You need [uv](https://docs.astral.sh/uv/) for the Python side and
+[elan](https://github.com/leanprover/elan) for Lean; elan installs the toolchain pinned in
+`lean-toolchain` on first use.
+
 ```sh
+git clone https://github.com/esploro-group/lexcore && cd lexcore
 uv sync --all-extras
 uv run lexcore verify                       # re-hash the corpus against the manifest
 uv run lexcore list                         # documents, versions, last source check, licences
@@ -54,6 +71,30 @@ lake build                                  # Lean (toolchain in lean-toolchain;
 ```
 
 `lexcore guide --json` prints the CLI contract for coding agents; see [AGENTS.md](AGENTS.md).
+
+## Use it from a Lean project
+
+lexcore is a Lake package with no dependencies beyond Lean core (no mathlib). Add it to your
+`lakefile.toml`, use the same toolchain as lexcore's `lean-toolchain`, and import the modules you
+need; Lake builds only what you import.
+
+```toml
+[[require]]
+name = "lexcore"
+git = "https://github.com/esploro-group/lexcore"
+rev = "main"
+```
+
+```lean
+import Lexcore.UK.FSMA.S21
+
+#observations Lexcore.UK.FSMA.S21   -- prints the module's observations while it elaborates
+```
+
+There are no tagged releases yet, so pin `rev` to a commit if you need a fixed corpus. Rule
+packs built on the semantics in `Lexcore/Core.lean` live in
+[carveout](https://github.com/esploro-group/carveout), which vendors a checksummed snapshot of
+lexcore.
 
 ## How to cite a provision
 
@@ -166,6 +207,18 @@ scripts/                    registry export, axiom audit, drift issue script
 SEMANTICS.md                corpus format and rule semantics (the contract)
 FORMALISATION.md            style guide for formalisations
 ```
+
+## Contributing
+
+Corrections to a formalisation or an observation, citing the provision text, are the most valuable
+contribution, and you don't need to know Lean to report one. See [CONTRIBUTING.md](CONTRIBUTING.md),
+the issues labelled `good first issue`, and the [Code of Conduct](CODE_OF_CONDUCT.md). Report
+security issues privately as described in [SECURITY.md](SECURITY.md).
+
+Related projects: [carveout](https://github.com/esploro-group/carveout) (fail-closed rule packs
+whose decisions the Lean kernel checks, built on lexcore) and
+[regulog](https://github.com/esploro-group/regulog) (compliance checks inside agent frameworks,
+which can use carveout packs).
 
 ## Licence
 

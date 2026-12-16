@@ -1,4 +1,10 @@
 name = "lexcore"
+version = "0.1.0"
+description = "Financial regulation as Lean 4: provisions pinned to their verbatim source text and sha256, with written observations on every interpretive choice"
+keywords = ["law", "regulation", "rules-as-code", "finance", "compliance", "formal-verification"]
+homepage = "https://github.com/esploro-group/lexcore"
+license = "Apache-2.0"
+licenseFiles = ["LICENSE", "NOTICE"]
 defaultTargets = ["Lexcore"]
 
 [[lean_lib]]

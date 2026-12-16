@@ -8,6 +8,15 @@ Thank you for helping. We welcome four kinds of contribution, and value the firs
 - **New corpus documents** from primary sources, especially from G20 economies not yet covered.
 - **Tooling**: connectors, checks and documentation.
 
+## Finding and claiming work
+
+- Open work is on the [Esploro roadmap board](https://github.com/orgs/esploro-group/projects/1).
+  Issues labelled `good first issue` are small and say what "done" means. `register` issues are
+  source research (licences, official URLs) and need no Lean.
+- To claim an issue, comment on it. If there has been no activity for two weeks, someone else may
+  pick it up.
+- Questions are welcome in the [Esploro Discussions](https://github.com/orgs/esploro-group/discussions).
+
 ## Setup
 
 You need [uv](https://docs.astral.sh/uv/) and, for the Lean side,
@@ -61,3 +70,10 @@ and records the licence and attribution. Open an issue first to agree the id sch
 
 By contributing, you agree that your code contributions are licensed under Apache-2.0. Corpus
 texts keep their source licences. See [NOTICE](NOTICE).
+
+No CLA or DCO sign-off is needed.
+
+## Conduct
+
+This project follows the [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues as
+described in [SECURITY.md](SECURITY.md), not in public issues.

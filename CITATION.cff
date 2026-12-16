@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use lexcore in research, please cite it as below."
+title: "lexcore: financial regulation as Lean 4, pinned to source text"
+type: software
+authors:
+  - name: "The lexcore contributors"
+repository-code: "https://github.com/esploro-group/lexcore"
+license: Apache-2.0
+version: 0.1.0
+keywords:
+  - rules as code
+  - law as code
+  - Lean 4
+  - formal verification
+  - financial regulation
+abstract: >-
+  A library of financial regulation. Every provision is pinned to its verbatim
+  source text and the sha256 of that text. Formalisations in Lean 4 record each
+  interpretive choice as a written observation and come with proofs. The
+  corpus texts keep their source licences (see NOTICE).

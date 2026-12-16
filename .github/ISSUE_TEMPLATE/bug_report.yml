@@ -1,0 +1,35 @@
+name: Bug report
+description: The CLI, the Python package, the Lean build or a check doesn't work as documented
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The smallest set of commands or Lean code that shows the problem, with the full output.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit
+      placeholder: the commit SHA (git rev-parse HEAD)
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: OS, Python version, Lean toolchain (cat lean-toolchain), install method
+  - type: checkboxes
+    id: contrib
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd like to work on a fix for this
