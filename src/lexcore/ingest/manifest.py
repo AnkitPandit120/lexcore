@@ -65,6 +65,13 @@ ATTRIBUTION = {
         "on Australian Government law please go to https://www.legislation.gov.au. "
         "Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
     ),
+    "hkel": (
+        "Source: Department of Justice, Hong Kong e-Legislation (HKeL), via DATA.GOV.HK "
+        "(https://data.gov.hk/). Intellectual property rights in the Data belong to the "
+        "Government of the Hong Kong Special Administrative Region. Reproduced under the "
+        "DATA.GOV.HK Terms and Conditions of Use; not a verified copy (Legislation Publication "
+        "Ordinance, Cap. 614)."
+    ),
 }
 
 
