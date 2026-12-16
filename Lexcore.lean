@@ -1,0 +1,10 @@
+-- Semantics: three-valued conditions, defeasible rules, pack verdicts, and their theorems.
+import Lexcore.Core
+import Lexcore.Theorems
+import Lexcore.Lits
+-- Provisions as Lean data, observations, and the generated corpus.
+import Lexcore.Provision
+import Lexcore.Observation
+import Lexcore.Corpus
+-- Formalisations.
+import Lexcore.UK.FSMA.S21

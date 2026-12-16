@@ -1,0 +1,5 @@
+name = "lexcore"
+defaultTargets = ["Lexcore"]
+
+[[lean_lib]]
+name = "Lexcore"

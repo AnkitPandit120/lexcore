@@ -1,0 +1,307 @@
+{
+  "modules": [
+    {
+      "citations": [
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(1)",
+          "provision_sha256": "1c6a6803549c0b3aca88a9b47345508ecf2ed070cb6fd8c6b93913582186f866",
+          "sha256": "1c6a6803549c0b3aca88a9b47345508ecf2ed070cb6fd8c6b93913582186f866"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(1)(a)",
+          "provision_sha256": "953b49651e5b2ba9b8b902a81664293a929644b706d4c760a6ad7ce3e50e20f1",
+          "sha256": "953b49651e5b2ba9b8b902a81664293a929644b706d4c760a6ad7ce3e50e20f1"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(1)(b)",
+          "provision_sha256": "0e75c71de0054f1808dfb86aa3e8693c04168462da26f145111cf3c2c925b591",
+          "sha256": "0e75c71de0054f1808dfb86aa3e8693c04168462da26f145111cf3c2c925b591"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(2)",
+          "provision_sha256": "eb66d42d05e9d0cc61f25f2554295185f0a47c274409a6a42569caecbcc46593",
+          "sha256": "eb66d42d05e9d0cc61f25f2554295185f0a47c274409a6a42569caecbcc46593"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(2)(a)",
+          "provision_sha256": "426264ec69d83d46beb753772101a1805af1de11dbb19670dc45ca009daf4f94",
+          "sha256": "426264ec69d83d46beb753772101a1805af1de11dbb19670dc45ca009daf4f94"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(2)(b)",
+          "provision_sha256": "3c7bee1b9230ad2bc68d1ba21a4b0775afdacae36cd2ba26c8aeaa8a5441de66",
+          "sha256": "3c7bee1b9230ad2bc68d1ba21a4b0775afdacae36cd2ba26c8aeaa8a5441de66"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(2A)",
+          "provision_sha256": "d12adaaa00c9707cf2cecbb339f4a4238e7c9eb9fcb7cfdbb959cc3d71c2fdcd",
+          "sha256": "d12adaaa00c9707cf2cecbb339f4a4238e7c9eb9fcb7cfdbb959cc3d71c2fdcd"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(3)",
+          "provision_sha256": "e45adcda6376975cbae854827e6b22a0449691a6b7b778be3aef63f28bd212d2",
+          "sha256": "e45adcda6376975cbae854827e6b22a0449691a6b7b778be3aef63f28bd212d2"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(4)",
+          "provision_sha256": "40ab00d1ac9420297848a5e0ee23ba0eb884fbb2162d2be93c8c1f02d418f523",
+          "sha256": "40ab00d1ac9420297848a5e0ee23ba0eb884fbb2162d2be93c8c1f02d418f523"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(5)",
+          "provision_sha256": "e94e8f5768009d6c402094fc56277c0ec9eb2c10f213134444cceb6efc2a46c3",
+          "sha256": "e94e8f5768009d6c402094fc56277c0ec9eb2c10f213134444cceb6efc2a46c3"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(6)",
+          "provision_sha256": "e42ef32cfb0213aafe0840c33bcd6fe06d75f3d503c2f3a99b8186e5acdeb7e5",
+          "sha256": "e42ef32cfb0213aafe0840c33bcd6fe06d75f3d503c2f3a99b8186e5acdeb7e5"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(7)",
+          "provision_sha256": "76518bce54445f51030539f994e4070b454ff7742d7348242a0b6fd1a8891ff0",
+          "sha256": "76518bce54445f51030539f994e4070b454ff7742d7348242a0b6fd1a8891ff0"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(8)",
+          "provision_sha256": "9c0d749c529f222aa1407f1bfb3b3ae0a574b0c5a9050ab9946e89eb03490445",
+          "sha256": "9c0d749c529f222aa1407f1bfb3b3ae0a574b0c5a9050ab9946e89eb03490445"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(10A)",
+          "provision_sha256": "2ba76ca5038ec700d8ab7c44161f158c25996f0df44a239987e5b96b566803ae",
+          "sha256": "2ba76ca5038ec700d8ab7c44161f158c25996f0df44a239987e5b96b566803ae"
+        },
+        {
+          "decl": "Lexcore.UK.FSMA.S21.citations",
+          "id": "legislation-uk:ukpga/2000/8/section/21(13)",
+          "provision_sha256": "89fc243df02b806fa2f2b5732c5b790d16fea6ad16a4a8b8f5a86377baf0c120",
+          "sha256": "89fc243df02b806fa2f2b5732c5b790d16fea6ad16a4a8b8f5a86377baf0c120"
+        }
+      ],
+      "module": "Lexcore.UK.FSMA.S21",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.approvedContent",
+            "Lexcore.UK.FSMA.S21.contentApproved",
+            "Lexcore.UK.FSMA.S21.approvalPermitted"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat any approval by an authorised person as enough (s21(2)(b) alone).",
+              "rejected_because": "s21(2A) says the content \"may be approved ... only if\" its conditions are met; ignoring it would accept approvals the Act does not recognise."
+            }
+          ],
+          "decl": "Lexcore.UK.FSMA.S21.obsApproval",
+          "effect": "Exception `approvedContent` requires both `contentApproved` and `approvalPermitted`.",
+          "id": "uk.fsma.s21.approval-gateway",
+          "interpretation": "An approval counts for s21(2)(b) only if s21(2A) is met. s21(2A) refers to s55NA (approval with FCA permission) and to regulations under s55NB; neither is in the corpus, so whether the approval is permitted is the input fact `approvalPermitted`.",
+          "kind": "cross-reference",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(2A)",
+          "provision_sha256": "d12adaaa00c9707cf2cecbb339f4a4238e7c9eb9fcb7cfdbb959cc3d71c2fdcd",
+          "quote": "The content of a communication may be approved for the purposes of this section by an authorised person only if the giving of the approval—",
+          "sha256": "d12adaaa00c9707cf2cecbb339f4a4238e7c9eb9fcb7cfdbb959cc3d71c2fdcd"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.authorisedPerson",
+            "Lexcore.UK.FSMA.S21.communicatorAuthorised"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FSMA.S21.obsAuthorisedPerson",
+          "effect": "Exception `authorisedPerson`; when `communicatorAuthorised` is known true the rule cannot fire (`exempt_never_violates`).",
+          "id": "uk.fsma.s21.authorised-person",
+          "interpretation": "s21(1) does not apply when the communicator A is an authorised person. Encoded as an exception whose condition is the fact `communicatorAuthorised`. The exemption is about A, not about the approver or the recipient.",
+          "kind": "carve-out",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(2)(a)",
+          "provision_sha256": "426264ec69d83d46beb753772101a1805af1de11dbb19670dc45ca009daf4f94",
+          "quote": "A is an authorised person; or",
+          "sha256": "426264ec69d83d46beb753772101a1805af1de11dbb19670dc45ca009daf4f94"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.inducesClaimsManagement",
+            "Lexcore.UK.FSMA.S21.applies"
+          ],
+          "alternatives": [
+            {
+              "reading": "Leave s21(1)(b) out of scope.",
+              "rejected_because": "The restriction in s21(1) covers both limbs; dropping one would let a claims management promotion read as outside s21."
+            }
+          ],
+          "decl": "Lexcore.UK.FSMA.S21.obsClaimsManagement",
+          "effect": "`applies` is true if either inducement fact is true; `inducesClaimsManagement` is index 3.",
+          "id": "uk.fsma.s21.claims-management-limb",
+          "interpretation": "The s21(1)(b) limb is modelled alongside s21(1)(a) as an alternative trigger, with its definition folded into an input fact like the investment limb.",
+          "kind": "scope",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(10A)",
+          "provision_sha256": "2ba76ca5038ec700d8ab7c44161f158c25996f0df44a239987e5b96b566803ae",
+          "quote": "“Engaging in claims management activity” means entering into or offering to enter into an agreement the making or performance of which by either party constitutes a controlled claims management activity.",
+          "sha256": "2ba76ca5038ec700d8ab7c44161f158c25996f0df44a239987e5b96b566803ae"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.communicates",
+            "Lexcore.UK.FSMA.S21.violated"
+          ],
+          "alternatives": [
+            {
+              "reading": "Only the person who transmits the communication communicates it.",
+              "rejected_because": "s21(13) extends \"communicate\" to causing a communication to be made."
+            }
+          ],
+          "decl": "Lexcore.UK.FSMA.S21.obsCommunicate",
+          "effect": "Fact `communicates` (index 0) is defined to include causing; the model has no separate fact for the transmitting person.",
+          "id": "uk.fsma.s21.communicate-includes-causing",
+          "interpretation": "The fact `communicates` is true when A makes the communication or causes it to be made.",
+          "kind": "definition-dependency",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(13)",
+          "provision_sha256": "89fc243df02b806fa2f2b5732c5b790d16fea6ad16a4a8b8f5a86377baf0c120",
+          "quote": "“Communicate” includes causing a communication to be made.",
+          "sha256": "89fc243df02b806fa2f2b5732c5b790d16fea6ad16a4a8b8f5a86377baf0c120"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.inCourseOfBusiness",
+            "Lexcore.UK.FSMA.S21.violated"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat every communication by a firm or a person paid for it as in the course of business.",
+              "rejected_because": "s21(4) gives the boundary to Treasury orders; a fixed test in the model would contradict any order made under it."
+            }
+          ],
+          "decl": "Lexcore.UK.FSMA.S21.obsCourseOfBusiness",
+          "effect": "Fact `inCourseOfBusiness` (index 1); unknown makes the rule escalate unless an exemption is known.",
+          "id": "uk.fsma.s21.course-of-business",
+          "interpretation": "Whether A acts in the course of business is an input fact. The Treasury's power under s21(4) to deem a person to be, or not to be, acting in the course of business is not applied here; an order made under it would be a separate formalisation feeding this fact.",
+          "kind": "discretion",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(4)",
+          "provision_sha256": "40ab00d1ac9420297848a5e0ee23ba0eb884fbb2162d2be93c8c1f02d418f523",
+          "quote": "The Treasury may by order specify circumstances in which a person is to be regarded for the purposes of subsection (1) as—",
+          "sha256": "40ab00d1ac9420297848a5e0ee23ba0eb884fbb2162d2be93c8c1f02d418f523"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.inducesInvestmentActivity"
+          ],
+          "alternatives": [
+            {
+              "reading": "Enumerate the controlled activities and investments in this module.",
+              "rejected_because": "They are specified in a Treasury order (s21(15)), not in s21; they belong to a formalisation of that order."
+            }
+          ],
+          "decl": "Lexcore.UK.FSMA.S21.obsInvestmentActivity",
+          "effect": "Fact `inducesInvestmentActivity` (index 2) means: an invitation or inducement to do what s21(8) defines, as specified under s21(9)-(10).",
+          "id": "uk.fsma.s21.engaging-in-investment-activity",
+          "interpretation": "The definition in s21(8), with \"controlled activity\" and \"controlled investment\" in s21(9)-(10) specified by Treasury order, is folded into the input fact; the specified kinds of activity and investment are not enumerated here.",
+          "kind": "definition-dependency",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(8)",
+          "provision_sha256": "9c0d749c529f222aa1407f1bfb3b3ae0a574b0c5a9050ab9946e89eb03490445",
+          "quote": "“Engaging in investment activity” means—",
+          "sha256": "9c0d749c529f222aa1407f1bfb3b3ae0a574b0c5a9050ab9946e89eb03490445"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.inducesInvestmentActivity",
+            "Lexcore.UK.FSMA.S21.inducesClaimsManagement",
+            "Lexcore.UK.FSMA.S21.applies"
+          ],
+          "alternatives": [
+            {
+              "reading": "Encode a test (for example: the communication contains a call to action or a means of response).",
+              "rejected_because": "Nothing in s21 states such a test; encoding one would put words into the provision."
+            },
+            {
+              "reading": "Treat any communication that mentions an investment as an inducement.",
+              "rejected_because": "Over-inclusive: the text requires an invitation or inducement to engage in the activity, not a mention of it."
+            }
+          ],
+          "decl": "Lexcore.UK.FSMA.S21.obsInvitationOrInducement",
+          "effect": "Facts `inducesInvestmentActivity` and `inducesClaimsManagement` (indices 2 and 3) carry the whole question.",
+          "id": "uk.fsma.s21.invitation-or-inducement",
+          "interpretation": "\"Invitation or inducement\" is not defined in s21. It is an input fact decided outside the model; the model encodes no test for it.",
+          "kind": "ambiguity",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(1)",
+          "provision_sha256": "1c6a6803549c0b3aca88a9b47345508ecf2ed070cb6fd8c6b93913582186f866",
+          "quote": "communicate an invitation or inducement to",
+          "sha256": "1c6a6803549c0b3aca88a9b47345508ecf2ed070cb6fd8c6b93913582186f866"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.applies"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.UK.FSMA.S21.obsRepealOfS21_3",
+          "effect": "None at the pinned date; the pin on s21(3) is what forces a review if it is repealed.",
+          "id": "uk.fsma.s21.repeal-power-s21-3",
+          "interpretation": "The model is the text as of the pinned date (2026-07-15), with s21(3) in force. If s21(3) is repealed, the corpus text changes, the pin of s21(3) fails, and the module must be revised.",
+          "kind": "temporal",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(7)",
+          "provision_sha256": "76518bce54445f51030539f994e4070b454ff7742d7348242a0b6fd1a8891ff0",
+          "quote": "The Treasury may by order repeal subsection (3).",
+          "sha256": "76518bce54445f51030539f994e4070b454ff7742d7348242a0b6fd1a8891ff0"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.originatesOutsideUK",
+            "Lexcore.UK.FSMA.S21.capableOfEffectInUK",
+            "Lexcore.UK.FSMA.S21.applies"
+          ],
+          "alternatives": [
+            {
+              "reading": "Model s21(3) as an exemption (an exception that disapplies the rule).",
+              "rejected_because": "The text says s21(1) \"applies only if\": it limits the rule's application rather than carving a case out of it. The difference matters for which facts must be known: an overseas communication needs `capableOfEffectInUK` known either way."
+            }
+          ],
+          "decl": "Lexcore.UK.FSMA.S21.obsTerritorial",
+          "effect": "`applies` requires: not `originatesOutsideUK`, or `capableOfEffectInUK`.",
+          "id": "uk.fsma.s21.territorial-limit",
+          "interpretation": "s21(3) limits when s21(1) applies: for a communication originating outside the UK, s21(1) applies only if it is capable of having an effect in the UK. It is part of `applies`, not an exception.",
+          "kind": "scope",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(3)",
+          "provision_sha256": "e45adcda6376975cbae854827e6b22a0449691a6b7b778be3aef63f28bd212d2",
+          "quote": "In the case of a communication originating outside the United Kingdom, subsection (1) applies only if the communication is capable of having an effect in the United Kingdom.",
+          "sha256": "e45adcda6376975cbae854827e6b22a0449691a6b7b778be3aef63f28bd212d2"
+        },
+        {
+          "affects": [
+            "Lexcore.UK.FSMA.S21.treasuryOrder",
+            "Lexcore.UK.FSMA.S21.treasuryOrderExemption"
+          ],
+          "alternatives": [
+            {
+              "reading": "Mark the Treasury-order exemptions as known but not encoded, so the rule could never report a definite violation.",
+              "rejected_because": "That would make the model unable to say anything definite about a communication no order exempts; an explicit input keeps the model decisive when the answer is known and escalates when it is not."
+            }
+          ],
+          "decl": "Lexcore.UK.FSMA.S21.obsTreasuryOrder",
+          "effect": "Exception `treasuryOrder`; `treasuryOrderExemption` unknown makes a communication within s21(1) escalate rather than violate.",
+          "id": "uk.fsma.s21.treasury-order-exemptions",
+          "interpretation": "Exemptions made by Treasury order (s21(5), (6)) are one input fact: an exemption in such an order applies. Their content (the Financial Promotion Order 2005, corpus doc uksi/2005/1529) is a separate formalisation.",
+          "kind": "cross-reference",
+          "provision": "legislation-uk:ukpga/2000/8/section/21(5)",
+          "provision_sha256": "e94e8f5768009d6c402094fc56277c0ec9eb2c10f213134444cceb6efc2a46c3",
+          "quote": "The Treasury may by order specify circumstances (which may include compliance with financial promotion rules) in which subsection (1) does not apply.",
+          "sha256": "e94e8f5768009d6c402094fc56277c0ec9eb2c10f213134444cceb6efc2a46c3"
+        }
+      ]
+    }
+  ],
+  "schema": "lexcore-registry/1"
+}
