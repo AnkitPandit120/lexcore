@@ -3,6 +3,232 @@
     {
       "citations": [
         {
+          "decl": "Lexcore.CA.BankAct.S413.citations",
+          "id": "justice-ca:eng/acts/B-1.01/section/413(1)",
+          "provision_sha256": "fec017f6806dbc75bac38675db429eb491b7dde935d690eee7a0a40b212a62a7",
+          "sha256": "fec017f6806dbc75bac38675db429eb491b7dde935d690eee7a0a40b212a62a7"
+        },
+        {
+          "decl": "Lexcore.CA.BankAct.S413.citations",
+          "id": "justice-ca:eng/acts/B-1.01/section/413(1)(a)",
+          "provision_sha256": "73f74d072be5ea748093fb7ecdf19f254936ee364c7395c540541512a1eac37e",
+          "sha256": "73f74d072be5ea748093fb7ecdf19f254936ee364c7395c540541512a1eac37e"
+        },
+        {
+          "decl": "Lexcore.CA.BankAct.S413.citations",
+          "id": "justice-ca:eng/acts/B-1.01/section/413(1)(b)",
+          "provision_sha256": "d79d0eb3c60a091b00a026ee4d53e5ea963bb91ccfe880bc00f7e0df638dbdba",
+          "sha256": "d79d0eb3c60a091b00a026ee4d53e5ea963bb91ccfe880bc00f7e0df638dbdba"
+        },
+        {
+          "decl": "Lexcore.CA.BankAct.S413.citations",
+          "id": "justice-ca:eng/acts/B-1.01/section/413(1)(c)",
+          "provision_sha256": "3e04918bb51bb7612ad2eaef11c69e5c8725c7a1e68ed45daf89124f57ac9da7",
+          "sha256": "3e04918bb51bb7612ad2eaef11c69e5c8725c7a1e68ed45daf89124f57ac9da7"
+        },
+        {
+          "decl": "Lexcore.CA.BankAct.S413.citations",
+          "id": "justice-ca:eng/acts/B-1.01/section/413(3)",
+          "provision_sha256": "58137e1248d52192495b8e9a2d28f9afd5d82f8c0a1a73c17f771624a814efa6",
+          "sha256": "58137e1248d52192495b8e9a2d28f9afd5d82f8c0a1a73c17f771624a814efa6"
+        },
+        {
+          "decl": "Lexcore.CA.BankAct.S413.citations",
+          "id": "justice-ca:eng/acts/B-1.01/section/413(5)",
+          "provision_sha256": "b9214049edb008a992bbdd4ca21f5ebe81b0041b249d298e1156a39fe6044866",
+          "sha256": "b9214049edb008a992bbdd4ca21f5ebe81b0041b249d298e1156a39fe6044866"
+        },
+        {
+          "decl": "Lexcore.CA.BankAct.S413.citations",
+          "id": "justice-ca:fra/lois/B-1.01/article/413(1)",
+          "provision_sha256": "7b071f2cbf0ed12621ead0ed1abdc4b964c808eddb9a6148596ce61b82e40f14",
+          "sha256": "7b071f2cbf0ed12621ead0ed1abdc4b964c808eddb9a6148596ce61b82e40f14"
+        },
+        {
+          "decl": "Lexcore.CA.BankAct.S413.citations",
+          "id": "justice-ca:fra/lois/B-1.01/article/413(1)(b)",
+          "provision_sha256": "22f0b60bbed1523e9b7d19c421e77e148514c49d960598d687ca779e3a09e20f",
+          "sha256": "22f0b60bbed1523e9b7d19c421e77e148514c49d960598d687ca779e3a09e20f"
+        }
+      ],
+      "module": "Lexcore.CA.BankAct.S413",
+      "observations": [
+        {
+          "affects": [
+            "Lexcore.CA.BankAct.S413.isBank",
+            "Lexcore.CA.BankAct.S413.applies"
+          ],
+          "alternatives": [
+            {
+              "reading": "Read \"bank\" as any deposit-taking institution.",
+              "rejected_because": "\"Bank\" is a defined term of the Act; s413 restricts banks so defined, not deposit takers in general (other federal and provincial statutes govern those)."
+            }
+          ],
+          "decl": "Lexcore.CA.BankAct.S413.obsBank",
+          "effect": "Fact `isBank` (index 0) is the whole of `applies`; with it unknown the rule escalates unless a permitted route is known.",
+          "id": "ca.bank-act.s413.bank",
+          "interpretation": "\"Bank\" is the defined term of the Bank Act (section 2, by reference to the banks listed in its Schedules). The definition is not pinned in this module; whether the entity is a bank is the input fact `isBank`.",
+          "kind": "definition-dependency",
+          "provision": "justice-ca:eng/acts/B-1.01/section/413(1)",
+          "provision_sha256": "fec017f6806dbc75bac38675db429eb491b7dde935d690eee7a0a40b212a62a7",
+          "quote": "A bank shall not accept deposits in Canada unless",
+          "sha256": "fec017f6806dbc75bac38675db429eb491b7dde935d690eee7a0a40b212a62a7"
+        },
+        {
+          "affects": [
+            "Lexcore.CA.BankAct.S413.cdicAuthorisation",
+            "Lexcore.CA.BankAct.S413.authorisedNonMember"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.CA.BankAct.S413.obsCdicAuthorisation",
+          "effect": "Exception `cdicAuthorisation`.",
+          "id": "ca.bank-act.s413.cdic-26-03-authorisation",
+          "interpretation": "(b) holds when an authorisation under s26.03(1) of the CDIC Act exists. Whether one was given is the input fact `authorisedNonMember`; the CDIC Act is not formalised.",
+          "kind": "cross-reference",
+          "provision": "justice-ca:eng/acts/B-1.01/section/413(1)(b)",
+          "provision_sha256": "d79d0eb3c60a091b00a026ee4d53e5ea963bb91ccfe880bc00f7e0df638dbdba",
+          "quote": "it has been authorized under subsection 26.03(1) of that Act to accept deposits without being a member institution",
+          "sha256": "d79d0eb3c60a091b00a026ee4d53e5ea963bb91ccfe880bc00f7e0df638dbdba"
+        },
+        {
+          "affects": [
+            "Lexcore.CA.BankAct.S413.acceptsDeposits",
+            "Lexcore.CA.BankAct.S413.violated"
+          ],
+          "alternatives": [
+            {
+              "reading": "Apply the s413(5) meaning (the CDIC Act schedule, less prescribed deposits) to s413(1) as well.",
+              "rejected_because": "The text limits the definition: \"For the purpose of subsection (3)\"."
+            }
+          ],
+          "decl": "Lexcore.CA.BankAct.S413.obsDeposit",
+          "effect": "Fact `acceptsDeposits` (index 1) is an input, not derived from the CDIC Act schedule; the \"does not include prescribed deposits\" carve-out of s413(5) does not touch the rule.",
+          "id": "ca.bank-act.s413.deposit-undefined-in-1",
+          "interpretation": "s413(5) defines \"deposit\" only for subsection (3), and its exclusion of prescribed deposits applies only there. In s413(1) \"deposits\" keeps its ordinary meaning; whether the bank accepts deposits is the input fact `acceptsDeposits`.",
+          "kind": "ambiguity",
+          "provision": "justice-ca:eng/acts/B-1.01/section/413(5)",
+          "provision_sha256": "b9214049edb008a992bbdd4ca21f5ebe81b0041b249d298e1156a39fe6044866",
+          "quote": "For the purpose of subsection (3), deposit has the meaning",
+          "sha256": "b9214049edb008a992bbdd4ca21f5ebe81b0041b249d298e1156a39fe6044866"
+        },
+        {
+          "affects": [
+            "Lexcore.CA.BankAct.S413.restriction"
+          ],
+          "alternatives": [
+            {
+              "reading": "Read the English text alone.",
+              "rejected_because": "English and French federal statutes are equally authoritative; a reading must hold for both versions."
+            }
+          ],
+          "decl": "Lexcore.CA.BankAct.S413.obsFrench",
+          "effect": "None beyond the English reading: `restriction` and its exceptions are unchanged.",
+          "id": "ca.bank-act.s413.bilingual-reading",
+          "interpretation": "Both language versions are authoritative. The French (\"Il est interdit ... sauf\") states the same prohibition with the same three exceptions as the English (\"shall not ... unless\"); the model follows both. The corpus marker detector reads English only, so the French carve-outs are accounted for through the English provisions.",
+          "kind": "translation",
+          "provision": "justice-ca:fra/lois/B-1.01/article/413(1)",
+          "provision_sha256": "7b071f2cbf0ed12621ead0ed1abdc4b964c808eddb9a6148596ce61b82e40f14",
+          "quote": "Il est interdit à la banque d’accepter des dépôts au Canada, sauf :",
+          "sha256": "7b071f2cbf0ed12621ead0ed1abdc4b964c808eddb9a6148596ce61b82e40f14"
+        },
+        {
+          "affects": [
+            "Lexcore.CA.BankAct.S413.cdicAuthorisation"
+          ],
+          "alternatives": [
+            {
+              "reading": "Add \"not a member institution\" as a condition of exception (b).",
+              "rejected_because": "Members are permitted by (a) anyway, so the extra condition could only turn a permitted case into an escalation; both versions describe the authorisation, not a further requirement."
+            }
+          ],
+          "decl": "Lexcore.CA.BankAct.S413.obsFrenchB",
+          "effect": "Exception `cdicAuthorisation` depends on `authorisedNonMember` only.",
+          "id": "ca.bank-act.s413.bilingual-1-b",
+          "interpretation": "The French (b) (\"n’étant pas une institution membre\", not being a member institution) agrees with the English (\"without being a member institution\"): the authorisation route is for non-members. A member is already covered by (a), so the model does not require non-membership in (b).",
+          "kind": "translation",
+          "provision": "justice-ca:fra/lois/B-1.01/article/413(1)(b)",
+          "provision_sha256": "22f0b60bbed1523e9b7d19c421e77e148514c49d960598d687ca779e3a09e20f",
+          "quote": "si, n’étant pas une institution membre, elle a été autorisée à le faire au titre du paragraphe 26.03(1) de cette loi;",
+          "sha256": "22f0b60bbed1523e9b7d19c421e77e148514c49d960598d687ca779e3a09e20f"
+        },
+        {
+          "affects": [
+            "Lexcore.CA.BankAct.S413.inCanada",
+            "Lexcore.CA.BankAct.S413.violated"
+          ],
+          "alternatives": [
+            {
+              "reading": "Treat any deposit by a Canadian resident as accepted in Canada.",
+              "rejected_because": "The text locates the acceptance (\"accept deposits in Canada\"), not the depositor."
+            }
+          ],
+          "decl": "Lexcore.CA.BankAct.S413.obsInCanada",
+          "effect": "`violated` requires both `acceptsDeposits` and `inCanada`.",
+          "id": "ca.bank-act.s413.in-canada",
+          "interpretation": "The prohibition covers deposits accepted in Canada. Where a deposit is accepted is an input fact; the model has no test for it.",
+          "kind": "scope",
+          "provision": "justice-ca:eng/acts/B-1.01/section/413(1)",
+          "provision_sha256": "fec017f6806dbc75bac38675db429eb491b7dde935d690eee7a0a40b212a62a7",
+          "quote": "accept deposits in Canada",
+          "sha256": "fec017f6806dbc75bac38675db429eb491b7dde935d690eee7a0a40b212a62a7"
+        },
+        {
+          "affects": [
+            "Lexcore.CA.BankAct.S413.memberInstitution",
+            "Lexcore.CA.BankAct.S413.cdicMember"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.CA.BankAct.S413.obsMember",
+          "effect": "Exception `memberInstitution`; when `cdicMember` is known true the rule cannot fire (`permitted_never_violates`).",
+          "id": "ca.bank-act.s413.cdic-member",
+          "interpretation": "The \"unless\" of s413(1) introduces three alternative conditions, each encoded as an exception. (a) holds when the bank is a CDIC member institution; membership is decided under the CDIC Act, which is not in the corpus, so it is the input fact `cdicMember`.",
+          "kind": "carve-out",
+          "provision": "justice-ca:eng/acts/B-1.01/section/413(1)(a)",
+          "provision_sha256": "73f74d072be5ea748093fb7ecdf19f254936ee364c7395c540541512a1eac37e",
+          "quote": "it is a member institution, as defined in section 2 of the Canada Deposit Insurance Corporation Act;",
+          "sha256": "73f74d072be5ea748093fb7ecdf19f254936ee364c7395c540541512a1eac37e"
+        },
+        {
+          "affects": [
+            "Lexcore.CA.BankAct.S413.smallDepositOrder",
+            "Lexcore.CA.BankAct.S413.orderAuthorisesSmallDeposits"
+          ],
+          "alternatives": [
+            {
+              "reading": "Make (c) hold only while the bank also meets the s413(3) ratio.",
+              "rejected_because": "(1)(c) speaks of what the order authorises; s413(3) imposes its own duty (\"shall ensure\") on banks under (1)(b) or (c), so a breach of the ratio is a breach of (3), not an unpermitted acceptance under (1)."
+            }
+          ],
+          "decl": "Lexcore.CA.BankAct.S413.obsOrder",
+          "effect": "Exception `smallDepositOrder`; s413(3) is out of scope (see `obsRatioDuty`).",
+          "id": "ca.bank-act.s413.order-and-ratio-duty",
+          "interpretation": "(c) is read as a condition on the content of the bank's order, and encoded as the fact `orderAuthorisesSmallDeposits`. Whether the bank then keeps within subsection (3) is a separate duty of s413(3), which this model does not formalise.",
+          "kind": "scope",
+          "provision": "justice-ca:eng/acts/B-1.01/section/413(1)(c)",
+          "provision_sha256": "3e04918bb51bb7612ad2eaef11c69e5c8725c7a1e68ed45daf89124f57ac9da7",
+          "quote": "the order approving the commencement and carrying on of business by the bank authorizes it to accept deposits solely in accordance with subsection (3).",
+          "sha256": "3e04918bb51bb7612ad2eaef11c69e5c8725c7a1e68ed45daf89124f57ac9da7"
+        },
+        {
+          "affects": [
+            "Lexcore.CA.BankAct.S413.restriction"
+          ],
+          "alternatives": [],
+          "decl": "Lexcore.CA.BankAct.S413.obsRatioDuty",
+          "effect": "None on `restriction`; a consumer that needs s413(3) must check it separately.",
+          "id": "ca.bank-act.s413.ratio-duty-not-modelled",
+          "interpretation": "The s413(3) duty (deposits under $150,000, summed over the preceding 30 days, at most 1% of all deposits payable in Canada) is not formalised. It compares two amounts, and the condition language compares a fact with a constant only.",
+          "kind": "scope",
+          "provision": "justice-ca:eng/acts/B-1.01/section/413(3)",
+          "provision_sha256": "58137e1248d52192495b8e9a2d28f9afd5d82f8c0a1a73c17f771624a814efa6",
+          "quote": "A bank referred to in paragraph (1)(b) or (c) shall ensure that",
+          "sha256": "58137e1248d52192495b8e9a2d28f9afd5d82f8c0a1a73c17f771624a814efa6"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
           "decl": "Lexcore.UK.FSMA.S21.citations",
           "id": "legislation-uk:ukpga/2000/8/section/21(1)",
           "provision_sha256": "1c6a6803549c0b3aca88a9b47345508ecf2ed070cb6fd8c6b93913582186f866",
