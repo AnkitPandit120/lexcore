@@ -18,7 +18,8 @@ It has two halves:
 
 The corpus covers the UK (FSMA 2000 s21 and the Financial Promotion Order 2005), the EU (MiCA,
 Regulation (EU) 2023/1114) and the US (17 CFR: Rule 144, Regulation D, Rule 15c3-5, Regulation
-Best Interest and others). The aim is to cover as many G20 economies as possible.
+Best Interest and others; 15 U.S.C. 77e and 77q, Securities Act sections 5 and 17). The aim is
+to cover as many G20 economies as possible.
 
 Formalisations so far:
 
@@ -26,6 +27,10 @@ Formalisations so far:
   promotion and its exemption routes. This is the worked example that sets the pattern.
 - [`Lexcore/US/CFR17/Rule144.lean`](Lexcore/US/CFR17/Rule144.lean): the Rule 144(b)(1) safe
   harbour for resales by non-affiliates (holding period and current public information).
+- [`Lexcore/US/CFR17/Rule144Conditions.lean`](Lexcore/US/CFR17/Rule144Conditions.lean): every
+  condition of the Rule 144 safe harbour ((c)-(i) and the Preliminary Note), for affiliates and
+  non-affiliates, with proofs that it agrees with the (b)(1) model (`refines_b1`,
+  `b1_available_clears`).
 
 > **Not legal advice.** A formalisation is a reading of legal text. Its observations record the
 > choices behind that reading. No module has had legal review unless it says so.
@@ -202,6 +207,7 @@ Lexcore/Observation.lean    observations, @[observation], @[citations], #observa
 Lexcore/Corpus/             GENERATED from the manifest (lexcore gen-lean)
 Lexcore/UK/FSMA/S21.lean    worked formalisation (FSMA 2000 s21)
 Lexcore/US/CFR17/Rule144.lean  Rule 144(b)(1) safe harbour
+Lexcore/US/CFR17/Rule144Conditions.lean  Rule 144, every condition (c)-(i)
 index/registry.json         GENERATED citations and observations per module (lexcore registry --export)
 scripts/                    registry export, axiom audit, drift issue script
 SEMANTICS.md                corpus format and rule semantics (the contract)
