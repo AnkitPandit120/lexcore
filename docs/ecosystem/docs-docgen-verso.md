@@ -28,14 +28,14 @@ Then run `cd docbuild && lake update doc-gen4 && lake build Lexcore:docs`. Outpu
 Things to know:
 - **Pin `rev` to the toolchain tag**, not `main`, and bump it in the same PR as `lean-toolchain`. Projects that do this (geolean, math_physics_theory) run `lake -d docbuild update` as part of the bump ([geolean](https://github.com/gmboquet/geolean), [math_physics_theory PR #4](https://github.com/math-physics-lab/math_physics_theory/pull/4)).
 - doc-gen4 also documents `Init`, `Lean`, `Lake` and `Std`, which inflates the site. One Mathlib-based project reports 341 MB, under GitHub Pages' 1 GB cap ([sql_equiv PR #498](https://github.com/evelynmitchell/sql_equiv/pull/498)). lexcore has no Mathlib, so it should be far smaller.
-- Use `DOCGEN_SRC` to control source links: `file` for a private checkout with no public origin, and the default GitHub links once public.
+- Use `DOCGEN_SRC` to control source links: `file` for a local checkout with no public origin, and the default GitHub links otherwise.
 - If pages come out empty, a stale doc-gen4 binary is the known cause. The fix is `lake clean` in `docbuild/` ([fork README](https://github.com/gametheoryinlean/docgen)).
 
 **What makes doc-gen4 output useful for lexcore.** Every `Provision`, `Observation` and corpus declaration should carry a docstring. Lead with the citation (instrument, section, version date), then the source URL and the text hash. doc-gen4 renders docstrings as Markdown, so the API site doubles as a browsable, hyperlinked register. Enforce this with a docstring check in CI (see [dependencies and linters](dependencies-linters.md)). Generated corpus files should emit their docstrings from the register.
 
-**Phasing**
-- Phase 0 (private): build docs in CI on every PR and upload them as a workflow artifact. Do not deploy, because GitHub Pages on a private repo would need a paid plan and Pages sites are public.
-- Phase 1 (launch): deploy on push to `main` to the org's docs host (the org pattern is `docs.esploro.group/<repo>/`) or to GitHub Pages. Deploy with `upload-pages-artifact` + `deploy-pages`, and set Pages' source to "GitHub Actions" ([math_physics_theory PR #4](https://github.com/math-physics-lab/math_physics_theory/pull/4)).
+**Plan** ([#65](https://github.com/esploro-group/lexcore/issues/65))
+- Build docs in CI on every PR.
+- Deploy on push to `main` to GitHub Pages. Deploy with `upload-pages-artifact` + `deploy-pages`, and set Pages' source to "GitHub Actions" ([math_physics_theory PR #4](https://github.com/math-physics-lab/math_physics_theory/pull/4)).
 
 ## Verso: narrative docs and website
 
@@ -55,4 +55,4 @@ Verso, Verso Blueprint and Workbench are explicit priorities in the FRO's Sept 2
 
 **Toolchain caveat.** Verso and Verso Blueprint follow Lean release candidates closely. Confirm a Verso tag exists for lexcore's toolchain before each bump, as with doc-gen4.
 
-**Phasing.** Phase 1: a minimal Manual-genre guide with the four chapters above, served under the same docs host as the API docs, in sub-paths `/api/` and `/guide/`. Phase 2: a project homepage in the website genre, if the org site does not already cover it.
+**Plan.** Next: a minimal Manual-genre guide with the four chapters above, served beside the API docs, in sub-paths `/api/` and `/guide/` ([#72](https://github.com/esploro-group/lexcore/issues/72)). Later: a project homepage in the website genre, if the org site does not already cover it.

@@ -38,6 +38,6 @@ Nodes in the register but not yet in Lean render as "not started". The blueprint
 
 ## Plan
 
-- **Phase 1 (pilot):** UK only, seeded from FSMA s21 and its immediate cross-references. A nested `blueprint/` Lake project, built in CI and published beside the docs.
-- **Phase 2:** one blueprint per G20 jurisdiction in the register, generated scaffolding from register entries, a summary page across jurisdictions.
+- **Next (pilot, [#73](https://github.com/esploro-group/lexcore/issues/73)):** UK only, seeded from FSMA s21 and its immediate cross-references. A nested `blueprint/` Lake project, built in CI and published beside the docs.
+- **Later ([#76](https://github.com/esploro-group/lexcore/issues/76)):** one blueprint per G20 jurisdiction in the register, generated scaffolding from register entries, a summary page across jurisdictions.
 - **Fallback:** if Verso Blueprint lags lexcore's toolchain (it tracks release candidates, [PR #466](https://github.com/leanprover/verso-blueprint/pull/466)), use LeanArchitect + leanblueprint, and generate its LaTeX from the same register data. LeanArchitect's attribute would also have to stay out of the main library.

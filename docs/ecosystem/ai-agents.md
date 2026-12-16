@@ -37,9 +37,9 @@ The legal side has very little evaluation data. The *Closing the Loop* paper arg
 | **Observation retrieval** | a question about an interpretive choice | Gold observation IDs |
 
 Design rules:
-- **Split by jurisdiction and by version date**, so models cannot memorise the test set from the public repo. Keep a **held-out set private** even after launch. Contamination is the main risk for any public Lean benchmark.
+- **Split by jurisdiction and by version date**, so models cannot memorise the test set from the public repo. Keep a **held-out set** out of the public repository. Contamination is the main risk for any public Lean benchmark.
 - Publish task files in a format the existing harnesses read: REPL commands for Kimina and LeanInteract, and theorem-with-`sorry` files for Pantograph and LeanDojo-v2. Every major prover pipeline can then run it unchanged.
 - Version the benchmark alongside lexcore releases and pin its toolchain, as Palomar pins toolchains per entry ([about](https://palomar-registry.org/about.html)).
 - Tracing with LeanDojo-v2 or Pantograph produces (state, tactic) pairs from lexcore's `Theorems`/`Lits` proofs as a training set. The corpus is small, but its domain is new to these models.
 
-**Phasing.** Phase 0: a lean-lsp-mcp section in AGENTS.md, and the lexcore MCP server with lookup only. Phase 1: verdict evaluation via LeanInteract, plus benchmark v0 for UK only with a private held-out split. Phase 2: a benchmark across jurisdictions, a Nerodia binding, Lean Beam integration once it is distributed with Lean, and outreach to prover groups through the owner.
+**Plan.** Now: a lean-lsp-mcp section in AGENTS.md ([#69](https://github.com/esploro-group/lexcore/issues/69)), and the lexcore MCP server with lookup only ([#70](https://github.com/esploro-group/lexcore/issues/70)). Next: verdict evaluation via LeanInteract ([#74](https://github.com/esploro-group/lexcore/issues/74)), plus benchmark v0 for UK only with a held-out split ([#75](https://github.com/esploro-group/lexcore/issues/75)). Later: a benchmark across jurisdictions, a Nerodia binding and Lean Beam integration once it is distributed with Lean ([#80](https://github.com/esploro-group/lexcore/issues/80)).

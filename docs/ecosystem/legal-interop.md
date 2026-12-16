@@ -1,6 +1,6 @@
 # Interop with legal rules-as-code projects
 
-_Checked 2026-12-16. Nothing here has been contacted. All outreach waits for launch and the owner._
+_Checked 2026-12-16._
 
 ## Landscape
 
@@ -35,16 +35,15 @@ _Checked 2026-12-16. Nothing here has been contacted. All outreach waits for lau
 
 ## Export paths (from lexcore)
 
-1. **lexcore → Akoma Ntoso references.** Emit AKN-compatible `eId`/URI references on every provision, so any AKN-aware tool can link to them. This is cheap and the most interoperable step.
+1. **lexcore → Akoma Ntoso references.** Emit AKN-compatible `eId`/URI references on every provision, so any AKN-aware tool can link to them. This is cheap and the most interoperable step ([#68](https://github.com/esploro-group/lexcore/issues/68), [#77](https://github.com/esploro-group/lexcore/issues/77)).
 2. **lexcore → LegalRuleML** metadata for rules: deontic operator, authority, temporal validity. Do this only if a consumer asks; it is low priority.
-3. **lexcore → Catala** scopes for a rule pack, for reviewers who read Catala's literate style. L4's Catala exporter shows it is feasible ([PR #474](https://github.com/legalese/l4-ide/pull/474)). Phase 2, experimental.
+3. **lexcore → Catala** scopes for a rule pack, for reviewers who read Catala's literate style. L4's Catala exporter shows it is feasible ([PR #474](https://github.com/legalese/l4-ide/pull/474)). Later, experimental ([#77](https://github.com/esploro-group/lexcore/issues/77)).
 4. **lexcore → OpenFisca** parameters YAML for numeric thresholds, carrying lexcore's citation and hash in `metadata.reference`. This gives OpenFisca users a sourced value.
 5. **JSON export of the register and verdict semantics** (already the Python package's job), documented as a stable schema. Every other export derives from it.
 
-## Possible collaborations (owner to initiate after launch)
+## Collaborations we would welcome
 
 - **awesome-formal-law / STANDARDS.md**: help draft a shared **provision identity and hash** convention: which text normalisation, which hash, which identifier scheme (AKN). lexcore already does this, and a shared convention lets lean-us-law, lean-cn-law and lexcore cross-reference each other. This is the highest-value collaboration.
 - **lean-us-law and lean-cn-law**: agree on a common minimal `Provision` interface, possibly a tiny shared package, so that cross-border financial rules (e.g. US securities law vs. a G20 peer) can be compared in one Lean environment. All three are core-only, so they can be combined.
 - **Catala team**: share the default-logic ↔ three-valued semantics correspondence. A Lean formalisation of Catala's default calculus would interest both sides.
 - **Blawx**: Blawx-MCP plus a lexcore MCP server could support side-by-side agent harness tests.
-- **OECD OPSI Rules as Code** and the rules-as-code community forums: one introduction post, following the org's launch rules (no tagging).
