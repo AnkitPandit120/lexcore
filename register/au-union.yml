@@ -1,0 +1,91 @@
+jurisdiction: African Union
+code: au-union
+g20: true
+regional_organisation: true
+no_financial_regulator: >-
+  The African Union has no financial regulator and no supranational financial-services rulebook. Financial regulation in
+  Africa is national (and, for monetary unions, regional: e.g. BCEAO/UMOA, BEAC/CEMAC, which are outside this register).
+  The African Central Bank, African Monetary Fund and African Investment Bank envisaged by AU instruments are not
+  operational as regulators. For an African G20 member's financial law see za.yml (South Africa); other AU member states
+  are out of scope for now.
+regulators:
+  - {name: "African Union Commission (no financial supervisory mandate)", url: "https://au.int/"}
+official_language: "en, fr, ar, pt, es, sw (AU working languages)"
+law_portal:
+  name: "African Union - OAU/AU Treaties, Conventions, Protocols and Charters"
+  url: "https://au.int/en/treaties"
+  api: false
+  api_url: null
+  formats: [pdf, html]
+text_licence:
+  summary: "AU site content is marked '© The African Union Commission'; no open reuse licence found. Treaty texts are public international instruments but the AU publishes no explicit reuse terms."
+  url: "https://au.int/"
+  verbatim_storage_ok: "unclear"
+  notes: >-
+    Opened 2026-12: au.int footer shows "© The African Union Commission"; /en/terms-of-use and /en/copyright return 404.
+    Treaties are commonly treated as public-domain official texts, but no AU statement says so - hash-only until the AUC
+    legal counsel's position is found. Strategy and policy documents (AI Strategy, Data Policy Framework) are clearly AUC
+    copyright publications: hash-only.
+official_english: {available: "yes", authoritative: true, url: "https://au.int/en/treaties", licence: "unclear", note: "Treaties are adopted in several AU languages, each typically authentic per the final clauses; check each instrument's authentic-texts clause."}
+instruments:
+  - id: au-malabo
+    title: "African Union Convention on Cyber Security and Personal Data Protection (Malabo Convention, adopted Malabo, 27 June 2014)"
+    domain: [data, resilience]
+    issuer: AU Assembly
+    type: statute
+    binding: true
+    url: "https://au.int/en/treaties/african-union-convention-cyber-security-and-personal-data-protection"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Treaty binding only on states that ratify it; entered into force in 2023 after the 15th ratification (date to confirm from the AU status list). Personal data processing principles, automated decision restriction, cybersecurity obligations on states. Status list PDF linked from the treaty page. South Africa's ratification status to check."
+  - id: au-ai-strategy
+    title: "Continental Artificial Intelligence Strategy (African Union, 2024)"
+    domain: [ai]
+    issuer: AU Executive Council / AUC
+    type: guidance
+    binding: false
+    url: "https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: opened
+    notes: "Policy strategy; no obligations on firms. Context for AI-in-banking book's Africa chapter."
+  - id: au-data-policy-framework
+    title: "AU Data Policy Framework (2022)"
+    domain: [data]
+    issuer: AUC
+    type: guidance
+    binding: false
+    url: "https://au.int/en/documents/20220728/au-data-policy-framework"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: opened
+    notes: "Non-binding framework for harmonising national data governance, incl. cross-border data flows."
+  - id: au-afcfta
+    title: "Agreement Establishing the African Continental Free Trade Area (AfCFTA)"
+    domain: [securities]
+    issuer: AU Assembly
+    type: statute
+    binding: true
+    url: "https://au.int/en/treaties/agreement-establishing-african-continental-free-trade-area"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: seen
+    notes: "Market-access context only (trade in services incl. financial services is negotiated under its Protocol on Trade in Services). Digital Trade Protocol adopted 2024 - status and AU URL to pin."
+  - id: au-amf-protocol
+    title: "Protocol on the Establishment of the African Monetary Fund"
+    domain: []   # context record: no domain obligations
+    issuer: AU Assembly
+    type: statute
+    binding: false
+    url: "https://au.int/en/treaties/protocol-establishment-african-monetary-fund"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: seen
+    notes: "Recorded to document that AU financial institutions are not in operation; not in force as far as we know (check status list). No supervisory powers over firms."
+priority: 3

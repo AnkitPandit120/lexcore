@@ -1,0 +1,125 @@
+jurisdiction: South Africa
+code: za
+g20: true
+au_member: true
+regulators:
+  - {name: "Prudential Authority (South African Reserve Bank)", url: "https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation"}
+  - {name: "Financial Sector Conduct Authority", url: "https://www.fsca.co.za/"}
+  - {name: "Financial Intelligence Centre", url: "https://www.fic.gov.za/"}
+  - {name: "Information Regulator", url: "https://inforegulator.org.za/"}
+  - {name: "National Credit Regulator", url: "https://www.ncr.org.za/"}
+official_language: "en (plus 11 other official languages; Acts are signed in one language)"
+law_portal:
+  name: "South African Government - Acts (gov.za) and National Treasury legislation pages; Government Gazette"
+  url: "https://www.gov.za/documents/acts"
+  api: false
+  api_url: null
+  formats: [pdf, html]
+text_licence:
+  summary: "No copyright subsists in official texts of a legislative, administrative or legal nature (Copyright Act 98 of 1978, s.12(8)(a))."
+  url: "https://www.gov.za/documents/acts"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Statutory exclusion; s.12(8)(a) not re-read by us. Covers Acts, regulations and arguably FSCA/PA standards made under the
+    FSRA (they are legislative instruments). Regulator websites (resbank.co.za, fsca.co.za) carry their own terms - confirm
+    before storing guidance notes. Texts are PDFs of Gazettes; no API or consolidated XML. Unofficial consolidations are not
+    published by government for most financial Acts.
+official_english: {available: "yes", authoritative: true, url: "https://www.gov.za/documents/acts", licence: "Copyright Act s.12(8)(a)", note: "Most financial Acts are signed in English, which is then the authoritative text (Constitution s.82); check the signed language per Act."}
+instruments:
+  - id: za-fsra
+    title: "Financial Sector Regulation Act 9 of 2017"
+    domain: [accountability, resilience, outsourcing, consumer]
+    issuer: Parliament / National Treasury
+    type: statute
+    binding: true
+    url: "https://www.treasury.gov.za/legislation/acts/2017/Act%209%20of%202017%20FinanSectorRegulation.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Twin Peaks framework: PA and FSCA, prudential/conduct/joint standards, significant owners. Gazette 41060, 22 August 2017. gov.za page: gov.za/documents/financial-sector-regulation-act-9-2017-english-sepedi-22-aug-2017-0000."
+  - id: za-js-1-2023
+    title: "Joint Standard 1 of 2023 - IT Governance and Risk Management (FSCA and PA)"
+    domain: [resilience, outsourcing]
+    issuer: FSCA / Prudential Authority
+    type: regulation
+    binding: true
+    url: "https://www.resbank.co.za/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Published 10 November 2023; effective 15 November 2024. Material IT incident notification under para 15.1, template fixed by Joint Notice 2 of 2026. Direct PDF URL to pin."
+  - id: za-js-2-2024
+    title: "Joint Standard 2 of 2024 - Cybersecurity and Cyber Resilience (FSCA and PA)"
+    domain: [resilience]
+    issuer: FSCA / Prudential Authority
+    type: regulation
+    binding: true
+    url: "https://www.resbank.co.za/en/home/publications/publication-detail-pages/prudential-authority/pa-public-awareness/Communication/2024/Joint-Communication-2-of-2024-Publication-of-the-Joint-Standard-Cybersecurity-and-cyber-resilience"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Effective 1 June 2025 (Joint Notice 1 of 2024). Cyber incident notification under para 9.1."
+  - id: za-fais
+    title: "Financial Advisory and Intermediary Services Act 37 of 2002 (FAIS)"
+    domain: [consumer, crypto]
+    issuer: Parliament / FSCA
+    type: statute
+    binding: true
+    url: "https://www.gov.za/documents/acts"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Licensing of FSPs, General Code of Conduct (advertising, disclosure). Crypto assets were declared a financial product under FAIS in 2022 (FSCA declaration - notice number to confirm), bringing CASPs into licensing. Direct URL to pin."
+  - id: za-fic-act
+    title: "Financial Intelligence Centre Act 38 of 2001 (FIC Act)"
+    domain: [aml, crypto]
+    issuer: Parliament / FIC
+    type: statute
+    binding: true
+    url: "https://www.fic.gov.za/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Accountable institutions (Schedule 1, incl. CASPs since 2022 amendments), CDD, cash and suspicious transaction reports. Direct URL to pin."
+  - id: za-popia
+    title: "Protection of Personal Information Act 4 of 2013 (POPIA)"
+    domain: [data, ai]
+    issuer: Parliament / Information Regulator
+    type: statute
+    binding: true
+    url: "https://inforegulator.org.za/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "s.71 automated decision making (with exceptions for contract performance and law/code) - clear exception structure. Direct URL to pin."
+  - id: za-companies-act-ch4
+    title: "Companies Act 71 of 2008 - Chapter 4 (public offerings of company securities)"
+    domain: [securities]
+    issuer: Parliament
+    type: statute
+    binding: true
+    url: "https://www.gov.za/documents/acts"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "s.96 offers not to the public (exemptions incl. minimum subscription threshold), prospectus requirements. Direct URL to pin."
+  - id: za-nca
+    title: "National Credit Act 34 of 2005"
+    domain: [consumer, ai]
+    issuer: Parliament / NCR
+    type: statute
+    binding: true
+    url: "https://www.gov.za/documents/acts"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Affordability assessment, reckless credit, credit marketing restrictions. Direct URL to pin."
+priority: 3
