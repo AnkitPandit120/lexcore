@@ -1,0 +1,173 @@
+jurisdiction: Australia
+code: au
+g20: true
+regulators:
+  - {name: "Australian Securities and Investments Commission", url: "https://asic.gov.au/"}
+  - {name: "Australian Prudential Regulation Authority", url: "https://www.apra.gov.au/"}
+  - {name: "AUSTRAC", url: "https://www.austrac.gov.au/"}
+  - {name: "Office of the Australian Information Commissioner", url: "https://www.oaic.gov.au/"}
+  - {name: "Treasury", url: "https://treasury.gov.au/"}
+official_language: en
+law_portal:
+  name: "Federal Register of Legislation (Office of Parliamentary Counsel)"
+  url: "https://www.legislation.gov.au/"
+  api: true
+  api_url: "https://api.prod.legislation.gov.au/v1/"
+  formats: [html, docx, pdf, epub, json]
+text_licence:
+  summary: "Federal Register of Legislation content is licensed CC BY 4.0 (except the Coat of Arms and third-party material). APRA and ASIC website content is also CC BY 4.0."
+  url: "https://www.legislation.gov.au/terms-of-use"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Opened 2026-12. Attribution wording prescribed: "Sourced from the Federal Register of Legislation at <date>. For the
+    latest information on Australian Government law please go to https://www.legislation.gov.au" (unchanged) or "Based on
+    content from..." (changed). APRA copyright page and ASIC copyright page (opened) both state CC BY 4.0. OData API at
+    api.prod.legislation.gov.au/v1 answered unauthenticated queries (titles search used to confirm the IDs below); no
+    Akoma Ntoso/XML of the text found yet - Word/PDF/HTML are the text formats. Best licence position in the register.
+official_english: {available: "yes", authoritative: true, url: "https://www.legislation.gov.au/", licence: "CC BY 4.0"}
+instruments:
+  - id: au-corporations-act
+    title: "Corporations Act 2001 (C2004A00818) - Ch. 6D fundraising, Ch. 7 financial services, Pt 7.8A design and distribution obligations"
+    domain: [securities, consumer, crypto]
+    issuer: Parliament / ASIC
+    type: statute
+    binding: true
+    url: "https://www.legislation.gov.au/C2004A00818/latest/text"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "s.708 disclosure exemptions (small-scale, sophisticated, professional investors), s.707 on-sale restrictions, s.1018A advertising. Very high formalisation value; multi-volume compilation."
+  - id: au-dafa-2026
+    title: "Corporations Amendment (Digital Assets Framework) Act 2026 (C2026A00038)"
+    domain: [crypto]
+    issuer: Parliament
+    type: statute
+    binding: true
+    url: "https://www.legislation.gov.au/C2026A00038/latest/text"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Register shows made 2026-04-08 and in force. Brings digital asset platforms and tokenised custody platforms into the AFS licensing regime; commencement/transition dates to be read from the Act."
+  - id: au-asic-act
+    title: "Australian Securities and Investments Commission Act 2001 (C2004A00819) - Pt 2 Div 2 consumer protection"
+    domain: [consumer]
+    issuer: Parliament / ASIC
+    type: statute
+    binding: true
+    url: "https://www.legislation.gov.au/C2004A00819/latest/text"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Misleading or deceptive conduct in relation to financial services (s.12DA ff.), unfair contract terms."
+  - id: au-asic-rg234
+    title: "ASIC Regulatory Guide 234 - Advertising financial products and services (including credit): Good practice guidance"
+    domain: [consumer, crypto]
+    issuer: ASIC
+    type: guidance
+    binding: false
+    url: "https://asic.gov.au/regulatory-resources/find-a-document/regulatory-guides/rg-234-advertising-financial-products-and-services-including-credit-good-practice-guidance/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Good-practice guidance for finprom rule pack (warnings, prominence, comparison rates). CC BY 4.0."
+  - id: au-amlctf-act
+    title: "Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (C2006A00169)"
+    domain: [aml, crypto]
+    issuer: Parliament / AUSTRAC
+    type: statute
+    binding: true
+    url: "https://www.legislation.gov.au/C2006A00169/latest/text"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Amended by the AML/CTF Amendment Act 2024 (tranche 2, virtual asset services, travel rule); staged commencement from 31 March 2026 (to confirm)."
+  - id: au-amlctf-rules-2025
+    title: "Anti-Money Laundering and Counter-Terrorism Financing Rules 2025 (F2025L01026)"
+    domain: [aml, crypto]
+    issuer: AUSTRAC
+    type: regulation
+    binding: true
+    url: "https://www.legislation.gov.au/F2025L01026/latest/text"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Replaces the 2007 Rules instrument. Register shows made 2025-08-29, in force."
+  - id: au-privacy-act
+    title: "Privacy Act 1988 (C2004A03712)"
+    domain: [data, ai]
+    issuer: Parliament / OAIC
+    type: statute
+    binding: true
+    url: "https://www.legislation.gov.au/C2004A03712/latest/text"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Privacy and Other Legislation Amendment Act 2024 (C2024A00128, opened via API) adds privacy-policy transparency for substantially automated decisions, commencing 24 months after assent (December 2026 - confirm)."
+  - id: au-far
+    title: "Financial Accountability Regime Act 2023 (C2023A00067)"
+    domain: [accountability]
+    issuer: Parliament / APRA / ASIC
+    type: statute
+    binding: true
+    url: "https://www.legislation.gov.au/C2023A00067/latest/text"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "Replaced BEAR. Accountable persons, accountability maps/statements, deferred remuneration. Close analogue to UK SM&CR - good for cross-jurisdiction comparison."
+  - id: au-apra-cps230
+    title: "APRA Prudential Standard CPS 230 Operational Risk Management"
+    domain: [resilience, outsourcing]
+    issuer: APRA
+    type: regulation
+    binding: true
+    url: "https://www.apra.gov.au/standards/cps-230"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Original determination F2023L01242 commenced 1 July 2025; APRA handbook marks it superseded by a revised CPS 230 in force from 1 July 2026 (new FRL ID to pin). Critical operations, tolerance levels, material service providers, 72-hour incident notification. Replaced CPS 231 (outsourcing) and CPS 232."
+  - id: au-apra-cps234
+    title: "APRA Prudential Standard CPS 234 Information Security"
+    domain: [resilience, outsourcing]
+    issuer: APRA
+    type: regulation
+    binding: true
+    url: "https://www.apra.gov.au/standards/cps-234"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "72-hour notification of material information security incidents; third-party information assets. FRL ID to pin."
+  - id: au-spf-act
+    title: "Scams Prevention Framework Act 2025 (C2025A00015)"
+    domain: [consumer, resilience]
+    issuer: Parliament / Treasury / ACCC
+    type: statute
+    binding: true
+    url: "https://www.legislation.gov.au/C2025A00015/latest/text"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "Banks designated as a regulated sector (designation F2026L00627); SPF Rules 2026 (F2026L01140). Obligations to prevent, detect, report, disrupt and respond to scams."
+  - id: au-asic-rep798
+    title: "ASIC Report 798 - Beware the gap: Governance arrangements in the face of AI innovation (October 2024)"
+    domain: [ai]
+    issuer: ASIC
+    type: guidance
+    binding: false
+    url: "https://asic.gov.au/regulatory-resources/find-a-document/reports/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: unverified
+    notes: "Australia has no AI statute; ASIC review of AI use by credit licensees. Direct URL to pin."
+priority: 2

@@ -1,0 +1,162 @@
+jurisdiction: Canada
+code: ca
+g20: true
+regulators:
+  - {name: "Office of the Superintendent of Financial Institutions", url: "https://www.osfi-bsif.gc.ca/en"}
+  - {name: "Financial Consumer Agency of Canada", url: "https://www.canada.ca/en/financial-consumer-agency.html"}
+  - {name: "FINTRAC", url: "https://fintrac-canafe.canada.ca/"}
+  - {name: "Office of the Privacy Commissioner of Canada", url: "https://www.priv.gc.ca/en/"}
+  - {name: "Canadian Securities Administrators (provincial regulators, e.g. Ontario Securities Commission)", url: "https://www.securities-administrators.ca/"}
+official_language: "en, fr"
+law_portal:
+  name: "Justice Laws Website (Department of Justice Canada)"
+  url: "https://laws-lois.justice.gc.ca/"
+  api: true
+  api_url: "https://github.com/justicecanada/laws-lois-xml"
+  formats: [xml, html, pdf]
+text_licence:
+  summary: "Consolidated federal Acts and regulations are published as XML by Justice Canada on GitHub under the Open Government Licence - Canada (LICENSE.md). The Reproduction of Federal Law Order also permits reproduction of federal law without charge or permission, subject to accuracy and not representing the copy as official."
+  url: "https://open.canada.ca/en/open-government-licence-canada"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Opened 2026-12: github.com/justicecanada/laws-lois-xml LICENSE.md names the Open Government Licence - Canada; repository
+    last pushed 2026-12-11 and contains eng/ and fra/ XML for Acts and regulations (files for every federal instrument
+    below were confirmed present). laws-lois.justice.gc.ca returns HTTP 403 to scripted clients, so the GitHub XML is the
+    fetch path. The Reproduction of Federal Law Order (SI/97-5) was not re-read by us. OSFI guidelines are Government of
+    Canada web content (canada.ca terms) - reuse position unclear, hash-only until checked. Provincial securities rules
+    (NI 45-106, published by each commission) are under commission copyright - hash-only.
+official_english: {available: "yes", authoritative: true, url: "https://laws-lois.justice.gc.ca/eng/", licence: "OGL-Canada (XML repository)", note: "English and French versions are equally authoritative; interpretation may require reading both."}
+instruments:
+  - id: ca-bank-act
+    title: "Bank Act (S.C. 1991, c. 46) - including Part XII.2 Consumer Protection (Financial Consumer Protection Framework)"
+    domain: [consumer, outsourcing, accountability]
+    issuer: Parliament / FCAC / OSFI
+    type: statute
+    binding: true
+    url: "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "XML: justicecanada/laws-lois-xml eng/acts/B-1.01.xml (confirmed present). Consumer protection framework in force 30 June 2022: disclosure, complaint handling, prohibition on undue pressure."
+  - id: ca-pcmltfa
+    title: "Proceeds of Crime (Money Laundering) and Terrorist Financing Act (S.C. 2000, c. 17)"
+    domain: [aml, crypto]
+    issuer: Parliament / FINTRAC
+    type: statute
+    binding: true
+    url: "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: medium
+    verified: opened
+    notes: "XML eng/acts/P-24.501.xml confirmed present. Dealers in virtual currency are reporting entities."
+  - id: ca-pcmltf-regs
+    title: "Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations (SOR/2002-184)"
+    domain: [aml, crypto]
+    issuer: Governor in Council / FINTRAC
+    type: regulation
+    binding: true
+    url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: high
+    verified: opened
+    notes: "XML eng/regulations/SOR-2002-184.xml confirmed present. Identification methods, record keeping, large virtual currency transaction reports, travel rule. Threshold-based - very high formalisation value."
+  - id: ca-pipeda
+    title: "Personal Information Protection and Electronic Documents Act (S.C. 2000, c. 5)"
+    domain: [data]
+    issuer: Parliament / OPC
+    type: statute
+    binding: true
+    url: "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/"
+    as_at: "2026-12"
+    machine_readable: true
+    formalisation_value: low
+    verified: opened
+    notes: "XML eng/acts/P-8.6.xml confirmed present. Principles-based (Schedule 1). Bill C-27 (CPPA and AIDA - Canada's proposed AI law) died on prorogation in January 2025; no federal AI statute in force. Quebec Law 25 (automated decision notice) is provincial - out of scope for now."
+  - id: ca-osfi-e23
+    title: "OSFI Guideline E-23 - Model Risk Management (2027) (final published 11 September 2025; effective 1 May 2027)"
+    domain: [ai]
+    issuer: OSFI
+    type: guidance
+    binding: false
+    url: "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/guideline-e-23-model-risk-management-2027"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "All models at all FRFIs, explicitly includes AI/ML; model inventory, lifecycle governance, third-party models. Key comparator to SR 26-2 and PRA SS1/23 for model-risk tooling."
+  - id: ca-osfi-b10
+    title: "OSFI Guideline B-10 - Third-Party Risk Management"
+    domain: [outsourcing]
+    issuer: OSFI
+    type: guidance
+    binding: false
+    url: "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/third-party-risk-management-guideline"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Replaced the outsourcing guideline. Issue (reported April 2023) and effective date (reported 1 May 2024) to confirm from the page."
+  - id: ca-osfi-b13
+    title: "OSFI Guideline B-13 - Technology and Cyber Risk Management"
+    domain: [resilience, outsourcing]
+    issuer: OSFI
+    type: guidance
+    binding: false
+    url: "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-risk-management"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Governance, technology operations and resilience, cyber security, third-party provider technology risk. Dates to confirm."
+  - id: ca-osfi-incident
+    title: "OSFI Technology and Cyber Security Incident Reporting (advisory)"
+    domain: [resilience]
+    issuer: OSFI
+    type: guidance
+    binding: false
+    url: "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Reportable incident criteria and 24-hour reporting expectation (to confirm from text). Criteria list suits formalisation."
+  - id: ca-osfi-e21
+    title: "OSFI Guideline E-21 - Operational Risk Management and Resilience (final 22 August 2024)"
+    domain: [resilience]
+    issuer: OSFI
+    type: guidance
+    binding: false
+    url: "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/operational-risk-management-resilience-guideline"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Phased implementation; full adherence expected by 1 September 2026 per OSFI backgrounder."
+  - id: ca-ni-45-106
+    title: "National Instrument 45-106 Prospectus Exemptions (Ontario Securities Commission publication)"
+    domain: [securities]
+    issuer: Canadian Securities Administrators / OSC
+    type: regulation
+    binding: true
+    url: "https://www.osc.ca/en/securities-law/instruments-rules-policies/4/45-106"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Accredited investor, offering memorandum, private issuer exemptions; resale via NI 45-102. Provincial rule adopted in each province; commission copyright - hash-only."
+  - id: ca-osfi-corp-gov
+    title: "OSFI Corporate Governance Guideline"
+    domain: [accountability]
+    issuer: OSFI
+    type: guidance
+    binding: false
+    url: "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: unverified
+    notes: "Canada has no SM&CR-style individual accountability regime; board/senior management responsibilities are in OSFI's Corporate Governance Guideline. Direct URL to pin (guessed slug returned 404)."
+priority: 2

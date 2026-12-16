@@ -1,0 +1,179 @@
+jurisdiction: Brazil
+code: br
+g20: true
+regulators:
+  - {name: "Banco Central do Brasil", url: "https://www.bcb.gov.br/"}
+  - {name: "Conselho Monetário Nacional (CMN)", url: "https://www.gov.br/fazenda/pt-br/composicao/orgaos/conselho-monetario-nacional"}
+  - {name: "Comissão de Valores Mobiliários (CVM)", url: "https://www.gov.br/cvm/"}
+  - {name: "COAF (Conselho de Controle de Atividades Financeiras)", url: "https://www.gov.br/coaf/"}
+  - {name: "Autoridade Nacional de Proteção de Dados (ANPD)", url: "https://www.gov.br/anpd/"}
+official_language: pt
+law_portal:
+  name: "Planalto - Legislação (Presidência da República); LexML Brasil; Normas.leg.br"
+  url: "https://www.planalto.gov.br/ccivil_03/"
+  api: false
+  api_url: null   # LexML SRU (lexml.gov.br/busca/SRU) sat behind a Senate security check for scripted clients (2026-12); normas.leg.br has no documented public API
+  formats: [html]
+text_licence:
+  summary: "Laws, decrees, regulations and other official acts are not protected by copyright (Lei 9.610/1998, art. 8, IV)."
+  url: "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Opened 2026-12: art. 8, IV excludes "os textos de tratados ou convenções, leis, decretos, regulamentos, decisões judiciais
+    e demais atos oficiais" from copyright. This covers CMN/BCB resolutions and CVM resolutions as atos oficiais. Planalto
+    serves HTML only (no API; scripted access works with a browser user agent); LexML Brasil provides URN resolution
+    (urn:lex:br:...) and metadata (SRU) - full text still comes from the issuing body's site. BCB normative search has
+    per-norm pages (exibenormativo) that are JavaScript-rendered: our fetcher got only the shell page, so BCB/CMN norms are marked seen, not opened; no documented bulk API found. Planalto compiled texts (compilado) are unofficial consolidations; the
+    Diário Oficial da União is authoritative.
+official_english:
+  available: "partial"
+  authoritative: false
+  url: "https://www.bcb.gov.br/en"
+  licence: "unclear"
+  note: "No official English translations of federal statutes. BCB publishes courtesy English versions of some CMN/BCB norms (e.g. CMN Resolution 4,893); not authoritative."
+instruments:
+  - id: br-lei-6385
+    title: "Lei nº 6.385, de 7 de dezembro de 1976 (Securities market law; creates the CVM)"
+    domain: [securities]
+    issuer: Congresso Nacional
+    type: statute
+    binding: true
+    url: "https://www.planalto.gov.br/ccivil_03/leis/l6385.htm"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Definition of valor mobiliário (art. 2), public offering registration (art. 19)."
+  - id: br-cvm-160
+    title: "Resolução CVM nº 160 (public offerings of securities)"
+    domain: [securities, consumer]
+    issuer: CVM
+    type: regulation
+    binding: true
+    url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol160.html"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Registration rites (automatic vs ordinary), target investor categories, advertising material rules, resale restrictions. Strong offerings rule-pack fit."
+  - id: br-cvm-30
+    title: "Resolução CVM nº 30 (suitability - dever de verificação da adequação)"
+    domain: [consumer, securities]
+    issuer: CVM
+    type: regulation
+    binding: true
+    url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol030.html"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Suitability and investor categories (professional/qualified)."
+  - id: br-lei-14478
+    title: "Lei nº 14.478, de 21 de dezembro de 2022 (virtual asset service providers)"
+    domain: [crypto, aml]
+    issuer: Congresso Nacional
+    type: statute
+    binding: true
+    url: "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14478.htm"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Framework law; BCB designated as regulator. Implemented by Resoluções BCB 519, 520 and 521 (10 Nov 2025, in force 2 Feb 2026)."
+  - id: br-bcb-520
+    title: "Resolução BCB nº 520 (constitution and operation of virtual asset service providers - SPSAVs)"
+    domain: [crypto, consumer, aml]
+    issuer: BCB
+    type: regulation
+    binding: true
+    url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=520"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: seen
+    notes: "Three modalities (intermediary, custodian, broker), segregation, suitability, cyber and AML duties; defines stablecoin, staking, wallets. Companions: Res. BCB 519 (authorisation), 521 (FX treatment of virtual assets). Further 2026 BCB votes extend existing rules to SPSAVs."
+  - id: br-lgpd
+    title: "Lei nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados Pessoais (LGPD)"
+    domain: [data, ai]
+    issuer: Congresso Nacional / ANPD
+    type: statute
+    binding: true
+    url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Art. 20 right to review of decisions based solely on automated processing, incl. credit profiles. LexML URN urn:lex:br:federal:lei:2018-08-14;13709 (opened). AI bill PL 2338/2023 not yet law - track."
+  - id: br-lei-9613
+    title: "Lei nº 9.613, de 3 de março de 1998 (money laundering; creates COAF)"
+    domain: [aml]
+    issuer: Congresso Nacional
+    type: statute
+    binding: true
+    url: "https://www.planalto.gov.br/ccivil_03/leis/l9613.htm"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Obliged persons (art. 9), duties (arts 10-11)."
+  - id: br-bcb-circ-3978
+    title: "Circular BCB nº 3.978, de 23 de janeiro de 2020 (AML/CFT policy, procedures and internal controls)"
+    domain: [aml]
+    issuer: BCB
+    type: circular
+    binding: true
+    url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3978"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Risk-based approach, KYC, monitoring and COAF reporting deadlines."
+  - id: br-cmn-4893
+    title: "Resolução CMN nº 4.893, de 26 de fevereiro de 2021 (cybersecurity policy; contracting of data processing, storage and cloud services)"
+    domain: [outsourcing, resilience]
+    issuer: CMN
+    type: regulation
+    binding: true
+    url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4893"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: seen
+    notes: "Cloud contracting prior notice, offshore processing conditions, incident reporting. CMN Vote 88/2025 (18 Dec 2025) proposed amendments; amending resolution number to pin. Payment institutions: Res. BCB 85/2021 instead."
+  - id: br-cmn-4557
+    title: "Resolução CMN nº 4.557, de 23 de fevereiro de 2017 (risk and capital management structure)"
+    domain: [accountability, ai]
+    issuer: CMN
+    type: regulation
+    binding: true
+    url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4557"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "CRO and board responsibilities; model risk within risk management framework. Brazil has no individual accountability regime comparable to SM&CR."
+  - id: br-cmn-4949
+    title: "Resolução CMN nº 4.949, de 30 de setembro de 2021 (relationship with customers and users of financial products and services)"
+    domain: [consumer]
+    issuer: CMN
+    type: regulation
+    binding: true
+    url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4949"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Fair treatment, suitability of products, advertising and offering practices."
+  - id: br-cdc
+    title: "Lei nº 8.078, de 11 de setembro de 1990 - Código de Defesa do Consumidor"
+    domain: [consumer]
+    issuer: Congresso Nacional
+    type: statute
+    binding: true
+    url: "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Applies to banks (STF ADI 2591). Misleading/abusive advertising (arts 36-38)."
+priority: 3   # Phase 2 candidate demoted: licence is clear but no confirmed full-text API; first in the Phase 3 queue
