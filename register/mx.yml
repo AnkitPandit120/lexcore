@@ -1,0 +1,122 @@
+jurisdiction: Mexico
+code: mx
+g20: true
+regulators:
+  - {name: "Comisión Nacional Bancaria y de Valores (CNBV)", url: "https://www.gob.mx/cnbv"}
+  - {name: "Banco de México (Banxico)", url: "https://www.banxico.org.mx/"}
+  - {name: "Secretaría de Hacienda y Crédito Público / Unidad de Inteligencia Financiera", url: "https://www.gob.mx/shcp"}
+  - {name: "CONDUSEF", url: "https://www.gob.mx/condusef"}
+official_language: es
+law_portal:
+  name: "Cámara de Diputados - Leyes Federales Vigentes (LeyesBiblio); Diario Oficial de la Federación"
+  url: "https://www.diputados.gob.mx/LeyesBiblio/index.htm"
+  api: false
+  api_url: null
+  formats: [pdf, doc, html]
+text_licence:
+  summary: "Legislative, regulatory, administrative and judicial texts are not protected by copyright; if published, they must follow the official text and confer no exclusive publishing right (Ley Federal del Derecho de Autor, Art. 14, fr. VIII)."
+  url: "https://www.diputados.gob.mx/LeyesBiblio/index.htm"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Statutory exclusion; Art. 14 not re-read by us. The condition 'must follow the official text' suits lexcore's verbatim
+    pinning. diputados.gob.mx and dof.gob.mx did not answer our scripted requests (2026-12; possibly geo/rate limiting);
+    gob.mx did. LeyesBiblio offers consolidated PDF and DOC per law with reform history (ref/*.htm). DOF is authoritative.
+official_english: {available: "no", authoritative: false, url: null, licence: null, note: "No official English translations of federal financial laws."}
+instruments:
+  - id: mx-lritf
+    title: "Ley para Regular las Instituciones de Tecnología Financiera (Ley Fintech, 2018)"
+    domain: [crypto, consumer, outsourcing]
+    issuer: Congreso de la Unión / CNBV / Banxico
+    type: statute
+    binding: true
+    url: "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRITF.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Crowdfunding and e-money institutions; virtual assets only as authorised by Banxico (Arts 30-34). URL pattern from LeyesBiblio - not opened."
+  - id: mx-banxico-circ-4-2019
+    title: "Banxico Circular 4/2019 - operations with virtual assets by credit institutions and fintech institutions"
+    domain: [crypto]
+    issuer: Banco de México
+    type: circular
+    binding: true
+    url: "https://www.banxico.org.mx/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Restricts regulated entities to internal operations with virtual assets; no offering to clients. Confirm current status and URL."
+  - id: mx-lmv
+    title: "Ley del Mercado de Valores"
+    domain: [securities, consumer]
+    issuer: Congreso de la Unión / CNBV
+    type: statute
+    binding: true
+    url: "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMV.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Public offering vs private offering (Art. 8 exemptions incl. institutional/qualified investors). Check for 2025-2026 reforms."
+  - id: mx-lfpdppp-2025
+    title: "Ley Federal de Protección de Datos Personales en Posesión de los Particulares (new law, DOF 20 March 2025; last reform DOF 14 November 2025)"
+    domain: [data]
+    issuer: Congreso de la Unión
+    type: statute
+    binding: true
+    url: "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Replaced the 2010 law (abrogated 20 March 2025); INAI's functions moved to a federal Secretaría. Express consent for financial/asset data; breach notification (Art. 19). Reform page: diputados.gob.mx/LeyesBiblio/ref/lfpdppp.htm."
+  - id: mx-lic-115
+    title: "Ley de Instituciones de Crédito - Art. 115 (AML/CFT obligations of banks)"
+    domain: [aml, outsourcing, accountability]
+    issuer: Congreso de la Unión / SHCP / CNBV
+    type: statute
+    binding: true
+    url: "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Art. 115 basis for the AML Disposiciones de carácter general for banks; outsourcing of services (Art. 46 Bis 1)."
+  - id: mx-lfpiorpi
+    title: "Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita"
+    domain: [aml, crypto]
+    issuer: Congreso de la Unión / SHCP
+    type: statute
+    binding: true
+    url: "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPIORPI.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Vulnerable activities incl. virtual asset exchange (Art. 17 fr. XVI); thresholds in UMAs - very rule-like. Reformed 2025 (to confirm)."
+  - id: mx-lpdusf
+    title: "Ley de Protección y Defensa al Usuario de Servicios Financieros"
+    domain: [consumer]
+    issuer: Congreso de la Unión / CONDUSEF
+    type: statute
+    binding: true
+    url: "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPDUSF.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "CONDUSEF powers over advertising and contract transparency (with the Ley para la Transparencia y Ordenamiento de los Servicios Financieros)."
+  - id: mx-cub
+    title: "CNBV Disposiciones de carácter general aplicables a las instituciones de crédito (Circular Única de Bancos)"
+    domain: [resilience, outsourcing, ai, accountability]
+    issuer: CNBV
+    type: regulation
+    binding: true
+    url: "https://www.gob.mx/cnbv"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Operational and technology risk, security incident reporting, contracting of services with third parties, internal models. Very long instrument; pin by chapter. Direct DOF/CNBV URL to pin."
+priority: 3

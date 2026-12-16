@@ -1,0 +1,126 @@
+jurisdiction: Türkiye
+code: tr
+g20: true
+regulators:
+  - {name: "Sermaye Piyasası Kurulu (Capital Markets Board, SPK)", url: "https://spk.gov.tr/"}
+  - {name: "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK)", url: "https://www.bddk.org.tr/"}
+  - {name: "Türkiye Cumhuriyet Merkez Bankası (TCMB)", url: "https://www.tcmb.gov.tr/"}
+  - {name: "Mali Suçları Araştırma Kurulu (MASAK)", url: "https://masak.hmb.gov.tr/"}
+  - {name: "Kişisel Verileri Koruma Kurumu (KVKK)", url: "https://www.kvkk.gov.tr/"}
+official_language: tr
+law_portal:
+  name: "Mevzuat Bilgi Sistemi (Presidency of the Republic)"
+  url: "https://www.mevzuat.gov.tr/"
+  api: false
+  api_url: null
+  formats: [pdf, html, doc]
+text_licence:
+  summary: "Reproduction, dissemination, adaptation or any use of officially published laws, presidential decrees, regulations, communiqués, circulars and court decisions is free (Law No. 5846 on Intellectual and Artistic Works, Art. 31)."
+  url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.3.5846.pdf"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Opened 2026-12 (Art. 31 read in the mevzuat.gov.tr PDF): "Resmen yayımlanan veya ilan olunan kanun, Cumhurbaşkanlığı
+    kararnamesi, yönetmelik, tebliğ, genelge ve kazai kararların çoğaltılması, yayılması, işlenmesi veya her hangi bir
+    suretle bunlardan faydalanma serbesttir." Notably this extends to regulator communiqués (tebliğ) and circulars (genelge),
+    so SPK/BDDK secondary rules are covered once officially published. Consolidated PDFs are stable at
+    mevzuatmetin/1.<tertip>.<number>.pdf; HTML pages are JavaScript-rendered; no public API. The Resmî Gazete is
+    authoritative.
+official_english: {available: "no", authoritative: false, url: null, licence: null, note: "No official English translations on the portal; SPK and BDDK publish unofficial English versions of some laws and rules."}
+instruments:
+  - id: tr-cml-6362
+    title: "Sermaye Piyasası Kanunu (Capital Markets Law No. 6362, 6 December 2012) - as amended by Law No. 7518 (crypto assets, Official Gazette 32590, 2 July 2024)"
+    domain: [securities, consumer, crypto]
+    issuer: TBMM / SPK
+    type: statute
+    binding: true
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6362.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: opened
+    notes: "Prospectus and sale without public offering, investment advice/marketing. Law 7518 added crypto asset definitions (Art. 3), CASP licensing (Art. 35/B), custody (35/C), sanctions (99/B) and criminal penalties (109/A)."
+  - id: tr-spk-crypto-communiques
+    title: "SPK communiqués on crypto asset service providers (two communiqués published March 2025)"
+    domain: [crypto]
+    issuer: SPK
+    type: regulation
+    binding: true
+    url: "https://spk.gov.tr/duyurular/basin-duyurulari/2025/kripto-varlik-hizmet-saglayicilarina-iliskin-iki-teblig-yayimlandi"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: seen
+    notes: "Establishment/operating principles and capital adequacy of CASPs. Communiqué numbers and Official Gazette references to pin."
+  - id: tr-banking-5411
+    title: "Bankacılık Kanunu (Banking Law No. 5411)"
+    domain: [outsourcing, accountability, consumer]
+    issuer: TBMM / BDDK
+    type: statute
+    binding: true
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5411.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Support services (outsourcing) basis, internal systems, management responsibility."
+  - id: tr-bddk-is-regulation
+    title: "Bankaların Bilgi Sistemleri ve Elektronik Bankacılık Hizmetleri Hakkında Yönetmelik (BDDK regulation on information systems and e-banking)"
+    domain: [resilience, outsourcing]
+    issuer: BDDK
+    type: regulation
+    binding: true
+    url: "https://www.bddk.org.tr/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Reported published 15 March 2020 - not confirmed. Data localisation, outsourcing of IS, incident notification. Direct mevzuat URL to pin."
+  - id: tr-kvkk-6698
+    title: "Kişisel Verilerin Korunması Kanunu (Personal Data Protection Law No. 6698)"
+    domain: [data, ai]
+    issuer: TBMM / KVKK
+    type: statute
+    binding: true
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6698.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Art. 11(1)(g) right to object to adverse results from exclusively automated analysis. 2024 amendment (reported Law No. 7499, effective 1 June 2024) changed special-category and cross-border transfer rules - confirm."
+  - id: tr-aml-5549
+    title: "Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanun (Law No. 5549 on Prevention of Laundering Proceeds of Crime)"
+    domain: [aml, crypto]
+    issuer: TBMM / MASAK
+    type: statute
+    binding: true
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5549.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Obliged parties (CASPs included via regulation), STRs. Detailed CDD in the Regulation on Measures (Tedbirler Yönetmeliği) - to add."
+  - id: tr-consumer-6502
+    title: "Tüketicinin Korunması Hakkında Kanun (Consumer Protection Law No. 6502)"
+    domain: [consumer]
+    issuer: TBMM
+    type: statute
+    binding: true
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6502.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: opened
+    notes: "Consumer credit and financial services distance contracts; commercial advertising and unfair commercial practices (Art. 61 ff.)."
+  - id: tr-fsek-5846
+    title: "Fikir ve Sanat Eserleri Kanunu (Law No. 5846 on Intellectual and Artistic Works), Art. 31"
+    domain: []
+    issuer: TBMM
+    type: statute
+    binding: true
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.3.5846.pdf"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: opened
+    notes: "Recorded as the licence basis for storing Turkish legislation (see text_licence)."
+priority: 3

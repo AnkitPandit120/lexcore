@@ -1,0 +1,122 @@
+jurisdiction: Indonesia
+code: id
+g20: true
+regulators:
+  - {name: "Otoritas Jasa Keuangan (OJK)", url: "https://ojk.go.id/"}
+  - {name: "Bank Indonesia", url: "https://www.bi.go.id/"}
+  - {name: "PPATK (Financial Transaction Reports and Analysis Centre)", url: "https://www.ppatk.go.id/"}
+  - {name: "Kementerian Komunikasi dan Digital (personal data protection, pending the PDP agency)", url: "https://www.komdigi.go.id/"}
+official_language: id
+law_portal:
+  name: "JDIH BPK - Database Peraturan (peraturan.bpk.go.id); JDIH OJK"
+  url: "https://peraturan.bpk.go.id/"
+  api: false
+  api_url: null
+  formats: [pdf, html]
+text_licence:
+  summary: "There is no copyright in legislation and regulations (peraturan perundang-undangan) under Law No. 28 of 2014 on Copyright, Art. 42."
+  url: "https://peraturan.bpk.go.id/"
+  verbatim_storage_ok: "yes"
+  notes: >-
+    Statutory exclusion; Art. 42 not re-read by us. Extends to OJK regulations (POJK) as peraturan perundang-undangan;
+    OJK circulars (SEOJK) and guidance are less clearly covered - treat as unclear. peraturan.bpk.go.id and jdih.ojk.go.id
+    sat behind a Cloudflare challenge for scripted clients (2026-12); ojk.go.id answered. Texts are PDFs.
+official_english: {available: "partial", authoritative: false, url: "https://ojk.go.id/en/", licence: "unclear", note: "OJK publishes unofficial English summaries/translations of some POJK; only Bahasa Indonesia is authoritative (Law 24/2009 on language)."}
+instruments:
+  - id: id-uu-p2sk
+    title: "Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan (P2SK)"
+    domain: [securities, consumer, crypto, accountability]
+    issuer: DPR / Government
+    type: statute
+    binding: true
+    url: "https://peraturan.bpk.go.id/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: seen
+    notes: "Omnibus financial-sector reform passed 12 January 2023; transfers crypto supervision to OJK (Art. 312), ITSK licensing (Art. 218), consumer protection powers (Art. 233). Direct BPK URL to pin."
+  - id: id-pojk-27-2024
+    title: "POJK Nomor 27 Tahun 2024 tentang Penyelenggaraan Perdagangan Aset Keuangan Digital Termasuk Aset Kripto (as amended by POJK 23 Tahun 2025)"
+    domain: [crypto, consumer]
+    issuer: OJK
+    type: regulation
+    binding: true
+    url: "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/POJK-27-Tahun-2024-Penyelenggaraan-Perdagangan-Aset-Keuangan-Digital-Termasuk-Aset-Kripto-AKD-AK.aspx"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: seen
+    notes: "In effect 10 January 2025 on transfer from Bappebti. POJK 23/2025 renames the list to Digital Financial Asset List, permits derivatives with a consumer knowledge test. Implementing circular SEOJK 20/SEOJK.07/2024."
+  - id: id-pojk-22-2023
+    title: "POJK Nomor 22 Tahun 2023 tentang Pelindungan Konsumen dan Masyarakat di Sektor Jasa Keuangan"
+    domain: [consumer]
+    issuer: OJK
+    type: regulation
+    binding: true
+    url: "https://ojk.go.id/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: high
+    verified: unverified
+    notes: "Product information, marketing/advertising standards, complaint handling. Direct URL to pin."
+  - id: id-uu-pdp
+    title: "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (PDP Law)"
+    domain: [data, ai]
+    issuer: DPR / Government
+    type: statute
+    binding: true
+    url: "https://peraturan.bpk.go.id/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Two-year transition ended October 2024; right to object to automated decision-making (Art. 10). Implementing regulation and supervisory agency status to check."
+  - id: id-uu-tppu
+    title: "Undang-Undang Nomor 8 Tahun 2010 tentang Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang"
+    domain: [aml]
+    issuer: DPR / PPATK
+    type: statute
+    binding: true
+    url: "https://peraturan.bpk.go.id/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Reporting parties and STR/CTR duties. OJK's AML/CFT POJK sets CDD detail - to add."
+  - id: id-uu-pasar-modal
+    title: "Undang-Undang Nomor 8 Tahun 1995 tentang Pasar Modal (as amended by UU 4/2023)"
+    domain: [securities]
+    issuer: DPR / OJK
+    type: statute
+    binding: true
+    url: "https://peraturan.bpk.go.id/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "Public offering definition and registration statement; detailed offering rules in OJK regulations."
+  - id: id-pojk-it-banks
+    title: "POJK on implementation of information technology by commercial banks (POJK 11/POJK.03/2022)"
+    domain: [resilience, outsourcing]
+    issuer: OJK
+    type: regulation
+    binding: true
+    url: "https://ojk.go.id/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: medium
+    verified: unverified
+    notes: "IT governance, outsourcing of IT services, data centre location, incident reporting. Number from memory - confirm before pinning."
+  - id: id-ojk-ai-code
+    title: "OJK code of ethics for responsible and trustworthy AI in fintech (December 2023)"
+    domain: [ai]
+    issuer: OJK (with fintech associations)
+    type: guidance
+    binding: false
+    url: "https://ojk.go.id/"
+    as_at: "2026-12"
+    machine_readable: false
+    formalisation_value: low
+    verified: unverified
+    notes: "Soft law. Title and date from memory - confirm."
+priority: 3
