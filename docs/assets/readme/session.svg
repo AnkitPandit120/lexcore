@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="584" viewBox="0 0 960 584"
+  role="img" aria-label="A real Claude Code session with the lexcore plugin. Asked whether the UK ban on financial promotions applies to an ad from outside the UK, Claude quotes FSMA 2000 section 21(3) verbatim with its id, verified sha256, version date and source, and gives lexcore's recorded reading, noting it has had no legal review.">
+<rect x="0.5" y="0.5" width="959" height="583" rx="18" fill="#fbfaf7" stroke="#e4dfd2"/>
+<text x="36" y="40" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5b6b7b">Real session · claude -p with the lexcore plugin · 2026-12-17 · answer trimmed only where marked …</text>
+<rect x="36" y="66" width="888" height="70" rx="12" fill="#14324f"/>
+<text x="54" y="95" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b79b52" letter-spacing="1">YOU</text>
+<text x="100" y="96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#fbfaf7">Does the UK ban on financial promotions apply to an ad that comes from outside the UK? Quote the</text>
+<text x="100" y="118" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#fbfaf7">law exactly.</text>
+<text x="36" y="162" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#9c8340" letter-spacing="1">CLAUDE, USING THE PLUGIN</text>
+<text x="36" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#5b6b7b">Skill(lexcore:lexcore-cite)  →  get_provision(s21(3))  →  get_provision(s21(1))  →  list_observations(s21(3))</text>
+<text x="36" y="214" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#14324f"><tspan font-weight="700" fill="#0d2338">It</tspan> <tspan font-weight="700" fill="#0d2338">can.</tspan> An ad from outside the UK is caught by the ban only if it is capable of having an effect in the UK. That</text>
+<text x="36" y="236" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#14324f">condition is in section 21(3) of the Financial Services and Markets Act 2000:</text>
+<rect x="36" y="252" width="4" height="64" fill="#b79b52"/>
+<text x="56" y="270" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#0d2338">In the case of a communication originating outside the United Kingdom, subsection (1) applies</text>
+<text x="56" y="296" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#0d2338">only if the communication is capable of having an effect in the United Kingdom.</text>
+<text x="36" y="336" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#14324f" xml:space="preserve">legislation-uk:ukpga/2000/8/section/21(3)</text>
+<text x="36" y="354" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#14324f" xml:space="preserve">sha256 e45adcda6376975cbae854827e6b22a0449691a6b7b778be3aef63f28bd212d2 (hash verified), version as of 2026-07-15</text>
+<text x="36" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#14324f" xml:space="preserve">https://www.legislation.gov.uk/ukpga/2000/8/section/21/3 (OGL-3.0: Contains public sector information licensed under</text>
+<text x="36" y="390" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#14324f" xml:space="preserve">  the Open Government Licence v3.0.)</text>
+<text x="36" y="424" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5b6b7b">…</text>
+<text x="36" y="456" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#14324f"><tspan font-weight="700" fill="#0d2338">How</tspan> <tspan font-weight="700" fill="#0d2338">lexcore</tspan> <tspan font-weight="700" fill="#0d2338">reads</tspan> <tspan font-weight="700" fill="#0d2338">it</tspan> (observation <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" fill="#9c8340">uk.fsma.s21.territorial-limit</tspan>): s21(3) narrows when s21(1) applies in the first place.</text>
+<text x="36" y="478" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#14324f">It is not an exemption from the ban. So for any overseas ad, you have to decide whether it is &quot;capable of having an</text>
+<text x="36" y="500" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#14324f">effect in the UK&quot; before you can tell whether s21 applies. This is lexcore&#x27;s reading of the text. It hasn&#x27;t had legal</text>
+<text x="36" y="522" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#14324f">review and isn&#x27;t legal advice.</text>
+<text x="36" y="558" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5b6b7b">…</text>
+</svg>

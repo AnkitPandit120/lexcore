@@ -1,0 +1,40 @@
+{
+  "_note": "Recorded from a real run; regenerate the card with scripts/readme_assets.py. The excerpt must be verbatim substrings of answer.",
+  "command": "claude -p \"<prompt>\" --plugin-dir <lexcore checkout>",
+  "date": "2026-12-17",
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.351",
+  "prompt": "Does the UK ban on financial promotions apply to an ad that comes from outside the UK? Quote the law exactly.",
+  "tool_calls": [
+    {
+      "name": "Skill",
+      "input": {
+        "skill": "lexcore:lexcore-cite",
+        "args": "FSMA s21(3) - communications originating outside the UK"
+      }
+    },
+    {
+      "name": "mcp__plugin_lexcore_lexcore__get_provision",
+      "input": {
+        "id": "legislation-uk:ukpga/2000/8/section/21(3)"
+      }
+    },
+    {
+      "name": "mcp__plugin_lexcore_lexcore__get_provision",
+      "input": {
+        "id": "legislation-uk:ukpga/2000/8/section/21(1)"
+      }
+    },
+    {
+      "name": "mcp__plugin_lexcore_lexcore__list_observations",
+      "input": {
+        "provision": "legislation-uk:ukpga/2000/8/section/21(3)"
+      }
+    }
+  ],
+  "answer": "**It can.** An ad from outside the UK is caught by the ban only if it is capable of having an effect in the UK. That condition is in section 21(3) of the Financial Services and Markets Act 2000:\n\n> In the case of a communication originating outside the United Kingdom, subsection (1) applies only if the communication is capable of having an effect in the United Kingdom.\n\nlegislation-uk:ukpga/2000/8/section/21(3)\nsha256 e45adcda6376975cbae854827e6b22a0449691a6b7b778be3aef63f28bd212d2 (hash verified), version as of 2026-07-15\nhttps://www.legislation.gov.uk/ukpga/2000/8/section/21/3 (OGL-3.0: Contains public sector information licensed under the Open Government Licence v3.0.)\n\n**The ban it limits.** \"Subsection (1)\" is the ban itself. The copy in the database is cut off mid-sentence, so this is exactly what it stores, not the full subsection:\n\n> A person (“A”) must not, in the course of business, communicate an invitation or inducement to\n\nlegislation-uk:ukpga/2000/8/section/21(1)\nsha256 1c6a6803549c0b3aca88a9b47345508ecf2ed070cb6fd8c6b93913582186f866 (hash verified), version as of 2026-07-15\nhttps://www.legislation.gov.uk/ukpga/2000/8/section/21/1 (OGL-3.0)\n\nI haven't added the missing words from memory. Read the full subsection at the source link above. The database probably needs its sub-paragraphs re-imported.\n\n**What this means in practice (my summary, not a quote):**\n- An ad made in the UK is covered by s21(1) in the usual way.\n- An ad made outside the UK is covered only if it is capable of having an effect in the UK. If it isn't, s21(1) doesn't apply to it at all.\n- The test is whether the ad *could* have an effect in the UK, not whether it actually did. Anything aimed at or reachable by UK audiences, such as a website or social-media ad, may well pass that test.\n\n**How lexcore reads it** (observation `uk.fsma.s21.territorial-limit`): s21(3) narrows when s21(1) applies in the first place. It is not an exemption from the ban. So for any overseas ad, you have to decide whether it is \"capable of having an effect in the UK\" before you can tell whether s21 applies. This is lexcore's reading of the text. It hasn't had legal review and isn't legal advice.\n\nEven if s21 applies, the ban can still be lifted by approval from an authorised person or by exemptions in the Financial Promotion Order. Some of those exemptions deal specifically with communications from overseas. I haven't checked those here.",
+  "excerpt": [
+    "**It can.** An ad from outside the UK is caught by the ban only if it is capable of having an effect in the UK. That condition is in section 21(3) of the Financial Services and Markets Act 2000:\n\n> In the case of a communication originating outside the United Kingdom, subsection (1) applies only if the communication is capable of having an effect in the United Kingdom.\n\nlegislation-uk:ukpga/2000/8/section/21(3)\nsha256 e45adcda6376975cbae854827e6b22a0449691a6b7b778be3aef63f28bd212d2 (hash verified), version as of 2026-07-15\nhttps://www.legislation.gov.uk/ukpga/2000/8/section/21/3 (OGL-3.0: Contains public sector information licensed under the Open Government Licence v3.0.)",
+    "**How lexcore reads it** (observation `uk.fsma.s21.territorial-limit`): s21(3) narrows when s21(1) applies in the first place. It is not an exemption from the ban. So for any overseas ad, you have to decide whether it is \"capable of having an effect in the UK\" before you can tell whether s21 applies. This is lexcore's reading of the text. It hasn't had legal review and isn't legal advice."
+  ]
+}

@@ -1,4 +1,100 @@
-# lexcore
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/banner-dark.svg">
+    <img src="docs/assets/readme/banner-light.svg" width="100%" alt="lexcore: financial regulation, word for word. Pinned to the official text, watched for changes, modelled in Lean. Covers the UK, EU, US, Canada, Australia, Hong Kong and Japan.">
+  </picture>
+</p>
+
+<p align="center">
+  <b>Ask your coding agent what a financial regulation says, word for word, and whether it has changed.</b>
+</p>
+
+<p align="center">
+  <a href="#use-it-from-claude-code-or-codex">Use it from Claude Code or Codex</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#whats-in-it">What's in it</a> ·
+  <a href="#status">Status</a> ·
+  <a href="#quick-start">Quick start</a>
+</p>
+
+## What lexcore does for you
+
+lexcore is a library of financial regulation that you can use from Claude Code or Codex.
+
+- **It keeps the exact words of the law.** Each rule is copied from the official
+  source, and the copy is fingerprinted (with a sha256 hash), so you can tell at once whether a
+  quote is exact.
+- **It checks for changes.** Every week it compares its copies with the official sources and
+  opens an issue when the text has changed.
+- **It models some rules precisely.** A few rules are written in Lean, a language that lets a
+  computer check reasoning step by step. Each reading of the law comes with a written note (an
+  **observation**) that says why it was read that way.
+
+So when you ask "what does the law say, exactly, and has it changed?", your agent can answer
+with the verbatim text, where it comes from, and how lexcore reads it. lexcore is not legal
+advice, and no formalisation has had legal review yet (see [Status](#status)).
+
+## Use it from Claude Code or Codex
+
+The repository is also a plugin for Claude Code and Codex. It adds the read-only `lexcore mcp`
+server (MCP is how agents call outside tools) and skills to cite a provision verbatim with its
+hash, check that a formalisation covers every exception it cites, and write a formalisation.
+Install lexcore with `uv tool install git+https://github.com/esploro-group/lexcore`, then:
+
+```sh
+claude plugin marketplace add esploro-group/lexcore && claude plugin install lexcore@lexcore
+codex plugin marketplace add esploro-group/lexcore && codex plugin add lexcore@lexcore
+```
+
+Cursor, Gemini CLI and the details: [docs/integrations/agent-harnesses.md](docs/integrations/agent-harnesses.md).
+
+Then ask in plain words, for example:
+
+- "Does the UK ban on financial promotions apply to an ad that comes from outside the UK? Quote
+  the law exactly."
+- "What does MiCA say about who needs authorisation to provide crypto-asset services? Give me
+  the article text and its hash."
+- "Which readings did lexcore choose for the UK financial promotion rule, and what alternatives
+  did it reject?"
+- "Does lexcore's model of Rule 144 account for every exception in the rule's text?"
+- "When was the Hong Kong licensing requirement last checked against its official source?"
+
+Here is the first of those, asked in a real session:
+
+<p align="center">
+  <img src="docs/assets/readme/session.svg" width="100%" alt="A real Claude Code session with the lexcore plugin. Asked whether the UK ban on financial promotions applies to an ad from outside the UK, Claude calls the lexcore-cite skill and the get_provision and list_observations tools, quotes FSMA 2000 section 21(3) verbatim with its id, verified sha256, version date and source, and gives lexcore's recorded reading, noting it has had no legal review.">
+</p>
+
+## How it works
+
+```mermaid
+flowchart LR
+    src["Official sources"]
+    corpus["Pinned corpus: verbatim text and sha256"]
+    lean["Lean formalisations"]
+    obs["Observations and theorems"]
+    ans["Answers with citations: plugin, MCP, CLI"]
+    drift["Weekly drift check"]
+    src -->|"fetched and hashed"| corpus
+    corpus -->|"pinned by hash"| lean
+    lean --> obs
+    corpus --> ans
+    obs --> ans
+    drift -.->|"re-fetch and compare"| src
+    drift -.->|"issue when text changes"| corpus
+```
+
+1. Text comes only from official sources and is stored word for word, with a hash of each provision.
+2. A formalisation cites the hash it read. If the source changes, the build fails until someone
+   reviews the formalisation against the new text.
+3. Agents and people read the corpus, the observations and the models through the plugin, the
+   MCP server or the `lexcore` command line.
+
+## What's in it
+
+<p align="center">
+  <img src="docs/assets/readme/coverage.svg" width="100%" alt="Coverage by jurisdiction, counted from the corpus manifest and the registry: documents, provisions, Lean modules and observations for the UK, EU, US, Canada, Australia, Hong Kong and Japan.">
+</p>
 
 lexcore is a library of financial regulation that people and tools can build on. Every provision
 is pinned to its verbatim source text and the sha256 of that text. Formalisations in Lean 4 say
@@ -23,7 +119,7 @@ Regulation S, Rule 15c3-5, Regulation Best Interest and others; 15 U.S.C. 77e an
 Securities Act sections 5 and 17). The aim is
 to cover as many G20 economies as possible. Beyond those three, the corpus pins Canadian federal
 law (Bank Act s413, English and French) from the Department of Justice XML, Australian
-Commonwealth law (Corporations Act 2001 s911A) from the Federal Register of Legislation,,
+Commonwealth law (Corporations Act 2001 s911A) from the Federal Register of Legislation,
 Hong Kong law (Securities and Futures Ordinance s114, English and Chinese) from the Department of
 Justice's open-data XML on DATA.GOV.HK, and Japanese law (Financial Instruments and Exchange Act
 Arts. 29 and 33-2, in Japanese) from the e-Gov law API.
@@ -108,21 +204,13 @@ uv run lexcore observations Lexcore.UK      # the written observations
 lake build                                  # Lean (toolchain in lean-toolchain; no mathlib)
 ```
 
+What `lexcore verify` and `lexcore show` print, run at the commit that made this image:
+
+<p align="center">
+  <img src="docs/assets/readme/terminal.svg" width="100%" alt="Real terminal output. lexcore verify reports all 36 documents and 12,056 provisions re-hashed. lexcore show prints FSMA 2000 s21(3) with its version date, licence, verified sha256, source URL, Lean name, carve-out markers, and the formalisation and observation that cite it.">
+</p>
+
 `lexcore guide --json` prints the CLI contract for coding agents; see [AGENTS.md](AGENTS.md).
-
-## Use it from Claude Code or Codex
-
-The repository is also a plugin for Claude Code and Codex. It adds the read-only `lexcore mcp`
-server and skills to cite a provision verbatim with its hash, check that a formalisation covers
-every exception it cites, and write a formalisation. Install lexcore with
-`uv tool install git+https://github.com/esploro-group/lexcore`, then:
-
-```sh
-claude plugin marketplace add esploro-group/lexcore && claude plugin install lexcore@lexcore
-codex plugin marketplace add esploro-group/lexcore && codex plugin add lexcore@lexcore
-```
-
-Cursor, Gemini CLI and the details: [docs/integrations/agent-harnesses.md](docs/integrations/agent-harnesses.md).
 
 ## Use it from a Lean project
 
@@ -289,6 +377,15 @@ Related projects: [carveout](https://github.com/esploro-group/carveout) (fail-cl
 whose decisions the Lean kernel checks, built on lexcore) and
 [regulog](https://github.com/esploro-group/regulog) (compliance checks inside agent frameworks,
 which can use carveout packs).
+
+```mermaid
+flowchart LR
+    lexcore["lexcore: pinned regulation text and Lean readings"]
+    carveout["carveout: fail-closed rule packs, decisions checked by the Lean kernel"]
+    regulog["regulog: compliance checks inside agent frameworks"]
+    lexcore -->|"semantics and corpus"| carveout
+    carveout -->|"rule packs"| regulog
+```
 
 ## Licence
 

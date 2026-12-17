@@ -45,6 +45,11 @@ uv run lexcore registry --export      # then commit index/registry.json if it ch
 `lakefile.toml`, `pyproject.toml`, `src/lexcore/__init__.py` and `.claude-plugin/plugin.json`
 must carry the same version (`tests/test_versions.py` checks it).
 
+The README images in `docs/assets/readme/` are generated: after a corpus or registry change, run
+`uv run python scripts/readme_assets.py` and commit the result. The session card is rendered from
+a recorded real run (`docs/assets/readme/session.json`); replace that file only with another real
+run.
+
 ## Adding or updating a corpus document
 
 1. Ingest it from the primary source:
