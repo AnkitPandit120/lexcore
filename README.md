@@ -388,6 +388,16 @@ flowchart LR
     carveout -->|"rule packs"| regulog
 ```
 
+<!-- contributors:start -->
+## Contributors
+
+Thank you to everyone who has contributed:
+
+<a href="https://github.com/haseemajaz" title="haseemajaz"><img src="https://github.com/haseemajaz.png?size=96" width="48" height="48" alt="haseemajaz"></a> <a href="https://github.com/suirindo" title="suirindo"><img src="https://github.com/suirindo.png?size=96" width="48" height="48" alt="suirindo"></a>
+
+Want to join them? Pick a [good first issue](https://github.com/esploro-group/lexcore/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+no%3Aassignee), comment to claim it, and see [CONTRIBUTING.md](CONTRIBUTING.md).
+<!-- contributors:end -->
+
 ## Licence
 
 The code is licensed under Apache-2.0 (see [LICENSE](LICENSE)). The corpus texts are not: each
