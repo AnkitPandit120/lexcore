@@ -202,32 +202,30 @@ stays `unverified`. Revisit only if the maintainers decide to.
    in the notes (e.g. FSCMA Art. 57, FCPA Art. 22) come from memory. Check them against law.go.kr.
 2. **Register a server for the Korea Open API** (open.law.go.kr) and record the IP/domain registration steps in the
    `kr.yml` notes.
-3. **Read and quote the e-Gov terms of use** (laws.e-gov.go.jp/terms/) in a browser. Confirm the attribution wording and
-   the Government Standard Terms version.
-4. **Read the EUR-Lex legal notice** and quote the reuse clause in `eu.yml`, replacing the indirect confirmation.
-5. **Find the FCA Handbook reuse terms** and decide `store_text` for COBS, PRIN, SYSC and COCON.
-6. **Open and pin the France entries marked unverified and seen** (CMF, Loi 78-17, Code de la consommation, RGAMF)
+3. **Read the EUR-Lex legal notice** and quote the reuse clause in `eu.yml`, replacing the indirect confirmation.
+4. **Find the FCA Handbook reuse terms** and decide `store_text` for COBS, PRIN, SYSC and COCON.
+5. **Open and pin the France entries marked unverified and seen** (CMF, Loi 78-17, Code de la consommation, RGAMF)
    from the LEGI dump; add LEGIARTI IDs.
-7. **Pin the new FRL ID for the revised APRA CPS 230** (in force from 1 July 2026) and for CPS 234.
-8. **Add the official English URL for the Japan entries** (Japanese Law Translation pages for FIEA, PSA, APPI and the
+6. **Pin the new FRL ID for the revised APRA CPS 230** (in force from 1 July 2026) and for CPS 234.
+7. **Add the official English URL for the Japan entries** (Japanese Law Translation pages for FIEA, PSA, APPI and the
    Criminal Proceeds Act), marked `authoritative: false`.
-9. **Confirm the dati.normattiva.it API and licence.** If both are clear, propose moving Italy to Phase 2.
-10. **Find a full-text API for Brazil** (LexML, normas.leg.br, the Senado or Câmara open data). If one exists, propose
+8. **Confirm the dati.normattiva.it API and licence.** If both are clear, propose moving Italy to Phase 2.
+9. **Find a full-text API for Brazil** (LexML, normas.leg.br, the Senado or Câmara open data). If one exists, propose
     moving Brazil back to Phase 2.
-11. **Find the reuse licence (or statutory exclusion) for Argentina's law portal** (argentina.gob.ar/normativa,
+10. **Find the reuse licence (or statutory exclusion) for Argentina's law portal** (argentina.gob.ar/normativa,
     InfoLEG, SAIJ, datos.gob.ar).
-12. **Find the reuse terms for the DFSA and ADGM rulebooks.** They are English common-law rulebooks modelled on the
+11. **Find the reuse terms for the DFSA and ADGM rulebooks.** They are English common-law rulebooks modelled on the
     FCA Handbook, so they would make a quick win for UAE coverage.
-13. **Open the statutory-exclusion provisions** for China (Copyright Law Art. 5), South Africa (s.12(8)(a)),
+12. **Open the statutory-exclusion provisions** for China (Copyright Law Art. 5), South Africa (s.12(8)(a)),
     Mexico (LFDA Art. 14), Indonesia (Art. 42) and India (s.52(1)(q)), and quote them in the `text_licence.notes`.
-14. **Replace placeholder URLs.** Every instrument whose URL is a regulator home or listing page ("to pin" in the
+13. **Replace placeholder URLs.** Every instrument whose URL is a regulator home or listing page ("to pin" in the
     notes) needs its direct document URL.
-15. **Confirm the MAS AI Risk Management Guidelines final text and effective date** and update `sg-mas-ai-rm`.
-16. **Confirm the RBI Master Direction status.** RBI consolidated many Master Directions in late 2025, so check whether
+14. **Confirm the MAS AI Risk Management Guidelines final text and effective date** and update `sg-mas-ai-rm`.
+15. **Confirm the RBI Master Direction status.** RBI consolidated many Master Directions in late 2025, so check whether
     `in-rbi-kyc-md` and `in-rbi-it-outsourcing` are superseded.
-17. **Add a schema check for `register/*.yml`.** A small pytest that every file has the required keys, valid enums and
+16. **Add a schema check for `register/*.yml`.** A small pytest that every file has the required keys, valid enums and
     a unique `id`.
-18. **Pin the EBA third-party risk guidelines** once the EBA publishes the reference number and application date.
+17. **Pin the EBA third-party risk guidelines** once the EBA publishes the reference number and application date.
 
 ## Roadmap issues (one per jurisdiction)
 
