@@ -20,7 +20,7 @@ path = "../"
 [[require]]
 scope = "leanprover"
 name = "doc-gen4"
-rev = "v4.37.0"   # match lean-toolchain; bump together
+rev = "v4.37.1"   # match lean-toolchain; bump together
 ```
 
 Then run `cd docbuild && lake update doc-gen4 && lake build Lexcore:docs`. Output lands in `docbuild/.lake/build/doc/`.

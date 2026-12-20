@@ -44,6 +44,10 @@ jobs:
           echo "current $cur, latest stable $tag"
           echo "tag=$tag" >> "$GITHUB_OUTPUT"; echo "current=$cur" >> "$GITHUB_OUTPUT"
           if [ "$tag" = "$cur" ]; then echo "up to date"; echo "bump=false" >> "$GITHUB_OUTPUT";
+          # doc-gen4 tags each Lean release, sometimes hours after it. Until the tag exists the
+          # doc-gen4 pin cannot move, so wait for the next daily run instead of reporting a failure.
+          elif ! gh api "repos/leanprover/doc-gen4/git/ref/tags/$tag" --silent 2>/dev/null; then
+            echo "doc-gen4 has no $tag tag yet; trying again on the next run"; echo "bump=false" >> "$GITHUB_OUTPUT"
           else echo "bump=true" >> "$GITHUB_OUTPUT"; fi
       - name: Install elan (pinned release, checksum verified)
         if: steps.latest.outputs.bump == 'true'
@@ -60,11 +64,13 @@ jobs:
           enable-cache: true
       - name: Bump lean-toolchain, doc-gen4 and the README table
         if: steps.latest.outputs.bump == 'true'
+        id: bump
         env:
           TAG: ${{ steps.latest.outputs.tag }}
           CUR: ${{ steps.latest.outputs.current }}
         run: |
           echo "leanprover/lean4:$TAG" > lean-toolchain
+          cp lean-toolchain docbuild/lean-toolchain
           sed -i "s/^rev = \"$CUR\"$/rev = \"$TAG\"/" docbuild/lakefile.toml
           (cd docbuild && lake update doc-gen4)
           sed -i "s|\`leanprover/lean4:$CUR\`|\`leanprover/lean4:$TAG\`|" README.md
@@ -104,6 +110,7 @@ jobs:
         if: always() && steps.latest.outputs.bump == 'true' && steps.app.outcome != 'success'
         env:
           TAG: ${{ steps.latest.outputs.tag }}
+          BUMP_OUTCOME: ${{ steps.bump.outcome }}
           OUTCOME: ${{ steps.build.outcome }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
@@ -114,7 +121,7 @@ jobs:
           if [ "$OUTCOME" = "success" ]; then
             state="lexcore builds on $TAG, passes the axiom audit and exports an unchanged registry."
           else
-            state="The trial bump to $TAG did not pass (build step: $OUTCOME). See the run log."
+            state="The trial bump to $TAG did not pass (bump step: $BUMP_OUTCOME, build step: $OUTCOME). See the run log."
           fi
           gh issue create --title "$title" --body "$state
 

@@ -238,7 +238,7 @@ A project that requires lexcore must build with the same Lean toolchain as lexco
 
 | lexcore | Lean toolchain |
 |---|---|
-| `main` (0.1.0) | `leanprover/lean4:v4.37.0` |
+| `main` (0.1.0) | `leanprover/lean4:v4.37.1` |
 
 lexcore follows each stable Lean release, usually within a week. A toolchain bump forces every
 consumer onto the new toolchain, so it is a breaking change: before 1.0 it gets a minor version
