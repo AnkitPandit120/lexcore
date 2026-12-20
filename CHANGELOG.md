@@ -8,6 +8,8 @@ Lake package, the Python package and the agent plugin. Release tags are `v0.x.y`
 ## Unreleased
 
 - Lean toolchain `v4.37.0`, read by CI from `lean-toolchain`.
+- Lean toolchain `v4.37.1` and doc-gen4 `v4.37.1`; the daily bump workflow now waits for the
+  doc-gen4 tag, also moves `docbuild/lean-toolchain`, and names the failing step in its issue (#93).
 - Corpus and formalisations for more jurisdictions (see the README and `register/`).
 - `lexcore mcp`, a read-only MCP server, and a plugin for Claude Code and Codex.
 - `lexcore check-imports`; API docs built with doc-gen4 in `docbuild/`.

@@ -5,7 +5,7 @@ _Checked 2026-12-16._
 ## Where Lean is now
 
 - Lean ships a stable release **every month**, usually mid-month, and it is typically identical to the last release candidate. The next `-rc1` follows straight away ([tags and branches](https://leanprover-community.github.io/contribute/tags_and_branches.html)).
-- **v4.37.0 became stable on 14 Dec 2026**. v4.36.0 came out on 16 Nov 2026, and v4.37.0-rc1 on 18 Nov ([lean4 releases](https://github.com/leanprover/lean4/releases)). lexcore is on **v4.37.0** ([#12](https://github.com/esploro-group/lexcore/issues/12)).
+- **v4.37.0 became stable on 14 Dec 2026**. v4.36.0 came out on 16 Nov 2026, and v4.37.0-rc1 on 18 Nov ([lean4 releases](https://github.com/leanprover/lean4/releases)). lexcore moved to **v4.37.0** in [#12](https://github.com/esploro-group/lexcore/issues/12) and to the **v4.37.1** patch release in [#93](https://github.com/esploro-group/lexcore/issues/93).
 - Per-version release notes: `https://lean-lang.org/doc/reference/latest/releases/v4.XX.0/` ([index](https://lean-lang.org/doc/reference/latest/releases/)).
 
 ## Current CI

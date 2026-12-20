@@ -81,9 +81,11 @@ and records the licence and attribution. Open an issue first to agree the id sch
 
 One pull request, within a week of a stable Lean release (stable only, never an `-rc`):
 
-1. `lean-toolchain`: the new `leanprover/lean4:vX.Y.0`. CI reads the toolchain from this file.
+1. `lean-toolchain`: the new `leanprover/lean4:vX.Y.Z` (patch releases too). CI reads the toolchain
+   from this file; copy it to `docbuild/lean-toolchain` (CI checks they agree).
 2. `docbuild/lakefile.toml`: doc-gen4 `rev` to the same tag, then `cd docbuild && lake update
-   doc-gen4` (CI checks they agree). The same for any other nested package (Verso, Batteries)
+   doc-gen4` (CI checks they agree). doc-gen4 sometimes tags a release hours after Lean does;
+   wait for the tag. The same for any other nested package (Verso, Batteries)
    once there is one.
 3. The toolchain table in README.md ("Use it from a Lean project").
 4. A minor version bump in all four version files, and a CHANGELOG entry.
