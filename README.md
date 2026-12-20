@@ -393,7 +393,7 @@ flowchart LR
 
 Thank you to everyone who has contributed:
 
-<a href="https://github.com/haseemajaz" title="haseemajaz"><img src="https://github.com/haseemajaz.png?size=96" width="48" height="48" alt="haseemajaz"></a> <a href="https://github.com/suirindo" title="suirindo"><img src="https://github.com/suirindo.png?size=96" width="48" height="48" alt="suirindo"></a><a href="https://github.com/techkayacodes" title="techkayacodes"><img src="https://github.com/techkayacodes.png?size=96" width="48" height="48" alt="techkayacodes"></a>
+<a href="https://github.com/haseemajaz" title="haseemajaz"><img src="https://github.com/haseemajaz.png?size=96" width="48" height="48" alt="haseemajaz"></a> <a href="https://github.com/suirindo" title="suirindo"><img src="https://github.com/suirindo.png?size=96" width="48" height="48" alt="suirindo"></a><a href="https://github.com/techkayacodes" title="techkayacodes"><img src="https://github.com/techkayacodes.png?size=96" width="48" height="48" alt="techkayacodes"></a><a href="https://github.com/NeonKern3l" title="NeonKern3l"><img src="https://github.com/NeonKern3l.png?size=96" width="48" height="48" alt="NeonKern3l"></a>
 
 Want to join them? Pick a [good first issue](https://github.com/esploro-group/lexcore/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+no%3Aassignee), comment to claim it, and see [CONTRIBUTING.md](CONTRIBUTING.md).
 <!-- contributors:end -->
