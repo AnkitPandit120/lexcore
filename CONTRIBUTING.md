@@ -99,6 +99,14 @@ One pull request, within a week of a stable Lean release (stable only, never an 
 - Do not mark anything as legally reviewed unless it has been reviewed, and say by whom.
 - Commit messages: an imperative subject, and a short body that says why.
 
+## Credit, and getting hired
+
+- Every merged pull request puts you on this project's contributor wall and the [org wall](https://github.com/esploro-group), and you are credited by GitHub handle in the release notes.
+- An [`integration` issue](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues) credits you on the walls of both projects it connects, and a no-code [`listing` issue](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Alisting&type=issues) credits you once the list merges your entry. See [ways to contribute](https://github.com/esploro-group/.github/blob/main/notes/contributing-paths.md).
+- Once you have a merged contribution, a complete GitHub profile and your own profile picture, add yourself to **[Esploro talent](https://github.com/esploro-group/talent)**, the hub where organisations find people for the new era of financial work. Your page links your merged pull requests as proof of work.
+
+Contributions stay volunteer. Esploro doesn't broker work or take fees; organisations contact you directly.
+
 ## Licence
 
 By contributing, you agree that your code contributions are licensed under Apache-2.0. Corpus
