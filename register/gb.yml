@@ -19,9 +19,21 @@ text_licence:
   verbatim_storage_ok: "yes"
   notes: >-
     Footer of legislation.gov.uk (opened 2026-12) states all content is available under OGL v3.0 except
-    where otherwise stated. Attribution required. FCA Handbook text (handbook.fca.org.uk) is NOT on
-    legislation.gov.uk and has its own FCA website terms; treat Handbook rules as hash-only until the
-    FCA reuse position is confirmed. Bank of England/PRA publications: check BoE website terms per item.
+    where otherwise stated. Attribution required. FCA Handbook text (handbook.fca.org.uk): the FCA legal
+    page (https://www.fca.org.uk/legal, read 2026-12-21) routes Handbook content to "the Open Government
+    Licence v3.0 and our Handbook Terms and Conditions". The Handbook Terms and Conditions
+    (https://handbook.fca.org.uk/footer-widget/terms-and-conditions, read 2026-12-21): clause 25 "You may
+    use the information on the Site or the API in accordance with the terms of the Open Government Licence
+    v3.0"; clause 26 (attribution) "The source of Our material should be acknowledged in all copies ...
+    or by adding the FCA copyright symbol (i.e. (C) FCA)"; clause 24 reserves FCA/licensor copyright in
+    all Site material except that listed at clause 23; clause 35.3 bars automated tools "to access,
+    acquire, copy, or monitor any portion of the website ... without Our prior written consent, other
+    than by access to the API Data through the API". Conclusion: unclear. Unresolved: whether the clause
+    25 OGL v3.0 grant clearly authorises committing verbatim Handbook text to a public third-party
+    repository, given clause 35.3 (automated acquisition only via the Handbook API) and clause 24
+    (copyright reserved) - the terms permit OGL reuse but do not unambiguously settle bulk redistribution
+    without prior written consent. store_text unchanged (hash-only). Bank of England/PRA publications:
+    check BoE website terms per item.
 official_english: {available: "yes", authoritative: true, url: "https://www.legislation.gov.uk/", licence: "OGL v3.0"}
 instruments:
   - id: gb-fsma2000
@@ -107,7 +119,7 @@ instruments:
     machine_readable: false
     formalisation_value: high
     verified: seen
-    notes: "Fair, clear and not misleading rule (COBS 4.2.1R) and specific content rules. COBS 4.12A covers cryptoasset promotions (risk warnings, 24-hour cooling off, appropriateness). Handbook licence: hash-only until confirmed."
+    notes: "Fair, clear and not misleading rule (COBS 4.2.1R) and specific content rules. COBS 4.12A covers cryptoasset promotions (risk warnings, 24-hour cooling off, appropriateness). Handbook licence: see text_licence.notes (OGL v3.0 grant, reuse unclear; hash-only)."
   - id: gb-fca-prin2a
     title: "FCA Handbook PRIN 2A: Consumer Duty"
     domain: [consumer]
@@ -119,7 +131,7 @@ instruments:
     machine_readable: false
     formalisation_value: low
     verified: seen
-    notes: "Outcomes-based; four outcomes (products and services, price and value, consumer understanding, consumer support). Principles-based, low formalisation value but central to AI-in-banking book."
+    notes: "Outcomes-based; four outcomes (products and services, price and value, consumer understanding, consumer support). Principles-based, low formalisation value but central to AI-in-banking book. Handbook licence: see text_licence.notes (OGL v3.0 grant, reuse unclear; hash-only)."
   - id: gb-fca-sysc15a
     title: "FCA Handbook SYSC 15A: Operational resilience"
     domain: [resilience, outsourcing]
@@ -131,7 +143,7 @@ instruments:
     machine_readable: false
     formalisation_value: medium
     verified: seen
-    notes: "Important business services, impact tolerances, mapping and scenario testing. Parallel PRA rules in PRA Rulebook Operational Resilience Part."
+    notes: "Important business services, impact tolerances, mapping and scenario testing. Parallel PRA rules in PRA Rulebook Operational Resilience Part. Handbook licence: see text_licence.notes (OGL v3.0 grant, reuse unclear; hash-only)."
   - id: gb-fca-cocon
     title: "FCA Handbook COCON: Code of Conduct (Senior Managers and Certification Regime)"
     domain: [accountability]
@@ -143,7 +155,7 @@ instruments:
     machine_readable: false
     formalisation_value: medium
     verified: seen
-    notes: "Individual conduct rules and senior manager conduct rules. SM&CR reform proposals were consulted on in 2025; check for changes."
+    notes: "Individual conduct rules and senior manager conduct rules. SM&CR reform proposals were consulted on in 2025; check for changes. Handbook licence: see text_licence.notes (OGL v3.0 grant, reuse unclear; hash-only)."
   - id: gb-pra-ss1-23
     title: "PRA Supervisory Statement SS1/23 - Model risk management principles for banks"
     domain: [ai]

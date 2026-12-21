@@ -89,7 +89,7 @@ The order is set by three tests, in this order:
 
 | Jurisdiction | Why |
 |---|---|
-| United Kingdom | Corpus connector exists (`legislation-uk`). OGL v3, XML API, authoritative English. FSMA s.21 and the Financial Promotion Order feed the finprom pack. Caveat: the FCA Handbook is not on legislation.gov.uk, so it is hash-only until the FCA's reuse terms are confirmed. |
+| United Kingdom | Corpus connector exists (`legislation-uk`). OGL v3, XML API, authoritative English. FSMA s.21 and the Financial Promotion Order feed the finprom pack. Note: the FCA Handbook is not on legislation.gov.uk; its reuse terms were read (fca.org.uk/legal and the Handbook T&Cs, 2026-12-21) but are unclear — clause 25 grants OGL v3.0 reuse, yet clause 35.3 (acquisition only via the API) and clause 24 (copyright reserved) leave verbatim public-repo redistribution unsettled — so it stays hash-only (see register/gb.yml text_licence.notes). |
 | European Union | Corpus connector exists (`eurlex`). Decision 2011/833/EU reuse, English authentic. The MiCA rule pack. Practical note: EUR-Lex HTML returns an HTTP 202 bot challenge, but the Cellar endpoint (`publications.europa.eu/resource/celex/<CELEX>`) returned every OJ text we tried. |
 | United States | Corpus connector exists (`ecfr`). Public domain. SEC offerings and Reg BI packs. FINRA rules are copyrighted, so hash-only. |
 | India | A large market with authoritative English statutes. s.52(1)(q) of the Copyright Act permits reproducing Acts and gazette matter. Weak points: India Code has no API and is migrating domains, and RBI/SEBI directions are hash-only until their terms are checked. |
