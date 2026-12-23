@@ -310,9 +310,7 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     a = build_parser().parse_args(argv)
     if a.corpus is None:
-        a.corpus = (
-            Path("corpus") if Path("corpus/MANIFEST.json").is_file() else default_corpus_dir()
-        )
+        a.corpus = default_corpus_dir(local_dir=Path("corpus"))
     try:
         return a.func(a)
     except FileNotFoundError as e:

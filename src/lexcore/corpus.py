@@ -92,15 +92,19 @@ class Provision(BaseModel):
         return [f"{self.id}#{m.marker_id}" for m in self.exception_markers]
 
 
-def default_corpus_dir() -> Path:
-    """The corpus shipped with this package: ``$LEXCORE_CORPUS`` if set, else ``<repo>/corpus``
-    for a source checkout (or a vendored copy that keeps the repository layout), or the copy
-    bundled in an installed wheel."""
+def default_corpus_dir(*, local_dir: Path | None = None) -> Path:
+    """Resolve the environment override, an optional local corpus, or the package corpus.
+
+    The local directory is used only if it contains a manifest. With no local directory,
+    the fallback is the installed wheel's bundled corpus or the source checkout's corpus.
+    """
     import os
 
     env = os.environ.get("LEXCORE_CORPUS")
     if env:
         return Path(env)
+    if local_dir is not None and (local_dir / "MANIFEST.json").is_file():
+        return local_dir
     bundled = Path(__file__).resolve().parent / "_corpus"  # installed wheel
     if bundled.is_dir():
         return bundled

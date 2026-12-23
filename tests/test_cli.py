@@ -1,6 +1,10 @@
 import json
 
+import pytest
+
 from lexcore.cli import main
+from lexcore.corpus import default_corpus_dir
+from lexcore.ingest.manifest import SCHEMA, load_manifest
 
 
 def test_verify(capsys):
@@ -13,6 +17,51 @@ def test_list_and_stale(capsys):
     docs = json.loads(capsys.readouterr().out)
     assert {d["source"] for d in docs} >= {"legislation-uk", "ecfr", "eurlex"}
     assert main(["list", "--stale", "--days", "36500"]) == 0
+
+
+@pytest.mark.parametrize(
+    ("corpus_env", "explicit", "expected"),
+    [
+        ("environment", False, "environment"),
+        (None, False, "local"),
+        ("", False, "local"),
+        ("environment", True, "explicit"),
+    ],
+)
+def test_list_respects_corpus_precedence(
+    tmp_path, monkeypatch, capsys, corpus_env, explicit, expected
+):
+    monkeypatch.chdir(tmp_path)
+    for directory, doc in (
+        ("corpus", "local"),
+        ("environment", "environment"),
+        ("explicit", "explicit"),
+    ):
+        root = tmp_path / directory
+        root.mkdir()
+        (root / "MANIFEST.json").write_text(
+            json.dumps({"schema": SCHEMA, "docs": [{"source": "test", "doc": doc}]}),
+            encoding="utf-8",
+        )
+    if corpus_env is None:
+        monkeypatch.delenv("LEXCORE_CORPUS", raising=False)
+    else:
+        monkeypatch.setenv("LEXCORE_CORPUS", corpus_env)
+
+    args = ["--corpus", str(tmp_path / "explicit")] if explicit else []
+    assert main([*args, "list", "--json"]) == 0
+
+    assert [doc["doc"] for doc in json.loads(capsys.readouterr().out)] == [expected]
+
+
+def test_list_falls_back_to_package_corpus_without_a_local_manifest(tmp_path, monkeypatch, capsys):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.delenv("LEXCORE_CORPUS", raising=False)
+    (tmp_path / "corpus").mkdir()
+
+    assert main(["list", "--json"]) == 0
+
+    assert json.loads(capsys.readouterr().out) == load_manifest(default_corpus_dir())["docs"]
 
 
 def test_show(capsys):
