@@ -8,6 +8,8 @@ Lake package, the Python package and the agent plugin. Release tags are `v0.x.y`
 ## Unreleased
 
 - The CLI and MCP command honour `LEXCORE_CORPUS` before a working-directory corpus (#122).
+- `lexcore show --json` exits `1` when a provision's text no longer matches its pinned sha256,
+  the same as the text output (#121).
 - `lexcore mcp` exposes `FORMALISATION.md`, `SEMANTICS.md` and per-module
   observation reports as read-only MCP resources (#84).
 - Container provisions (an article whose text is in its paragraphs) no longer carry the
